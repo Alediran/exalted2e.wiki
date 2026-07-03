@@ -3,10 +3,13 @@ This is the current status of Charm Functionality. The system doesn't comes with
 
 # Charm Functionality
 
-_Each charm in the system falls into one of three categories. 
+Each charm in the system falls into one of three categories. 
+
 **Fully Functional** means the charm's primary mechanic is covered by at least one enabled effect field, the Excellency system, the Perfect Defence system, a weapon-like attack, counter-magic, or Infinite Mastery. The system does something mechanical when you activate it. 
+
 **Partial Functionality** means some wired mechanics exist. 
-**Narrative Only** means no enabled mechanical fields are present, cost tracking via the activation ledger still works, but all effects require GM or player adjudication._
+
+**Narrative Only** means no enabled mechanical fields are present, cost tracking via the activation ledger still works, but all effects require GM or player adjudication.
 
 ## Summary
 
