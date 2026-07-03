@@ -26,136 +26,136 @@ _Each charm in the system falls into one of three categories. **Fully Functional
 
 ### Fully Functional (131)
 
-- **All Dreams Die** (simple / instant) — `WP recovery`
-- **Artful Maiming Onslaught** (supplemental / instant) — `status effect`
-- **Bone Graft Technique** (simple / instant) — `status effect`
-- **Breath-Draining Prana** (simple / instant) — `mote recovery`
-- **Cannibalistic Renewal Incitement** (simple / oneDay) — `healing roll`
-- **Celestial Circle Sorcery** (permanent / instant) — `initiation grant`
-- **Crypt Bolt Attack** (reflexive / oneScene) — `weapon attack`
-- **First Archery Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Athletics Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Awareness Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Bureaucracy Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Craft Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Dodge Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Integrity Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Investigation Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Larceny Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Linguistics Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Lore Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Martial Arts Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Medicine Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Melee Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Occult Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Performance Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Presence Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Resistance Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Ride Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Sail Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Socialize Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Stealth Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Survival Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First Thrown Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **First War Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
-- **Five Hearts Hatred** (simple / indefinite) — `WP recovery`
-- **Flickering Wisp Technique** (reflexive / instant) — `Perfect Defense`
-- **Heart-Rending Cruelty Technique** (simple / oneScene) — `WP recovery`
-- **Heart-Stopping Mien** (permanent / instant) — `target penalty`
-- **Heartless Fiend Insinuation** (supplemental / instant) — `status effect`
-- **Infinite Archery Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Athletics Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Awareness Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Bureaucracy Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Craft Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Dodge Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Integrity Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Investigation Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Larceny Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Linguistics Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Lore Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Medicine Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Melee Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Occult Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Performance Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Presence Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Resistance Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Ride Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Sail Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Socialize Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Stealth Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Survival Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite Thrown Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Infinite War Mastery** (simple / oneScene) — `Infinite Mastery`
-- **Irresistible Succubus Style** (simple / instant) — `WP recovery`
-- **Ivory Whirlwind Restoration** (simple / instant) — `status effect`
-- **Labyrinth Circle Necromancy** (permanent / instant) — `initiation grant`
-- **Ox-Body Technique** (permanent) — `health levels`
-- **Pestilence-Bearing Touch** (simple / instant) — `status effect`
-- **Plague Knows Its Master** (simple / oneScene) — `status effect`
-- **Plague-Eating Kiss** (simple / instant) — `status effect`
-- **Quiver Of Souls** (simple / oneScene) — `mote recovery`
-- **Restless As The Dead** (simple / indefinite) — `WP recovery`
-- **Sanity-Eroding Diatribe** (simple / instant) — `WP recovery`
-- **Second Archery Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Athletics Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Awareness Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Bureaucracy Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Craft Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Dodge Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Integrity Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Investigation Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Larceny Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Linguistics Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Lore Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Martial Arts Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Medicine Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Melee Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Occult Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Performance Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Presence Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Resistance Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Ride Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Sail Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Socialize Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Stealth Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Survival Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second Thrown Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Second War Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
-- **Shadowlands Circle Necromancy** (permanent / instant) — `initiation grant`
-- **Soul-Cleaving Wound** (reflexive / instant) — `status effect`
-- **Soul-Invading Glance** (simple / instant) — `WP recovery`
-- **Splinter Of The Void** (supplemental / instant) — `attack bonus`
-- **Teaching Incomprehensible Truths** (simple / formula) — `WP recovery`
-- **Terrestrial Circle Sorcery** (permanent / instant) — `initiation grant`
-- **Third Archery Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Athletics Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Awareness Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Bureaucracy Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Craft Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Dodge Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Integrity Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Investigation Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Larceny Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Linguistics Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Lore Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Martial Arts Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Medicine Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Melee Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Occult Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Performance Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Presence Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Resistance Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Ride Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Sail Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Socialize Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Stealth Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Survival Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third Thrown Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Third War Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
-- **Void Circle Necromancy** (permanent / instant) — `initiation grant`
-- **Wicked Darts Of Suffering** (supplemental / instant) — `status effect`
-- **Withering Feathered Maelstrom** (extraaction / instant) — `WP recovery`
+- **All Dreams Die** — `WP recovery`
+- **Artful Maiming Onslaught** — `status effect`
+- **Bone Graft Technique** — `status effect`
+- **Breath-Draining Prana** — `mote recovery`
+- **Cannibalistic Renewal Incitement** — `healing roll`
+- **Celestial Circle Sorcery** — `initiation grant`
+- **Crypt Bolt Attack** — `weapon attack`
+- **First Archery Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Athletics Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Awareness Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Bureaucracy Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Craft Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Dodge Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Integrity Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Investigation Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Larceny Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Linguistics Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Lore Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Martial Arts Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Medicine Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Melee Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Occult Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Performance Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Presence Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Resistance Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Ride Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Sail Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Socialize Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Stealth Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Survival Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Thrown Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First War Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **Five Hearts Hatred** — `WP recovery`
+- **Flickering Wisp Technique** — `Perfect Defense`
+- **Heart-Rending Cruelty Technique** — `WP recovery`
+- **Heart-Stopping Mien** — `target penalty`
+- **Heartless Fiend Insinuation** — `status effect`
+- **Infinite Archery Mastery** — `Infinite Mastery`
+- **Infinite Athletics Mastery** — `Infinite Mastery`
+- **Infinite Awareness Mastery** — `Infinite Mastery`
+- **Infinite Bureaucracy Mastery** — `Infinite Mastery`
+- **Infinite Craft Mastery** — `Infinite Mastery`
+- **Infinite Dodge Mastery** — `Infinite Mastery`
+- **Infinite Integrity Mastery** — `Infinite Mastery`
+- **Infinite Investigation Mastery** — `Infinite Mastery`
+- **Infinite Larceny Mastery** — `Infinite Mastery`
+- **Infinite Linguistics Mastery** — `Infinite Mastery`
+- **Infinite Lore Mastery** — `Infinite Mastery`
+- **Infinite Medicine Mastery** — `Infinite Mastery`
+- **Infinite Melee Mastery** — `Infinite Mastery`
+- **Infinite Occult Mastery** — `Infinite Mastery`
+- **Infinite Performance Mastery** — `Infinite Mastery`
+- **Infinite Presence Mastery** — `Infinite Mastery`
+- **Infinite Resistance Mastery** — `Infinite Mastery`
+- **Infinite Ride Mastery** — `Infinite Mastery`
+- **Infinite Sail Mastery** — `Infinite Mastery`
+- **Infinite Socialize Mastery** — `Infinite Mastery`
+- **Infinite Stealth Mastery** — `Infinite Mastery`
+- **Infinite Survival Mastery** — `Infinite Mastery`
+- **Infinite Thrown Mastery** — `Infinite Mastery`
+- **Infinite War Mastery** — `Infinite Mastery`
+- **Irresistible Succubus Style** — `WP recovery`
+- **Ivory Whirlwind Restoration** — `status effect`
+- **Labyrinth Circle Necromancy** — `initiation grant`
+- **Ox-Body Technique** — `health levels`
+- **Pestilence-Bearing Touch** — `status effect`
+- **Plague Knows Its Master** — `status effect`
+- **Plague-Eating Kiss** — `status effect`
+- **Quiver Of Souls** — `mote recovery`
+- **Restless As The Dead** — `WP recovery`
+- **Sanity-Eroding Diatribe** — `WP recovery`
+- **Second Archery Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Athletics Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Awareness Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Bureaucracy Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Craft Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Dodge Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Integrity Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Investigation Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Larceny Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Linguistics Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Lore Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Martial Arts Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Medicine Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Melee Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Occult Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Performance Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Presence Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Resistance Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Ride Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Sail Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Socialize Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Stealth Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Survival Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Thrown Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second War Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Shadowlands Circle Necromancy** — `initiation grant`
+- **Soul-Cleaving Wound** — `status effect`
+- **Soul-Invading Glance** — `WP recovery`
+- **Splinter Of The Void** — `attack bonus`
+- **Teaching Incomprehensible Truths** — `WP recovery`
+- **Terrestrial Circle Sorcery** — `initiation grant`
+- **Third Archery Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Athletics Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Awareness Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Bureaucracy Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Craft Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Dodge Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Integrity Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Investigation Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Larceny Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Linguistics Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Lore Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Martial Arts Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Medicine Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Melee Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Occult Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Performance Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Presence Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Resistance Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Ride Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Sail Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Socialize Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Stealth Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Survival Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Thrown Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third War Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Void Circle Necromancy** — `initiation grant`
+- **Wicked Darts Of Suffering** — `status effect`
+- **Withering Feathered Maelstrom** — `WP recovery`
 
 ### Partial Functionality (0)
 
@@ -163,354 +163,3513 @@ _Each charm in the system falls into one of three categories. **Fully Functional
 
 ### Narrative Only (306)
 
-- **Accursed Overlord Authority** (permanent / permanent)
-- **Agony of the Black Messiah** (permanent / permanent)
-- **Aid Of Ill Wind** (supplemental / instant)
-- **All Blades Cry for Blood** (permanent / permanent)
-- **All-Consuming Encirclement** (supplemental / formula)
-- **All-Consuming Entropy Attack** (simple / instant)
-- **Allied In Hate Discernment** (reflexive / instant)
-- **Annihilating Gaze** (permanent / permanent)
-- **Apocalyptic Evolution of Archery** (permanent / permanent)
-- **Apocalyptic Evolution of Athletics** (permanent / permanent)
-- **Apocalyptic Evolution of Awareness** (permanent / permanent)
-- **Apocalyptic Evolution of Bureaucracy** (permanent / permanent)
-- **Apocalyptic Evolution of Craft** (permanent / permanent)
-- **Apocalyptic Evolution of Dodge** (permanent / permanent)
-- **Apocalyptic Evolution of Integrity** (permanent / permanent)
-- **Apocalyptic Evolution of Investigation** (permanent / permanent)
-- **Apocalyptic Evolution of Larceny** (permanent / permanent)
-- **Apocalyptic Evolution of Linguistics** (permanent / permanent)
-- **Apocalyptic Evolution of Lore** (permanent / permanent)
-- **Apocalyptic Evolution of Martial Arts** (permanent / permanent)
-- **Apocalyptic Evolution of Medicine** (permanent / permanent)
-- **Apocalyptic Evolution of Melee** (permanent / permanent)
-- **Apocalyptic Evolution of Occult** (permanent / permanent)
-- **Apocalyptic Evolution of Performance** (permanent / permanent)
-- **Apocalyptic Evolution of Presence** (permanent / permanent)
-- **Apocalyptic Evolution of Resistance** (permanent / permanent)
-- **Apocalyptic Evolution of Ride** (permanent / permanent)
-- **Apocalyptic Evolution of Sail** (permanent / permanent)
-- **Apocalyptic Evolution of Socialize** (permanent / permanent)
-- **Apocalyptic Evolution of Stealth** (permanent / permanent)
-- **Apocalyptic Evolution of Survival** (permanent / permanent)
-- **Apocalyptic Evolution of Thrown** (permanent / permanent)
-- **Apocalyptic Evolution of War** (permanent / permanent)
-- **Archery Essence Flow** (permanent / permanent)
-- **Arise And Slaughter** (simple / oneScene)
-- **Armor-Calling Kata** (simple / instant)
-- **Ash Child's Requiem** (permanent / permanent)
-- **Athletics Essence Flow** (permanent / permanent)
-- **Atrocity Without Witness** (simple / oneScene)
-- **Awareness Essence Flow** (permanent / permanent)
-- **Banished Bow Arsenal** (simple / indefinite)
-- **Barrow King's Authority** (permanent / permanent)
-- **Bitter Heart Unbleeding** (reflexive / instant)
-- **Bitter Sweetness Of Betrayal** (simple / oneWeek)
-- **Black Fleet Vanguard** (simple / indefinite)
-- **Blade-Summoning Gesture** (reflexive / permanent)
-- **Blades Well-Blooded** (permanent / permanent)
-- **Blood Before Surrender** (supplemental / instant)
-- **Blood Calligraphy Technique** (supplemental / instant)
-- **Blood-freezing Technique** (supplemental / instant)
-- **Blood-scenting Hunger** (supplemental / oneScene)
-- **Bone-Filled Maelstrom Gust** (simple / instant)
-- **Bone-shattering Blow** (supplemental / instant)
-- **Breathless Ghost Emulation** (simple / oneDay)
-- **Broken Heart Triumph** (supplemental / instant)
-- **Broken Toys Riposte** (reflexive / instant)
-- **Bureaucracy Essence Flow** (permanent / permanent)
-- **Burrowing Bone Maggot** (permanent / indefinite)
-- **Cadaverous Torpor Technique** (permanent / permanent)
-- **Calculated Avarice Understanding** (supplemental / instant)
-- **Cancerous Dissent Technique** (supplemental / instant)
-- **Caught in Oblivion's Eye** (supplemental / permanent)
-- **Caustic Hatred Diatribe** (supplemental / instant)
-- **Chaining The Weak** (simple / formula)
-- **Chains Cannot Hold** (supplemental / instant)
-- **Charm-smothering Technique** (supplemental / oneScene)
-- **Charnel Chirurgeon Deftness** (simple / instant)
-- **Charnel Emperor Stance** (simple / oneScene)
-- **Coiled Shadow Attitude** (reflexive / scene)
-- **Command The Dead** (simple / oneDay)
-- **Comprehension-Slaying Obscenity** (simple / instant)
-- **Consuming Entropy Strike** (supplemental / oneScene)
-- **Corpse Needs No Food** (simple / indefinite)
-- **Corpse Questioning Technique** (simple / oneScene)
-- **Corpse-Might Surge** (simple / oneScene)
-- **Corpus-Rending Blow** (supplemental / instant)
-- **Craft Essence Flow** (permanent / permanent)
-- **Creation-Slaying Holocaust Blade** (supplemental / instant)
-- **Crime-Unveiling Wickedness** (simple / instant)
-- **Crouching Gargoyle Stance** (reflexive / oneScene)
-- **Cunning Subversion Style** (simple / indefinite)
-- **Dark Paths Found** (reflexive / indefinite)
-- **Dark Visionary Defense** (reflexive / instant)
-- **Dark Water Odyssey** (supplemental / instant)
-- **Day Athletics Raiton's Nimble Perch** (reflexive / scene)
-- **Daybreak Craft Systematic Demolition Exercise** (simple / oneScene)
-- **Dead Man's Grasp** (supplemental / instant)
-- **Death Claims All** (reflexive / instant)
-- **Death Draws Near** (reflexive / instant)
-- **Death Well-Remembered** (permanent / permanent)
-- **Death-Deflecting Technique** (reflexive / instant)
-- **Death's Knight Stance** (permanent / permanent)
-- **Deception-Piercing Stare** (reflexive / oneScene)
-- **Deck-Striding Phantom** (reflexive / oneScene)
-- **Divinity-Banishing Contempt** (simple / instant)
-- **Dodge Essence Flow** (permanent / permanent)
-- **Doom Drawn And Imminent** (supplemental / instant)
-- **Dread Lord's Demeanor** (reflexive / scene)
-- **Dream-Slaying Defense** (simple / formula)
-- **Dusk Archery Pulse Of The Prey** (supplemental / instant)
-- **Earth-Forsaking Stance** (reflexive / untilNextAction)
-- **Ebon Lightning Prana** (simple / instant)
-- **Effortless Unnatural Grace** (permanent / instant)
-- **Elegant Bloodletting Art** (permanent / permanent)
-- **Elegant Executioner Stance** (simple / oneScene)
-- **Elegant Flowing Deflection** (reflexive / instant)
-- **Elegy For The Fallen** (supplemental / instant)
-- **Eloquent Example Inspiration** (simple / formula)
-- **Enduring Dead Dreams** (permanent / formula)
-- **Entropic Awakening of Hearing and Touch** (simple / one scene)
-- **Entropic Awakening of Sight** (simple / one scene)
-- **Entropic Awakening of Smell and Taste** (simple / one scene)
-- **Entropic Blade Nature** (permanent / permanent)
-- **Essence Engorgement Technique** (permanent / indefinite)
-- **Essence-Draining Touch** (simple / instant)
-- **Eternal Embalming Preparation** (simple / formula)
-- **Eternal Enmity Approach** (permanent / permanent)
-- **Eternal Overlord of Dread Attitude** (simple / indefinite)
-- **Ever-Ready Killer's Tools** (permanent / permanent)
-- **Exquisite Etiquette Style** (reflexive / untilNextAction)
-- **Exquisite Relic Bow** (simple / oneScene)
-- **Eye Of The Tempest** (simple / oneScene)
-- **Eyes Like Daggers Glance** (permanent / permanent)
-- **Face-Drinking Bite** (supplemental / indefinite)
-- **Faithful Killer's Reprieve** (permanent / instant)
-- **Falling Scythe Attack** (supplemental / instant)
-- **False Heart Mien** (permanent / formula)
-- **Fault-Finding Scrutiny** (supplemental / instant)
-- **Fell Captain's Advantages** (permanent / permanent)
-- **Fell Rider's Advantages** (permanent / permanent)
-- **Fetter The Deathless Beast** (simple / oneDay)
-- **Filling the Elephants' Graveyard** (reflexive / oneScene)
-- **Five Birds, One Stone** (extraaction / instant)
-- **Five Shadow Feint** (supplemental / instant)
-- **Flawless Archer Discipline** (supplemental / instant)
-- **Flesh as Marble Stance** (permanent / permanent)
-- **Flitting Shadow Form** (reflexive / instant)
-- **Fluttering Moth Defense** (permanent / instant)
-- **Foe-blinding Jab** (supplemental / instant)
-- **Foe-Shaming Defense** (reflexive / instant)
-- **Freedom In Slavery Understanding** (permanent / instant)
-- **Frenzied Forge Within** (supplemental / formula)
-- **Frozen Prayer Entombment** (simple / formula)
-- **Gasp Of Dead Gods** (simple / oneScene)
-- **Ghost Armor Prana** (simple / indefinite)
-- **Ghost Leaves No Trail** (supplemental / instant)
-- **Glorious Carnage Typhoon** (supplemental / instant)
-- **God-Slaying Torment** (reflexive / instant)
-- **Grievous Agony Attack** (supplemental / instant)
-- **Guiding Light Shines On** (reflexive / indefinite)
-- **Hardened Killer Training Style** (simple / oneWeek)
-- **Hate-Sowing Bitterness** (simple / oneScene)
-- **Haunting Apparition Trick** (permanent / formula)
-- **Headstones Flung Like Pebbles** (supplemental / instant)
-- **Heart Of Darkness** (reflexive / oneScene)
-- **Hive-Mind Horror Tactics** (simple / oneScene)
-- **Honey-Tongued Serpent Attack** (supplemental / instant)
-- **Howling Shadows of the Void** (supplemental / instant)
-- **Hull-Hardening Concentration** (reflexive / instant)
-- **Hundred Razor Circle** (simple / oneAction)
-- **Hungry Ghost Form** (supplemental / oneScene)
-- **Hungry Missile Technique** (reflexive / instant)
-- **Immortal Malevolence Enslavement** (permanent / instant)
-- **Imprecation Of Ill Manners** (reflexive / instant)
-- **Improvised Assassin's Trick** (reflexive / instant)
-- **Inauspicious Inner Aegis** (simple / oneScene)
-- **Inescapable Massacre Technique** (reflexive / oneScene)
-- **Infallible Barghest Mien** (supplemental / instant)
-- **Infinite Blasphemy Glossolalia** (simple / oneScene)
-- **Injury-Absorbing Discipline** (supplemental / formula)
-- **Insidious Forbidding Command** (supplemental / instant)
-- **Insidious Undertone Trick** (simple / oneScene)
-- **Integrity Essence Flow** (permanent / permanent)
-- **Investigation Essence Flow** (permanent / permanent)
-- **Iron Sleet Attack** (supplemental / instant)
-- **Iron Tyrant Reign** (permanent / permanent)
-- **Killing Words Technique** (permanent / instant)
-- **Labyrinth-walking Prana** (supplemental / oneScene)
-- **Language-Absorbing Method** (supplemental / indefinite)
-- **Larceny Essence Flow** (permanent / permanent)
-- **Last Ride Glory** (simple / formula)
-- **Leaping Horror Approach** (supplemental / instant)
-- **Lesser Horrors Scorned** (reflexive / formula)
-- **Lies That Tell Themselves** (simple / instant)
-- **Life-Mocking Assembly** (simple / instant)
-- **Life-Severing Blade** (supplemental / instant)
-- **Lightning Clutch Of The Raptor** (reflexive / instant)
-- **Linguistics Essence Flow** (permanent / permanent)
-- **Lore Essence Flow** (permanent / permanent)
-- **Lunging Phantom Method** (supplemental / instant)
-- **Lurking Malice Insinuation** (permanent / formula)
-- **Maelstrom-Weathering Indifference** (reflexive / indefinite)
-- **Magic-Devouring Strike** (supplemental / indefinite)
-- **Manifold Murder Arts** (permanent / permanent)
-- **Medicine Essence Flow** (permanent / permanent)
-- **Melee Essence Flow** (permanent / permanent)
-- **Merciless Dissecting Stare** (reflexive / instant)
-- **Midnight Integrity Undying Stagnation Defense** (reflexive / oneDay)
-- **Mist Over Ice** (reflexive / oneScene)
-- **Mist-Veiled Doldrums Technique** (simple / oneScene)
-- **Moonshadow Bureaucracy Calculated Avarice Understanding** (supplemental / instant)
-- **Morale-Shattering Method** (simple / instant)
-- **Morbid Fascination Style** (simple / oneScene)
-- **Mystique-Spoiling Guess** (reflexive / oneScene)
-- **Nightmare-Carving Murmur** (simple / instant)
-- **Nimble Ghost Grace** (simple / indefinite)
-- **Oblivion Triumphant** (permanent / formula)
-- **Oblivion-Consigned Essence** (simple / instant)
-- **Oblivion's Triumph** (supplemental / instant)
-- **Occult Essence Flow** (permanent / permanent)
-- **Ominous Portent Method** (permanent / instant)
-- **Omnipresent Overlord Technique** (simple / oneScene)
-- **On Wings Of Night** (reflexive / oneScene)
-- **Performance Essence Flow** (permanent / permanent)
-- **Piercing Gaze Of The Unmaker** (reflexive / oneScene)
-- **Piercing Ghost Barb** (simple / instant)
-- **Pitiless Triage Judgment** (reflexive / instant)
-- **Poisoning The Will** (simple / formula)
-- **Pomegranates Full And Fine** (simple / instant)
-- **Power-reaping Prana** (supplemental / instant)
-- **Presence Essence Flow** (permanent / permanent)
-- **Primal Terror Spurs** (permanent / permanent)
-- **Pulse of the Prey** (reflexive / instant)
-- **Radiant Holocaust Flare** (simple / oneAction)
-- **Raiton's Nimble Perch** (reflexive / instant)
-- **Ravening Mouth of Archery** (reflexive / oneScene)
-- **Ravening Mouth of Martial Arts** (reflexive / oneScene)
-- **Ravening Mouth of Melee** (reflexive / oneScene)
-- **Ravening Mouth of Thrown** (reflexive / oneScene)
-- **Reality-subverting Gesture** (supplemental / instant)
-- **Regime-Toppling Lord Of Misrule** (simple / instant)
-- **Relic Arrow Method** (permanent / permanent)
-- **Resilient Corpse Body** (supplemental / permanent)
-- **Resistance Essence Flow** (permanent / permanent)
-- **Resplendent Shadow Blade** (simple / oneScene)
-- **Ride Essence Flow** (permanent / permanent)
-- **Righteous Dead** (permanent / permanent)
-- **Ruthless Captain Efficiency** (permanent / permanent)
-- **Saddled In Epic Monstrosity** (permanent / permanent)
-- **Sail Essence Flow** (permanent / permanent)
-- **Savage Shade Style** (supplemental / instant)
-- **Scathing Cynic Attitude** (reflexive / instant)
-- **Screaming In Silence** (simple / oneScene)
-- **Scribing The Old Laws** (simple / instant)
-- **Scuttling Apparition Defense** (supplemental / instant)
-- **Sea-Scanning Glare** (reflexive / instant)
-- **Shadow Cloak Technique** (permanent / permanent)
-- **Shadow Fades at Dawn** (permanent / permanent)
-- **Shadow Races The Light** (reflexive / oneScene)
-- **Shadow-Driven Ghost Galleon** (simple / indefinite)
-- **Sheltering Interment Prana** (simple / indefinite)
-- **Shroud-Crossing Miasma** (simple / oneScene)
-- **Shrouded Claw Attack** (supplemental / instant)
-- **Socialize Essence Flow** (permanent / permanent)
-- **Solar Impersonation Style** (simple / oneDay)
-- **Soul Reins** (simple / oneDay)
-- **Soul-consuming Transcendence** (supplemental / instant)
-- **Soul-Desiccating Style** (supplemental / oneScene)
-- **Soul-Flaying Gaze** (supplemental / instant)
-- **Soul-Flaying Strike** (supplemental / instant)
-- **Soul-Forging Fury** (simple / formula)
-- **Soul-Numbing Prowess** (permanent / oneWeek)
-- **Soul-Snaring Tract** (supplemental / instant)
-- **Spectral Steed** (simple / oneDay)
-- **Spider In Society's Web** (simple / instant)
-- **Spider Pounce Technique** (reflexive / oneScene)
-- **Spirit-Chaining Doom** (permanent / instant)
-- **Spirit-Desolating Sphere** (simple / oneScene)
-- **Spirit-Hardened Frame** (reflexive / instant)
-- **Spirit-Sensing Meditation** (reflexive / oneScene)
-- **Splinter In The Mind's Eye** (simple / indefinite)
-- **Stalking the Shadowed Mind** (permanent / permanent)
-- **Stalking the Striker's Hand** (permanent / permanent)
-- **Stealth Essence Flow** (permanent / permanent)
-- **Stepping Outside Existence** (supplemental / instant)
-- **Stitched-Flesh Resilience** (reflexive / instant)
-- **Sun-Devouring Void Prophet** (permanent / formula)
-- **Superior Hearing and Touch Focus** (reflexive / oneScene)
-- **Superior Predator Style** (reflexive / indefinite)
-- **Superior Sight Focus** (reflexive / oneScene)
-- **Superior Smell and Taste Focus** (reflexive / oneScene)
-- **Superior Weapon Body** (permanent / permanent)
-- **Supreme Perfection of Archery** (permanent / permanent)
-- **Supreme Perfection of Athletics** (permanent / permanent)
-- **Supreme Perfection of Awareness** (permanent / permanent)
-- **Supreme Perfection of Bureaucracy** (permanent / permanent)
-- **Supreme Perfection of Craft** (permanent / permanent)
-- **Supreme Perfection of Dodge** (permanent / permanent)
-- **Supreme Perfection of Integrity** (permanent / permanent)
-- **Supreme Perfection of Investigation** (permanent / permanent)
-- **Supreme Perfection of Larceny** (permanent / permanent)
-- **Supreme Perfection of Linguistics** (permanent / permanent)
-- **Supreme Perfection of Lore** (permanent / permanent)
-- **Supreme Perfection of Martial Arts** (permanent / permanent)
-- **Supreme Perfection of Medicine** (permanent / permanent)
-- **Supreme Perfection of Melee** (permanent / permanent)
-- **Supreme Perfection of Occult** (permanent / permanent)
-- **Supreme Perfection of Performance** (permanent / permanent)
-- **Supreme Perfection of Presence** (permanent / permanent)
-- **Supreme Perfection of Resistance** (permanent / permanent)
-- **Supreme Perfection of Ride** (permanent / permanent)
-- **Supreme Perfection of Sail** (permanent / permanent)
-- **Supreme Perfection of Socialize** (permanent / permanent)
-- **Supreme Perfection of Stealth** (permanent / permanent)
-- **Supreme Perfection of Survival** (permanent / permanent)
-- **Supreme Perfection of Thrown** (permanent / permanent)
-- **Supreme Perfection of War** (permanent / permanent)
-- **Survival Essence Flow** (permanent / permanent)
-- **Surviving the Sunlit Lands** (permanent / permanent)
-- **Swifter Than a Scream** (simple / oneScene)
-- **Symphony of the Flayed Legion** (simple / oneAction)
-- **Systematic Demolition Exercise** (simple / oneScene)
-- **Thieving Raiton Claws** (simple / instant)
-- **Thousand Wounds Feinting** (permanent / formula)
-- **Thousandfold Shadow Dance** (permanent / permanent)
-- **Through Dead Eyes** (reflexive / oneScene)
-- **Thrown Essence Flow** (permanent / permanent)
-- **Time-Scything Technique** (extraaction / instant)
-- **Treacherous Flag Display** (simple / indefinite)
-- **Twisting Spiteful Shaft** (supplemental / instant)
-- **Uncanny Extermination Instinct** (permanent / permanent)
-- **Uncanny Impulse Evasion** (reflexive / instant)
-- **Unconquered Hero's Faith** (permanent / permanent)
-- **Underworld Executioner Stance** (permanent / permanent)
-- **Undying Stagnation Defense** (supplemental / oneDay)
-- **Unfurling Iron Lotus** (extraaction / instant)
-- **Unhallowed Ghost Ship** (simple / instant)
-- **Unholy Mount Warding** (permanent / instant)
-- **Unholy Unwitting Pact** (reflexive / instant)
-- **Unjust Appropriation Method** (supplemental / instant)
-- **Unnatural Shambling Deftness** (supplemental / instant)
-- **Unseen Wisp Method** (simple / formula)
-- **Unsinking Derelict Preservation** (reflexive / indefinite)
-- **Untouchable Phantom Mien** (simple / oneScene)
-- **Vengeful Riposte** (reflexive / instant)
-- **Venom-Bleeding Agony** (simple / instant)
-- **Virtue-Devouring Hunger** (permanent / formula)
-- **Voiceless Horror Mastery** (permanent / permanent)
-- **Void King Ascension** (permanent / permanent)
-- **Void Sheath Technique** (simple / indefinite)
-- **Void Stares Back** (simple / indefinite)
-- **Void-Banished Mail** (simple / indefinite)
-- **Walking Cadaver Grotesquerie** (supplemental / instant)
-- **War Essence Flow** (permanent / permanent)
-- **Will-Feasting Onslaught** (simple / instant)
-- **Withering Phantasmagoria** (simple / formula)
-- **World-Denying Invincibility** (permanent / permanent)
-- **World-Ending Void Apostle** (reflexive / oneScene)
-- **World-Slaying Arsenal Epiphany** (permanent / permanent)
-- **Wounds Mean Nothing** (reflexive / instant)
-- **Wretched Ridden Nightmare** (reflexive / oneDay)
+- **Accursed Overlord Authority**
+- **Agony of the Black Messiah**
+- **Aid Of Ill Wind**
+- **All Blades Cry for Blood**
+- **All-Consuming Encirclement**
+- **All-Consuming Entropy Attack**
+- **Allied In Hate Discernment**
+- **Annihilating Gaze**
+- **Apocalyptic Evolution of Archery**
+- **Apocalyptic Evolution of Athletics**
+- **Apocalyptic Evolution of Awareness**
+- **Apocalyptic Evolution of Bureaucracy**
+- **Apocalyptic Evolution of Craft**
+- **Apocalyptic Evolution of Dodge**
+- **Apocalyptic Evolution of Integrity**
+- **Apocalyptic Evolution of Investigation**
+- **Apocalyptic Evolution of Larceny**
+- **Apocalyptic Evolution of Linguistics**
+- **Apocalyptic Evolution of Lore**
+- **Apocalyptic Evolution of Martial Arts**
+- **Apocalyptic Evolution of Medicine**
+- **Apocalyptic Evolution of Melee**
+- **Apocalyptic Evolution of Occult**
+- **Apocalyptic Evolution of Performance**
+- **Apocalyptic Evolution of Presence**
+- **Apocalyptic Evolution of Resistance**
+- **Apocalyptic Evolution of Ride**
+- **Apocalyptic Evolution of Sail**
+- **Apocalyptic Evolution of Socialize**
+- **Apocalyptic Evolution of Stealth**
+- **Apocalyptic Evolution of Survival**
+- **Apocalyptic Evolution of Thrown**
+- **Apocalyptic Evolution of War**
+- **Archery Essence Flow**
+- **Arise And Slaughter**
+- **Armor-Calling Kata**
+- **Ash Child's Requiem**
+- **Athletics Essence Flow**
+- **Atrocity Without Witness**
+- **Awareness Essence Flow**
+- **Banished Bow Arsenal**
+- **Barrow King's Authority**
+- **Bitter Heart Unbleeding**
+- **Bitter Sweetness Of Betrayal**
+- **Black Fleet Vanguard**
+- **Blade-Summoning Gesture**
+- **Blades Well-Blooded**
+- **Blood Before Surrender**
+- **Blood Calligraphy Technique**
+- **Blood-freezing Technique**
+- **Blood-scenting Hunger**
+- **Bone-Filled Maelstrom Gust**
+- **Bone-shattering Blow**
+- **Breathless Ghost Emulation**
+- **Broken Heart Triumph**
+- **Broken Toys Riposte**
+- **Bureaucracy Essence Flow**
+- **Burrowing Bone Maggot**
+- **Cadaverous Torpor Technique**
+- **Calculated Avarice Understanding**
+- **Cancerous Dissent Technique**
+- **Caught in Oblivion's Eye**
+- **Caustic Hatred Diatribe**
+- **Chaining The Weak**
+- **Chains Cannot Hold**
+- **Charm-smothering Technique**
+- **Charnel Chirurgeon Deftness**
+- **Charnel Emperor Stance**
+- **Coiled Shadow Attitude**
+- **Command The Dead**
+- **Comprehension-Slaying Obscenity**
+- **Consuming Entropy Strike**
+- **Corpse Needs No Food**
+- **Corpse Questioning Technique**
+- **Corpse-Might Surge**
+- **Corpus-Rending Blow**
+- **Craft Essence Flow**
+- **Creation-Slaying Holocaust Blade**
+- **Crime-Unveiling Wickedness**
+- **Crouching Gargoyle Stance**
+- **Cunning Subversion Style**
+- **Dark Paths Found**
+- **Dark Visionary Defense**
+- **Dark Water Odyssey**
+- **Day Athletics Raiton's Nimble Perch**
+- **Daybreak Craft Systematic Demolition Exercise**
+- **Dead Man's Grasp**
+- **Death Claims All**
+- **Death Draws Near**
+- **Death Well-Remembered**
+- **Death-Deflecting Technique**
+- **Death's Knight Stance**
+- **Deception-Piercing Stare**
+- **Deck-Striding Phantom**
+- **Divinity-Banishing Contempt**
+- **Dodge Essence Flow**
+- **Doom Drawn And Imminent**
+- **Dread Lord's Demeanor**
+- **Dream-Slaying Defense**
+- **Dusk Archery Pulse Of The Prey**
+- **Earth-Forsaking Stance**
+- **Ebon Lightning Prana**
+- **Effortless Unnatural Grace**
+- **Elegant Bloodletting Art**
+- **Elegant Executioner Stance**
+- **Elegant Flowing Deflection**
+- **Elegy For The Fallen**
+- **Eloquent Example Inspiration**
+- **Enduring Dead Dreams**
+- **Entropic Awakening of Hearing and Touch**
+- **Entropic Awakening of Sight**
+- **Entropic Awakening of Smell and Taste**
+- **Entropic Blade Nature**
+- **Essence Engorgement Technique**
+- **Essence-Draining Touch**
+- **Eternal Embalming Preparation**
+- **Eternal Enmity Approach**
+- **Eternal Overlord of Dread Attitude**
+- **Ever-Ready Killer's Tools**
+- **Exquisite Etiquette Style**
+- **Exquisite Relic Bow**
+- **Eye Of The Tempest**
+- **Eyes Like Daggers Glance**
+- **Face-Drinking Bite**
+- **Faithful Killer's Reprieve**
+- **Falling Scythe Attack**
+- **False Heart Mien**
+- **Fault-Finding Scrutiny**
+- **Fell Captain's Advantages**
+- **Fell Rider's Advantages**
+- **Fetter The Deathless Beast**
+- **Filling the Elephants' Graveyard**
+- **Five Birds, One Stone**
+- **Five Shadow Feint**
+- **Flawless Archer Discipline**
+- **Flesh as Marble Stance**
+- **Flitting Shadow Form**
+- **Fluttering Moth Defense**
+- **Foe-blinding Jab**
+- **Foe-Shaming Defense**
+- **Freedom In Slavery Understanding**
+- **Frenzied Forge Within**
+- **Frozen Prayer Entombment**
+- **Gasp Of Dead Gods**
+- **Ghost Armor Prana**
+- **Ghost Leaves No Trail**
+- **Glorious Carnage Typhoon**
+- **God-Slaying Torment**
+- **Grievous Agony Attack**
+- **Guiding Light Shines On**
+- **Hardened Killer Training Style**
+- **Hate-Sowing Bitterness**
+- **Haunting Apparition Trick**
+- **Headstones Flung Like Pebbles**
+- **Heart Of Darkness**
+- **Hive-Mind Horror Tactics**
+- **Honey-Tongued Serpent Attack**
+- **Howling Shadows of the Void**
+- **Hull-Hardening Concentration**
+- **Hundred Razor Circle**
+- **Hungry Ghost Form**
+- **Hungry Missile Technique**
+- **Immortal Malevolence Enslavement**
+- **Imprecation Of Ill Manners**
+- **Improvised Assassin's Trick**
+- **Inauspicious Inner Aegis**
+- **Inescapable Massacre Technique**
+- **Infallible Barghest Mien**
+- **Infinite Blasphemy Glossolalia**
+- **Injury-Absorbing Discipline**
+- **Insidious Forbidding Command**
+- **Insidious Undertone Trick**
+- **Integrity Essence Flow**
+- **Investigation Essence Flow**
+- **Iron Sleet Attack**
+- **Iron Tyrant Reign**
+- **Killing Words Technique**
+- **Labyrinth-walking Prana**
+- **Language-Absorbing Method**
+- **Larceny Essence Flow**
+- **Last Ride Glory**
+- **Leaping Horror Approach**
+- **Lesser Horrors Scorned**
+- **Lies That Tell Themselves**
+- **Life-Mocking Assembly**
+- **Life-Severing Blade**
+- **Lightning Clutch Of The Raptor**
+- **Linguistics Essence Flow**
+- **Lore Essence Flow**
+- **Lunging Phantom Method**
+- **Lurking Malice Insinuation**
+- **Maelstrom-Weathering Indifference**
+- **Magic-Devouring Strike**
+- **Manifold Murder Arts**
+- **Medicine Essence Flow**
+- **Melee Essence Flow**
+- **Merciless Dissecting Stare**
+- **Midnight Integrity Undying Stagnation Defense**
+- **Mist Over Ice**
+- **Mist-Veiled Doldrums Technique**
+- **Moonshadow Bureaucracy Calculated Avarice Understanding**
+- **Morale-Shattering Method**
+- **Morbid Fascination Style**
+- **Mystique-Spoiling Guess**
+- **Nightmare-Carving Murmur**
+- **Nimble Ghost Grace**
+- **Oblivion Triumphant**
+- **Oblivion-Consigned Essence**
+- **Oblivion's Triumph**
+- **Occult Essence Flow**
+- **Ominous Portent Method**
+- **Omnipresent Overlord Technique**
+- **On Wings Of Night**
+- **Performance Essence Flow**
+- **Piercing Gaze Of The Unmaker**
+- **Piercing Ghost Barb**
+- **Pitiless Triage Judgment**
+- **Poisoning The Will**
+- **Pomegranates Full And Fine**
+- **Power-reaping Prana**
+- **Presence Essence Flow**
+- **Primal Terror Spurs**
+- **Pulse of the Prey**
+- **Radiant Holocaust Flare**
+- **Raiton's Nimble Perch**
+- **Ravening Mouth of Archery**
+- **Ravening Mouth of Martial Arts**
+- **Ravening Mouth of Melee**
+- **Ravening Mouth of Thrown**
+- **Reality-subverting Gesture**
+- **Regime-Toppling Lord Of Misrule**
+- **Relic Arrow Method**
+- **Resilient Corpse Body**
+- **Resistance Essence Flow**
+- **Resplendent Shadow Blade**
+- **Ride Essence Flow**
+- **Righteous Dead**
+- **Ruthless Captain Efficiency**
+- **Saddled In Epic Monstrosity**
+- **Sail Essence Flow**
+- **Savage Shade Style**
+- **Scathing Cynic Attitude**
+- **Screaming In Silence**
+- **Scribing The Old Laws**
+- **Scuttling Apparition Defense**
+- **Sea-Scanning Glare**
+- **Shadow Cloak Technique**
+- **Shadow Fades at Dawn**
+- **Shadow Races The Light**
+- **Shadow-Driven Ghost Galleon**
+- **Sheltering Interment Prana**
+- **Shroud-Crossing Miasma**
+- **Shrouded Claw Attack**
+- **Socialize Essence Flow**
+- **Solar Impersonation Style**
+- **Soul Reins**
+- **Soul-consuming Transcendence**
+- **Soul-Desiccating Style**
+- **Soul-Flaying Gaze**
+- **Soul-Flaying Strike**
+- **Soul-Forging Fury**
+- **Soul-Numbing Prowess**
+- **Soul-Snaring Tract**
+- **Spectral Steed**
+- **Spider In Society's Web**
+- **Spider Pounce Technique**
+- **Spirit-Chaining Doom**
+- **Spirit-Desolating Sphere**
+- **Spirit-Hardened Frame**
+- **Spirit-Sensing Meditation**
+- **Splinter In The Mind's Eye**
+- **Stalking the Shadowed Mind**
+- **Stalking the Striker's Hand**
+- **Stealth Essence Flow**
+- **Stepping Outside Existence**
+- **Stitched-Flesh Resilience**
+- **Sun-Devouring Void Prophet**
+- **Superior Hearing and Touch Focus**
+- **Superior Predator Style**
+- **Superior Sight Focus**
+- **Superior Smell and Taste Focus**
+- **Superior Weapon Body**
+- **Supreme Perfection of Archery**
+- **Supreme Perfection of Athletics**
+- **Supreme Perfection of Awareness**
+- **Supreme Perfection of Bureaucracy**
+- **Supreme Perfection of Craft**
+- **Supreme Perfection of Dodge**
+- **Supreme Perfection of Integrity**
+- **Supreme Perfection of Investigation**
+- **Supreme Perfection of Larceny**
+- **Supreme Perfection of Linguistics**
+- **Supreme Perfection of Lore**
+- **Supreme Perfection of Martial Arts**
+- **Supreme Perfection of Medicine**
+- **Supreme Perfection of Melee**
+- **Supreme Perfection of Occult**
+- **Supreme Perfection of Performance**
+- **Supreme Perfection of Presence**
+- **Supreme Perfection of Resistance**
+- **Supreme Perfection of Ride**
+- **Supreme Perfection of Sail**
+- **Supreme Perfection of Socialize**
+- **Supreme Perfection of Stealth**
+- **Supreme Perfection of Survival**
+- **Supreme Perfection of Thrown**
+- **Supreme Perfection of War**
+- **Survival Essence Flow**
+- **Surviving the Sunlit Lands**
+- **Swifter Than a Scream**
+- **Symphony of the Flayed Legion**
+- **Systematic Demolition Exercise**
+- **Thieving Raiton Claws**
+- **Thousand Wounds Feinting**
+- **Thousandfold Shadow Dance**
+- **Through Dead Eyes**
+- **Thrown Essence Flow**
+- **Time-Scything Technique**
+- **Treacherous Flag Display**
+- **Twisting Spiteful Shaft**
+- **Uncanny Extermination Instinct**
+- **Uncanny Impulse Evasion**
+- **Unconquered Hero's Faith**
+- **Underworld Executioner Stance**
+- **Undying Stagnation Defense**
+- **Unfurling Iron Lotus**
+- **Unhallowed Ghost Ship**
+- **Unholy Mount Warding**
+- **Unholy Unwitting Pact**
+- **Unjust Appropriation Method**
+- **Unnatural Shambling Deftness**
+- **Unseen Wisp Method**
+- **Unsinking Derelict Preservation**
+- **Untouchable Phantom Mien**
+- **Vengeful Riposte**
+- **Venom-Bleeding Agony**
+- **Virtue-Devouring Hunger**
+- **Voiceless Horror Mastery**
+- **Void King Ascension**
+- **Void Sheath Technique**
+- **Void Stares Back**
+- **Void-Banished Mail**
+- **Walking Cadaver Grotesquerie**
+- **War Essence Flow**
+- **Will-Feasting Onslaught**
+- **Withering Phantasmagoria**
+- **World-Denying Invincibility**
+- **World-Ending Void Apostle**
+- **World-Slaying Arsenal Epiphany**
+- **Wounds Mean Nothing**
+- **Wretched Ridden Nightmare**
+
+---
+
+## Alchemical
+
+### Fully Functional (76)
+
+- **Accelerated Response System (Dodge configuration)** — `DV bonus`
+- **Accelerated Response System (Parry configuration)** — `DV bonus`
+- **Aim-Calibrating Sensors** — `attack bonus`
+- **Biofunction Inhibitor** — `WP recovery`
+- **Body-Reweaving Matrix** — `healing roll` `status effect`
+- **Dynamic Reaction Enhancement System** — `speed modifier`
+- **Enshrined Divinity Apparatus** — `status effect`
+- **Fifth Appearance Augmentation-- Essence Empowering** — `stat boost`
+- **Fifth Charisma Augmentation-- Essence Empowering** — `stat boost`
+- **Fifth Dexterity Augmentation-- Essence Empowering** — `stat boost`
+- **Fifth Intelligence Augmentation-- Essence Empowering** — `stat boost`
+- **Fifth Manipulation Augmentation-- Essence Empowering** — `stat boost`
+- **Fifth Perception Augmentation-- Essence Empowering** — `stat boost`
+- **Fifth Stamina Augmentation-- Essence Empowering** — `stat boost`
+- **Fifth Strength Augmentation-- Essence Empowering** — `stat boost`
+- **Fifth Wits Augmentation-- Essence Empowering** — `stat boost`
+- **First Appearance Augmentation-- Essence Optimized** — `Excellency (1st)`
+- **First Charisma Augmentation-- Essence Optimized** — `Excellency (1st)`
+- **First Dexterity Augmentation-- Essence Optimized** — `Excellency (1st)`
+- **First Intelligence Augmentation-- Essence Optimized** — `Excellency (1st)`
+- **First Manipulation Augmentation-- Essence Optimized** — `Excellency (1st)`
+- **First Perception Augmentation-- Essence Optimized** — `Excellency (1st)`
+- **First Stamina Augmentation-- Essence Optimized** — `Excellency (1st)`
+- **First Strength Augmentation-- Essence Optimized** — `Excellency (1st)`
+- **First Wits Augmentation-- Essence Optimized** — `Excellency (1st)`
+- **God-Machine Weaving Engine** — `initiation grant`
+- **Husk-Sculpting Apparatus** — `status effect`
+- **Identity Recalibration Signal** — `WP recovery`
+- **Impenetrable Repulsor Field** — `Perfect Defense`
+- **Industrial Champion Icon** — `WP recovery`
+- **Integrated Genesis System** — `attack bonus` `WP recovery`
+- **Light-Etched Interceptor Barrier** — `DV bonus`
+- **Man-Machine Weaving Engine** — `initiation grant`
+- **Multifunction Hypodermic Apparatus** — `wound reduction`
+- **Omnitool Implant** — `status effect`
+- **Pain Suppression Nodes** — `wound reduction`
+- **Pheromone Regulation Systems** — `WP recovery`
+- **Plasma Thruster Assembly** — `DV bonus`
+- **Precalculated Evasion System** — `Perfect Defense`
+- **Recursive Fractal Targeting Calculations** — `extra actions`
+- **Rogue Cell Isolation Protocols** — `WP recovery`
+- **Second Appearance Augmentation-- Essence Efficient** — `Excellency (2nd)`
+- **Second Charisma Augmentation-- Essence Efficient** — `Excellency (2nd)`
+- **Second Dexterity Augmentation-- Essence Efficient** — `Excellency (2nd)`
+- **Second Intelligence Augmentation-- Essence Efficient** — `Excellency (2nd)`
+- **Second Manipulation Augmentation-- Essence Efficient** — `Excellency (2nd)`
+- **Second Perception Augmentation-- Essence Efficient** — `Excellency (2nd)`
+- **Second Stamina Augmentation-- Essence Efficient** — `Excellency (2nd)`
+- **Second Strength Augmentation-- Essence Efficient** — `Excellency (2nd)`
+- **Second Wits Augmentation-- Essence Efficient** — `Excellency (2nd)`
+- **Speed And Mobility Personal Gravity Manipulation Apparatus** — `status effect`
+- **Spiritual Auxiliary Essence Storage Unit** — `mote pool expansion`
+- **Strain-Resistant Chassis Modification** — `soak bonus`
+- **Subcutaneous Armor Plating** — `soak bonus`
+- **Subcutaneous/Exoskeletal Armor Plating** — `soak bonus`
+- **Third Appearance Augmentation-- Essence Recalibrated** — `Excellency (3rd)`
+- **Third Charisma Augmentation-- Essence Recalibrated** — `Excellency (3rd)`
+- **Third Dexterity Augmentation-- Essence Recalibrated** — `Excellency (3rd)`
+- **Third Intelligence Augmentation-- Essence Recalibrated** — `Excellency (3rd)`
+- **Third Manipulation Augmentation-- Essence Recalibrated** — `Excellency (3rd)`
+- **Third Perception Augmentation-- Essence Recalibrated** — `Excellency (3rd)`
+- **Third Stamina Augmentation-- Essence Recalibrated** — `Excellency (3rd)`
+- **Third Strength Augmentation-- Essence Recalibrated** — `Excellency (3rd)`
+- **Third Wits Augmentation-- Essence Recalibrated** — `Excellency (3rd)`
+- **Toroidal Shockwave Catalyst** — `status effect`
+- **Transhuman Efficiency Relays** — `extra actions`
+- **Transpuissant Appearance Upgrade** — `stat boost`
+- **Transpuissant Charisma Upgrade** — `stat boost`
+- **Transpuissant Dexterity Upgrade** — `stat boost`
+- **Transpuissant Intelligence Upgrade** — `stat boost`
+- **Transpuissant Manipulation Upgrade** — `stat boost`
+- **Transpuissant Perception Upgrade** — `stat boost`
+- **Transpuissant Stamina Upgrade** — `stat boost`
+- **Transpuissant Strength Upgrade** — `stat boost`
+- **Transpuissant Wits Upgrade** — `stat boost`
+- **Universal Pilot Key** — `status effect`
+
+### Partial Functionality (0)
+
+(none)
+
+### Narrative Only (118)
+
+- **Abstract Abacus Implant**
+- **Accelerated Response System**
+- **Aegis Integration System**
+- **Agenda Recalibration Protocols**
+- **All-inclusive Targeting Calculations**
+- **Alloyed Reinforcement Of Flesh**
+- **Analytic And Cognitive Anticipatory Simulation Processor**
+- **Anticipatory Simulation Processor**
+- **Aura-Dampening Component**
+- **Auxiliary Essence Storage Unit**
+- **Bodily Integrity Field**
+- **Celerity Enabling Module**
+- **Chemical Fog Generator**
+- **Clarified Data Assimilator**
+- **Clockwork Appearance Perfection Nodes**
+- **Clockwork Charisma Perfection Nodes**
+- **Clockwork Dexterity Perfection Nodes**
+- **Clockwork Intelligence Perfection Nodes**
+- **Clockwork Manipulation Perfection Nodes**
+- **Clockwork Perception Perfection Nodes**
+- **Clockwork Soldier Pattern Projector**
+- **Clockwork Stamina Perfection Nodes**
+- **Clockwork Strength Perfection Nodes**
+- **Clockwork Wits Perfection Nodes**
+- **Conceptual Entropy Module**
+- **Creator Fugue Construction Engines**
+- **Deception Recognition System**
+- **Dedicated Harmonic Targeting**
+- **Electrification Onslaught Dynamo**
+- **Emotive Aesthetics Of The Body Electric**
+- **Empathy Simulation Engine**
+- **Essence Irradiation Corona**
+- **Essence Shield Projector**
+- **Flesh And Steel Transference Mechanism**
+- **Fluidic Impeller Drive**
+- **Fourth Appearance Augmentation-- Essence Integrated**
+- **Fourth Charisma Augmentation-- Essence Integrated**
+- **Fourth Dexterity Augmentation-- Essence Integrated**
+- **Fourth Intelligence Augmentation-- Essence Integrated**
+- **Fourth Manipulation Augmentation-- Essence Integrated**
+- **Fourth Perception Augmentation-- Essence Integrated**
+- **Fourth Stamina Augmentation-- Essence Integrated**
+- **Fourth Strength Augmentation-- Essence Integrated**
+- **Fourth Wits Augmentation-- Essence Integrated**
+- **Gyroscopic Stability System**
+- **Hidden Assembly Conclave**
+- **Hideous Void Panoply**
+- **Hierarchical Dogma Lock**
+- **Hundredfold Strafing Methodology**
+- **Hydraulic Musculature Reinforcement**
+- **Imprinted Data Cluster**
+- **Incomparable Efficiency Upgrade**
+- **Industrial Survival Frame**
+- **Integrated Arsenal System**
+- **Integrated Artifact Transmogrifier**
+- **Interpolative Syntax Emulator**
+- **Labor And Utility Synergy-Promoting Upgrade**
+- **Limb Extension Armatures**
+- **Magnetic Joint Bearings**
+- **Manifold Transhuman Implants**
+- **Mass Combat Hundredfold Strafing Methodology**
+- **Memory Implantation Surge**
+- **Mind-Ripping Probe**
+- **Mobile Sensory Drone**
+- **Momentum Redirection Pulse Injector**
+- **Motivational Vocoder**
+- **Multiphase Divinity Regulator**
+- **Omnipresent Guardian Directive**
+- **Omnisituational Evasive Equation**
+- **Optical Enhancement**
+- **Optical Shroud**
+- **Parabolic Leap Overcharger Device**
+- **Paramagnetic Tether Beam**
+- **Patriotism-provoking Display**
+- **Pattern Facilitation Module**
+- **Perfected Lotus Matrix**
+- **Perfected Union Patterning**
+- **Personal Gravity Manipulation Apparatus**
+- **Personality Override Spike**
+- **Piston-Driven Megaton Hammer**
+- **Programmed Catechism Rebuttal**
+- **Protosynthetic Ammunition Replicator**
+- **Radiant Iconography Array**
+- **Secondary Sensory Upgrades**
+- **Semiotic Flare Projector**
+- **Shock And Awe Cannonade Delivery**
+- **Sixth Appearance Augmentation-- Essence Imprinted**
+- **Sixth Charisma Augmentation-- Essence Imprinted**
+- **Sixth Dexterity Augmentation-- Essence Imprinted**
+- **Sixth Intelligence Augmentation-- Essence Imprinted**
+- **Sixth Manipulation Augmentation-- Essence Imprinted**
+- **Sixth Perception Augmentation-- Essence Imprinted**
+- **Sixth Stamina Augmentation-- Essence Imprinted**
+- **Sixth Strength Augmentation-- Essence Imprinted**
+- **Sixth Wits Augmentation-- Essence Imprinted**
+- **Social Patriotism-Provoking Display**
+- **Stormwall Interrupter Circuits**
+- **Strategos-Commander Synergy Circuits**
+- **Subsidiary Personality Implant**
+- **Sustenance Replication Engine**
+- **Synaptic Acceleration Node**
+- **Synergy-promoting Upgrade**
+- **Technological Analysis Engrams**
+- **Technomorphic Integration Engine**
+- **Thermionic Orthodoxy Array**
+- **Thousandfold Courtesan Calculations**
+- **Trans-Chosen Emulator**
+- **Transcendent Brutality Programming**
+- **Transcendent Multimodal Artifact Matrix**
+- **Transitory Invulnerability Engine**
+- **Transmodal Rapid Targeting System**
+- **Transorganic Desecration Cyst**
+- **Tunnel-Fighting Tactical Omnibus Implant**
+- **Unconditional Imperative Programming**
+- **Unifying Resurgence Assembly**
+- **Unobtrusive Repartee Baffles**
+- **Unstable Technomorphic Matrix**
+- **Unstoppable Impulse Engine**
+
+---
+
+## Fair Folk
+
+### Fully Functional (2)
+
+(none listed in source document)
+
+### Partial Functionality (3)
+
+(none listed in source document)
+
+### Narrative Only (252)
+
+- **Abandoned by All Creatures Curse**
+- **Abiding Gift**
+- **Abomination**
+- **Adaptation to Adversity**
+- **Addiction Charms**
+- **Adored by All the World**
+- **Aegis of a Martial Destiny**
+- **Affliction**
+- **Akshata Sexual Methodology**
+- **All-consuming God-monster Stance**
+- **All-inclusive Nightmare Defense**
+- **Ambrosial Ascension**
+- **Antagonist-naming Technique**
+- **Armament of Flesh**
+- **Armor Which Is Not**
+- **Army-supporting Behemoth Invocation**
+- **Art of Corrosion**
+- **Assertion of a Greater Vision**
+- **Assumption of (element) Shape**
+- **Assumption of Bestial Visage**
+- **Assumption of Cerements and Bone**
+- **Assumption of Dreams and Passion**
+- **Assumption of the City's Heart**
+- **Assumption of the Land's Heart**
+- **Assumption of the Living Kingdom**
+- **Assumption of the Person's Heart**
+- **Assumption of the Wyld-tainted Land**
+- **Avatar of War**
+- **Banquet of Crumbs**
+- **Bastion of the Self (grace)**
+- **Bedlam Masterworks**
+- **Behemoth-forging Meditation**
+- **Behemoth-guiding Ghost Whisper**
+- **Being-nonbeing Approach**
+- **Bestial Evocation**
+- **Bestial Transformation**
+- **Blade-turning Skin**
+- **Blight**
+- **Bottomless Dream Gullet**
+- **Brilliant Glinting Lure**
+- **Bulb of the Perfected Lotus**
+- **Burden Ghost Glamour**
+- **Celestial Martial Arts?**
+- **Chaotic Soul Sledgehammer**
+- **Chimera Exultation**
+- **Compelling Presence**
+- **Crafter's Arsenal**
+- **Creation-based Crafting Charms**
+- **Creator's Fugue**
+- **Crippling Destiny Burden**
+- **Crushing Pestle Atemi**
+- **Curse of Definition**
+- **Dancing Wind Monster Transformation**
+- **Decaying Principles**
+- **Deeper Into Trouble Technique**
+- **Defining the Parameters of Battle**
+- **Demesne-farming Art**
+- **Devouring Revelation of the Wyld**
+- **Dissonance of Principles**
+- **Domination Charms**
+- **Dream-sacrificing Method**
+- **Driven Madness**
+- **Ecstatic Reproduction Style**
+- **Eight-corner Ring Binding**
+- **Elegant Muse Attitude**
+- **Element-weaving Style**
+- **Elemental Evocation**
+- **Elemental Transformation**
+- **Elusive Object of Desire**
+- **Emotion-weaving Style**
+- **Emotional Evocation**
+- **Encouraging Futile Struggle**
+- **Endless Armies of the Storm**
+- **Endless Yawning Void**
+- **Ephemeral Passage**
+- **Essence-disrobing Passion**
+- **Essence-forging Art**
+- **Eulogy for Greatness Lost**
+- **Extinction of Desire**
+- **Extravagant Birthday Reward**
+- **Extruded Stomach Feeding**
+- **Faerie Gold Blessing**
+- **Fall of Night Shadows the Truth**
+- **Fantastic Grotesquerie Shell**
+- **Father's Commanding Voice**
+- **Fearsome Mien**
+- **First (grace) Excellency**
+- **Forging the Arcane Redoubt**
+- **Forging the Beacon**
+- **Forging the Cup Grace**
+- **Forging the Fountainhead**
+- **Forging the Glory**
+- **Forging the Ring Grace**
+- **Forging the Staff Grace**
+- **Forging the Stronghold**
+- **Forging the Sword Grace**
+- **Forging the Throne Room**
+- **Forging the Way Grace**
+- **Furious Maelstrom Craft**
+- **Furiously Stalling Destiny**
+- **Gaping Virtue Mouth**
+- **Gaping Wound Lens**
+- **Gathering the Crows**
+- **Gladdening Visage**
+- **Gossamer Wing Flight**
+- **Gossamer-forging Art**
+- **Grace of the Infinite Revolving Spheres**
+- **Grace-forging Charms**
+- **Great Works of the (grace)**
+- **Harmonious Primordial Spirit**
+- **Harmony of Fortune and Hate**
+- **Hateful Coin Curse**
+- **Heart-cutting Style**
+- **Heart-stealing Kiss**
+- **Heaven Rains Wisdom**
+- **Hiding the Wyld's Touch**
+- **Host-summoning Glory of Command**
+- **Hound of Land and Seas**
+- **Howling Dream Consumption Prana**
+- **Hundred-hand Style**
+- **Impinging Web of Dream**
+- **Imposition of Law**
+- **Impossible Adamant Defense**
+- **Inauspicious Moment for Attack**
+- **Insidious Distraction Technique**
+- **Inviolable Presence**
+- **Iron Nightmare Muzzle**
+- **Ivory Obstruction Kata**
+- **Ivory Pestle Form**
+- **King of Beasts Method**
+- **Knife-hand Dream**
+- **Laughing Monster Stance**
+- **Limitless Wealth Conjuration Technique**
+- **Long-arm Technique**
+- **Luminous Exhalation**
+- **Mad God Mien**
+- **Maddening Summons**
+- **Manacles of Virtue**
+- **Mercurial Beast Shape**
+- **Mercurial Element Shape**
+- **Mercurial Ghost Shape**
+- **Mercurial Passion Shape**
+- **Millipede Mind**
+- **Mind's Grip Rigor**
+- **Monstrous Conceit**
+- **Nature-eliminating Knife**
+- **Oneiromantic Conjuration**
+- **Opalescent Gossamer Raiment**
+- **Ossuary Evocation**
+- **Overriding Construct of Fate**
+- **Peerless Ways of the Cup**
+- **Peerless Ways of the Ring**
+- **Peerless Ways of the Staff**
+- **Peerless Ways of the Sword**
+- **Peerless Ways of the Way (Dreaming)**
+- **Peerless Ways of the Way (Waking)**
+- **Pincer of Transcendent Time and Fate**
+- **Poisoned Whispers**
+- **Poppet-integrating Spirit**
+- **Pounding Dream Harmony**
+- **Preemptive Declaration of Victory**
+- **Prince and Pauper Approach**
+- **Principle of Worlds**
+- **Pyre of Dreams Defense**
+- **Racing Dragon Speed**
+- **Radiance of the Invincible Warrior**
+- **Raging Vortex Form**
+- **Rarefied Air of Inevitable Victory**
+- **Ravishing the Created Form**
+- **Recognition of Hidden Possibilities**
+- **Reflected Glory**
+- **Reign of the Wyld Empire**
+- **Rejection of Conflict**
+- **Rejection of Desire**
+- **Rejection of Direction (Dreaming)**
+- **Rejection of Direction (Waking)**
+- **Rejection of Purpose**
+- **Rejection of Society**
+- **Root of the Perfected Lotus**
+- **Sapphire Emptiness Kata**
+- **Scourging Wind Raid**
+- **Second (grace) Excellency**
+- **Shape-forged Servant**
+- **Shuddering Wyld Inference**
+- **Shuffling the Pieces**
+- **Society-forging Charms**
+- **Sorrowful Firmament Resonance**
+- **Soul Digestion Catalysis**
+- **Soul-carving Artifice**
+- **Soul-consuming Hunger**
+- **Sovereign Element Shape**
+- **Spectacular Insanity**
+- **Spectral Transformation**
+- **Spirit-flaying Meditation**
+- **Spirit-twisting Obsession Stance**
+- **Spite-summoning Malediction**
+- **Style-improving Spirit**
+- **Subtle Breath of Ruin**
+- **Subtle Hammer**
+- **Subtle Wraith Arts**
+- **Subversion and Transformation Artifice**
+- **Sundering the Gates of Death**
+- **Surpassing Excellence**
+- **Swallowed Grace Defense**
+- **Swift Wings of Song**
+- **Tainted Creature Command**
+- **Teeth of the World**
+- **Tension-building Warrior's Advance**
+- **Terrible Wonderland Infliction**
+- **The Gateway of Sundraprisha**
+- **The Naming of Secrets**
+- **Thematic Stunting Methodology**
+- **These Dreams Are Clay**
+- **Thieves Fall Out**
+- **Third (grace) Excellency**
+- **Thousand Gnawing Fangs**
+- **Thousand Tiny Hooks Technique**
+- **Torn Spirit Mending Technique**
+- **Trackless Dreamscape Movement**
+- **Transient Work of Flesh and Bone**
+- **Transitory Mutation Charms**
+- **Translucent Dream Sheathing Technology**
+- **Twisting Serpent Shape**
+- **Twisting Spiral of Collapse**
+- **Unassailable Tower of (shaping Trait)**
+- **Unassailable Tower of Glamour**
+- **Unconquerable Truth**
+- **Undetectable Lie**
+- **Unitary Being Forge**
+- **Universal Desire Trinket**
+- **Unlimited Resplendence**
+- **Unparalleled Terror Technique**
+- **Unreal Shipwright's Method**
+- **Unshaped (grace) Transformation**
+- **Unsightly Rigor Approach**
+- **Untouchable Performer Technique**
+- **Unwanted Obsession Provocation Technique**
+- **Veil of Glamour**
+- **Waypoint Knife**
+- **Waypoint-sealing Technique**
+- **Whirling Pestle Kata**
+- **Whispers Behind the Eyes**
+- **Worker's Gift**
+- **World- Darkening Grave Shadow**
+- **World-angering Bestial Mastery**
+- **World-angering Elemental Mastery**
+- **World-devouring Warlord Stance**
+- **Writhing Ego Invasion**
+- **Wyld Communion**
+- **Wyld Prince Resilience**
+- **Wyld-curdling Attack**
+- **Wyldlife Birthing Charms**
+
+---
+
+## Infernal
+
+### Fully Functional (57)
+
+- **Analytical Modeling Intuition** — `WP recovery`
+- **Anonymity Through Propriety** — `WP recovery`
+- **Ascendant Objectivity Stance** — `status effect`
+- **Blight Internalization Transcendence** — `status effect`
+- **Bloodless Murk Evasion** — `Perfect Defense`
+- **By Pain Reforged** — `wound reduction`
+- **Cosmic Transcendence Of (Virtue)** — `WP recovery`
+- **Counter-Conceptual Interposition** — `Perfect Defense`
+- **Cracked Cell Circumvention** — `success multiplier`
+- **Demon-Wracking Shout** — `status effect`
+- **Dissonant Lies Made True** — `WP recovery`
+- **Driven Beyond Death** — `mote recovery`
+- **First Adorjan Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Cecelyne Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Kimbery Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Malfeas Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First She Who Lives In Her Name Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First The Ebon Dragon Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **Follow The Leader** — `status effect`
+- **Gifts Of Invisible Flame** — `status effect`
+- **Green Sun Nimbus Flare** — `attack bonus`
+- **Hollowing Echo Venom** — `status effect`
+- **Joy In Violence Approach** — `WP recovery`
+- **Kill Feint Cleverness** — `WP recovery`
+- **Life-Blighting Emptiness Attack** — `attack bonus`
+- **Malfeas Hardened Devil Body** — `health levels`
+- **Mind-Hand Manipulation** — `status effect`
+- **Murder Is Meat** — `mote recovery`
+- **Nightmare Fugue Vigilance** — `WP recovery`
+- **Pathetic Distraction Rebuke** — `DV bonus`
+- **Puissance Mimicry Intuition** — `WP recovery`
+- **Racing Vitaris** — `status effect`
+- **Radiant Fury Dissolution** — `WP recovery`
+- **Running To Forever** — `WP recovery`
+- **Sands Through Fingers Defense** — `Perfect Defense`
+- **Second Adorjan Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Cecelyne Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Kimbery Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Malfeas Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second She Who Lives In Her Name Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second The Ebon Dragon Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Seeing Is Blindness** — `status effect`
+- **Self As Cyclone Stance** — `extra actions`
+- **So Speaks Adorjan** — `health levels` `mote pool expansion` `DV bonus`
+- **So Speaks Cecelyne** — `health levels` `mote pool expansion` `DV bonus`
+- **So Speaks Kimbery** — `health levels` `mote pool expansion` `DV bonus`
+- **So Speaks Malfeas** — `health levels` `mote pool expansion` `DV bonus`
+- **So Speaks She Who Lives In Her Name** — `health levels` `mote pool expansion` `DV bonus`
+- **So Speaks The Ebon Dragon** — `health levels` `mote pool expansion` `DV bonus`
+- **Solipsistic Rejection Of Impossibilities** — `WP recovery`
+- **Soul Crack Exploitation** — `WP recovery`
+- **Sun-Heart Furnace Soul** — `mote pool expansion`
+- **Sun-Salted Fields** — `status effect`
+- **The Face In The Darkness** — `status effect`
+- **Tragic Love Amusement** — `WP recovery`
+- **Viridian Legend Exoskeleton** — `status effect`
+- **Who Strikes The Wind?** — `Perfect Defense`
+
+### Partial Functionality (3)
+
+(none listed in source document)
+
+### Narrative Only (171)
+
+- **Ablation Of Brass And Fire**
+- **Adorjan Inevitability Technique**
+- **Adorjan Mythos Exultant**
+- **Adorjan Wind-Born Stride**
+- **All-Devouring Depths Shintai**
+- **All-Shade Mockery**
+- **As You Wish**
+- **Bestowal Of Accursed Fortune**
+- **Bitter Heart Unfeeling**
+- **Black Mirror Shintai**
+- **Broken Silence Laughter Defense**
+- **Brooding Resentment Defense**
+- **By Agony Empowered**
+- **Cecelyne Hellscry Chakra**
+- **Cecelyne Inevitability Technique**
+- **Cecelyne Mythos Exultant**
+- **Cold Fire Desolation Brand**
+- **Constructive Convergence Of Principles**
+- **Cornered Titan Desperation**
+- **Counter-Pronouncement Of Enthymemic Law**
+- **Counterpoint Inquisition Defense**
+- **Crack The Sky**
+- **Crowned With Fury**
+- **Crystal-Fire Barrier Technique**
+- **Damning Petulance Technique**
+- **Death-Dealing Journey**
+- **Demonic Primacy Of Essence**
+- **Despair-Choked Spirit Maiming**
+- **Dim Irrelevancies Unveiled**
+- **Dragon Who Swallowed the Sun**
+- **Dread Panoply Of The Silent Wind**
+- **Dune-Burst Onslaught**
+- **Dune-Drowned Oasis Ritual**
+- **Earth-Skimming Gale Tread**
+- **Ebon Dragon Conceptual Harmony**
+- **Ebon Dragon Cosmic Principle**
+- **Ebon Dragon Epic Panoply**
+- **Ebon Dragon Eternal Essence**
+- **Ebon Dragon Glory Incarnate**
+- **Ebon Dragon Pantheon Unfurling**
+- **Ebon Dragon Worldshaper Assumption**
+- **Ebon Dragon Yozi-Body Unity**
+- **Effortless Adorjan Dominance**
+- **Effortless Cecelyne Dominance**
+- **Effortless Kimbery Dominance**
+- **Effortless Malfeas Dominance**
+- **Effortless She Who Lives In Her Name Dominance**
+- **Effortless The Ebon Dragon Dominance**
+- **Ego Shell Ascendancy**
+- **Ego-Infused Pattern Primacy**
+- **Eldritch Secrets Mastery**
+- **Eloquence In Unspoken Words**
+- **Endless Torment Emanation**
+- **Enemy of All**
+- **Ephemeral Abrasion Curse**
+- **Essence-Dissecting Stare**
+- **Ever-Hungry Shadow Affliction**
+- **Exiled by Wicked Hate**
+- **Experimental Acceleration Mastery**
+- **Factual Determination Analysis**
+- **False Idols Cast Down**
+- **Faster Than Sight**
+- **Fate-Rending Desperation**
+- **Fealty-Acknowledging Audience**
+- **Fists Of The Old Ones**
+- **Foam-Dancing Haste**
+- **Footprints Like Heralds Focus**
+- **Force-Suppression Barrier**
+- **Freedom Lets Go**
+- **Glory To The Demon-monster**
+- **God-smashing Blow**
+- **Godscorch Invective**
+- **Gravity-Rebuking Grace**
+- **Hardened Devil Body**
+- **Hateful Wretched Noise**
+- **Hell-Walker Technique**
+- **Hellscry Chakra**
+- **Hollow Heart Transcendence**
+- **Holy Land Infliction**
+- **Immolating Terror Technique**
+- **Impervious Primacy Mantle**
+- **Inner Devils Unchained**
+- **Insignificant Embers Intuition**
+- **Intolerable Burning Truths (Hate Springs Eternal)**
+- **Intolerable Burning Truths (Never Forgive)**
+- **Invulnerable Wounding Futility**
+- **Joyful Cessation Of Restraint**
+- **Kalmanka's Grace**
+- **Kimbery Inevitability Technique**
+- **Kimbery Mythos Exultant**
+- **Kissed By Hellish Noon**
+- **Knowing The Desolate Heart**
+- **Laughing Gust Denial**
+- **Life-Denying Hate**
+- **Locust Mana Plague**
+- **Loom-Snarling Deception**
+- **Magnanimous Warning Glyph**
+- **Malfeas Inevitability Technique**
+- **Malfeas Mythos Exultant**
+- **Mere Wounds Mocked**
+- **Nemesis Self Imagined Anew**
+- **Noon as Night Evocation**
+- **Oath-shattering Strike**
+- **One Hand Fury**
+- **Opened Eye Of The Hurricane**
+- **Our Little Secret**
+- **Pattern-Reassertion Touch**
+- **Pellegrina's Fury**
+- **Penitents Like Scattered Grains**
+- **Precision Thought-Force Exercise**
+- **Principle-Invoking Onslaught**
+- **Purity Of Madness Defense**
+- **Raging Behemoth Charge**
+- **Rapacious Virtue Respiration**
+- **Rebuking Impudent Arms**
+- **Retribution Will Follow**
+- **Sacred Kamilla's Inhalation**
+- **Sand-Scoured Society Infliction**
+- **Sand-Slip Trick**
+- **Sandstrike Blast**
+- **Scar-Writ Saga Shield**
+- **Scarlet Rapture Shintai**
+- **Scorpion-Tailed Mirage Technique**
+- **Scoured Perfection Of Form**
+- **Screaming Meat Shield**
+- **Selfishness Is Power**
+- **Shadow Slave Extraction**
+- **Shadow Spite Curse**
+- **She Who Lives In Her Name Factual Determination Analysis**
+- **She Who Lives In Her Name Inevitability Technique**
+- **She Who Lives In Her Name Mythos Exultant**
+- **Skyfire-Seizing Repast**
+- **Slave-spawn Summons**
+- **Soul-Sand Devil Shintai**
+- **Soul-Sieve Transmutation**
+- **Soul-twisting Defilement Radiance (adamant Circle)**
+- **Spawning Pit Sanctification**
+- **Spite-Fed Wounding Nimbus**
+- **Stone-Flayer Touch**
+- **Sublimation Of Ordained Purpose**
+- **Talent Theft Internalization**
+- **Temple Self Apotheosis**
+- **Tenebrous Apotheosis Shintai**
+- **The Ebon Dragon Inevitability Technique**
+- **The Ebon Dragon Mythos Exultant**
+- **Thousandfold Typhoon Hand**
+- **Threat-Monitoring Excitement**
+- **Tool-Transcending Constructs**
+- **Transcendent Desert Creature**
+- **Ultimate Darkness Internalization**
+- **Unfair Excellence Endowment**
+- **Unimpeded Perfection Of Exertion**
+- **Universal Precept Shroud (sapphire Circle)**
+- **Unquestionable Yozi Authority**
+- **Unseen Force Application**
+- **Unshattered Tongue Perfection**
+- **Untouchable Infinitude Reflection**
+- **Verdant Emptiness Endowment**
+- **Vitriolic Corona Endowment**
+- **Wayward Divinity Oversight**
+- **Wholeness Rightly Assumed**
+- **Wickedness Beyond Life**
+- **Will-Crushing Force**
+- **Wind-born Stride**
+- **Wind-Carried Passion**
+- **Withered Soul Wastes**
+- **Witness To Darkness**
+- **World Chains Geas**
+- **World-breaker Grip**
+- **Wrath-Stoked Bonfire Soul**
+- **Wretched Vile Lies**
+
+---
+
+## Ink Monkeys
+
+### Fully Functional (20)
+
+(none listed in source document)
+
+### Partial Functionality (0)
+
+(none)
+
+### Narrative Only (207)
+
+(none listed in source document)
+
+---
+
+## Lunar
+
+### Fully Functional (59)
+
+- **Any-Trinket Allure** — `WP recovery`
+- **Armor-Forming Technique** — `soak bonus`
+- **Beast Spirit Defense** — `Perfect Defense`
+- **Bruise-Relief Method** — `healing roll`
+- **Celestial Circle Sorcery** — `initiation grant`
+- **Claws of the Silver Moon** — `weapon attack`
+- **Cold Breath Of The Moon** — `WP recovery`
+- **First Appearance Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Charisma Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Dexterity Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Intelligence Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Manipulation Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Perception Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Stamina Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Strength Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Wits Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **Flaw-Finding Examination** — `attack bonus`
+- **Foe-Marking Style** — `status effect`
+- **Ferocious Biting Tooth** — `halvesParryDV` — halves target Parry DV (floor) via `halvesParryDV: true`; wired in `exalted-roll.mjs` Step 4 DV halving block
+- **Form-Destroying Touch** — `status effect`
+- **Glance-Oration Technique** — `speed modifier`
+- **Hide-Toughening Essence** — `soak bonus`
+- **Inviting the Winter Wolf** — `status effect`
+- **Invulnerable Moonsilver Carapace** — `soak bonus`
+- **Limb-Shielding Growth** — `DV bonus`
+- **Lion's Roar Rebuke** — `target penalty`
+- **Many-Armed Monkey Style** — `extra actions`
+- **Might-Bolstering Blow** — `mote recovery`
+- **Molted Feather-Weight Technique** — `attack bonus`
+- **Moth-To-Flames Defense** — `status effect`
+- **Nature-Reinforcing Allocation** — `health levels`
+- **Ox-Body Technique** — `health levels`
+- **Predator Is Prey Mirror** — `target penalty`
+- **Prey-Hobbling Bite** — `target AE`
+- **Roused Bear Throw** — `status effect`
+- **Second Appearance Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Charisma Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Dexterity Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Intelligence Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Manipulation Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Perception Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Stamina Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Strength Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Wits Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Shell-Crushing Atemi** — `ignoresHardness` — sets hardness to 0 for this attack via `ignoresHardness: true`; wired in `exalted-roll.mjs` before soak application
+- **Silver-Swift Retort** — `speed modifier`
+- **Steadfast Yeddim Meditation** — `wound reduction`
+- **Terrestrial Circle Sorcery** — `initiation grant`
+- **Third Appearance Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Charisma Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Dexterity Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Intelligence Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Manipulation Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Perception Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Stamina Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Strength Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Wits Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Wasp Sting Blur** — `speed modifier`
+
+### Partial Functionality (7)
+
+- **Impressions of Strength** — `status effect (partial)` — only the Mighty Ram Practice edge (forced knockback check via `statusApply`) is wired; four other purchasable edges (Ogre's Loving Caress, Rock-to-Pebbles Attitude, Undeniable Might, Birth of Flight) are not captured.
+- **Ferocious Guardian Beast Stance** — `perfectDefenseType: "parry"` — perfect parry wired; Defend-Other restriction and Flaw of Invulnerability are narrative
+- **Flowing Body Evasion** — `perfectDefenseType: "dodge"` ✓ **Fixed** — perfect dodge now active including vs. Undodgeable attacks.
+- **(Directional) Mastery Technique** — `statusApply { status: "Crippling" }` present but wrong field type; charm grants environmental damage immunity in chosen direction — `statusApply` cannot model immunity. **`statusImmunity` array field now exists and is consumed**; pack data update needed: replace `statusApply` with `statusImmunity: ["environmental-<direction>"]` using the appropriate status ID.
+- **Snarling Watchdog Retribution** — `moteRecovery { event: "onAllyAttacked", action: "gainOverdrive", perDamageLevel: true, maxRecovery: 10 }` partially wired for Overdrive gain when an ally takes damage; `charmType` also needs fixing from `"supplemental"` to `"permanent"`.
+- **Irresistible Silver Spirit** — `socialSuccessBonus: 1` present in JSON; **`socialSuccessBonus` IS consumed in `rollAttributeAbility`** — this charm is Fully Functional for social rolls. Non-social mechanics remain narrative.
+- **God-Cutting Essence** — `harmImmaterial: true` ✓ **Fixed** — dematerialized gate bypass now wired in `rollAttack`; spirit attacks fully functional.
+
+### Narrative Only (308)
+
+- **Adder Fang Method**
+- **Agitation of the Swarm Technique**
+- **Air Body Style**
+- **All-Encompassing Sorcerer's Sight**
+- **Animal and Training Charms Loyal Beast-friend Enlightenment**
+- **Argent Muse Approach**
+- **Argent Weaver Art**
+- **Armor-Rending Claw Fist**
+- **Bear Sleep Technique**
+- **Beast-Lords of the Blessed Isle**
+- **Becoming Water's Envy**
+- **Besieging the Bastion of Form**
+- **Bird Falls From Flock Targeting**
+- **Blinking Eye of Chaos**
+- **Blood on the Wind**
+- **Blood on the Wind**
+- **Blood-Kin Sense**
+- **Boundary-Marking Meditation**
+- **Breath-Drinking Executioner Attack**
+- **Burgeoning Wyld Infliction**
+- **Burrowing Devil Strike**
+- **Butterfly Eyes Defense**
+- **Butterfly Eyes Enhancement**
+- **Butterfly Eyes Face**
+- **Butterfly Eyes Fist**
+- **Butterfly Eyes Tread**
+- **Cat-Face Presentation**
+- **Cat-Falling Attitude**
+- **Charismatic Lunar Trick**
+- **Chattering Magpie Inflection**
+- **Clay-Wetting Practice**
+- **Cloud-Walking Stance**
+- **Clover Can't Be Found**
+- **Cobra Eye Method**
+- **Cobra Hypnotic Method**
+- **Coiled Serpent Strikes**
+- **Coiled Serpent Strikes**
+- **Commanded to Fly**
+- **Concealment Charms**
+- **Consumptive Worm Hungers**
+- **Counting the Elephant's Wrinkles**
+- **Crafting Charms**
+- **Creating the Wolf Attitude**
+- **Culling the Pride**
+- **Cunning Porcupine Defense**
+- **Deadly Mantis Practice**
+- **Defeated Technique Mastery**
+- **Den Mother Method**
+- **Den Warden Prana**
+- **Devil Body, Terror Face**
+- **Devil-Restraining Grip**
+- **Diligent Hive Imitation**
+- **Diving Hawk Inspiration**
+- **Dog-Tongue Method**
+- **Donning the Rainbow Mantle**
+- **Dreams and Expectations Stance**
+- **Durable Battle-Mind**
+- **Eagle Eye Advantage**
+- **Eagle-Fish Transition Prophecy**
+- **Endurance Charms Moonsilver Absorption**
+- **Environmental Charms**
+- **Erudite Beast-mind Expansion**
+- **Essential Moonsilver Affinity**
+- **Eternal Wyld Gift**
+- **Evading the Spider's Eye**
+- **External Hide Perfection** — permanently enhances all (Directional) Mastery Technique Charms; no automation (wrong `moteRecovery` field from description corruption must be removed; actual mechanic has no applicable field)
+- **Eye and Fingertip Wisdom**
+- **Eye of the Cat**
+- **Eye on the Spider**
+- **Eyes As Moonbeams Method**
+- **Eyes of the Cat**
+- **Face of the Moon Concealment**
+- **Falling Leaf Distraction**
+- **False Burrow Gift**
+- **False Burrow Pursuit**
+- **Feeding the Bear Progression**
+- **Fellow Hound Insight**
+- **Feral Cat Tread**
+- **Feral Smile Tactic**
+- **Fertile Breath Inversion**
+- **Finding The Needle's Eye**
+- **First in School Assumption**
+- **Fish or Fowl Gestation**
+- **Flawless Appearance Focus**
+- **Flawless Charisma Focus**
+- **Flawless Dexterity Focus**
+- **Flawless Intelligence Focus**
+- **Flawless Manipulation Focus**
+- **Flawless Perception Focus**
+- **Flawless Stamina Focus**
+- **Flawless Strength Focus**
+- **Flawless Wits Focus**
+- **Flesh-Sculpting Art**
+- **Flesh-Tearing Entanglement**
+- **Flight Of The Sparrow**
+- **Flowing Body Ascension**
+- **Fluid Essence Refinement**
+- **Foe-Turning Rebuke**
+- **Foot-Trapping Counter**
+- **Forgetful Victim Prana**
+- **Form-Fixing Method**
+- **Forsaking the Blood Posture**
+- **Frenzied Bear Fortification**
+- **Friend of the Plague**
+- **Frozen Ripple Lair**
+- **Furious Hound Pursuit**
+- **Furious Unhappy Recourse**
+- **Gnawing Mouse Malaise**
+- **God-body Consumption**
+- **God-body Dissection**
+- **Golden Tiger Stance**
+- **Graceful Crane Stance**
+- **Grandfather Spider Majesty**
+- **Greedy Mosquito Bite**
+- **Ground-Denying Defense**
+- **Halting the Scarlet Flow**
+- **Hard-Nosed Denial Style**
+- **Harmony with Reality Technique**
+- **Healing Charms Purging the Tarnished Silver**
+- **Heaven-Spanning Staff of the Monkey King**
+- **Heightened (Sense) Method**
+- **Herd Reinforcement Stance**
+- **Herd-Strengthening Invocation**
+- **Herd-strengthening Tactic**
+- **Heron Sheds Rain**
+- **Hibernation of the Dog**
+- **Hide of the Cunning Hunter**
+- **Holistic Knowledge Transmission**
+- **Hungry Eagle Method**
+- **Implausible Lunar Panoply**
+- **Impossible Appearance Improvement**
+- **Impossible Charisma Improvement**
+- **Impossible Dexterity Improvement**
+- **Impossible Intelligence Improvement**
+- **Impossible Manipulation Improvement**
+- **Impossible Perception Improvement**
+- **Impossible Stamina Improvement**
+- **Impossible Strength Improvement**
+- **Impossible Wits Improvement**
+- **Indestructible Recursive Design**
+- **Inevitable Genius Insight**
+- **Inevitable Spoor Discovery**
+- **Inexplicable Lunar Wonders**
+- **Insight Charms**
+- **Instinct Memory Insertion**
+- **Instinct-Driven Beast Movement**
+- **Instinctive Appearance Unity**
+- **Instinctive Charisma Unity**
+- **Instinctive Dexterity Unity**
+- **Instinctive Essence Prediction**
+- **Instinctive Intelligence Unity**
+- **Instinctive Manipulation Unity**
+- **Instinctive Perception Unity**
+- **Instinctive Stamina Unity**
+- **Instinctive Strength Unity**
+- **Instinctive Wits Unity**
+- **Intimacy of the Hunter and the Prey**
+- **Invisible Warren Creation**
+- **Iron Tyrant Impact**
+- **Jaws of the River Dragon**
+- **Keen (Sense) Technique**
+- **Keen Sight Technique**
+- **Labyrinth of the Beast**
+- **Last Warrior's Unity**
+- **Laughing Into the Teeth of Madness**
+- **Leaf-Falling Scrutiny**
+- **Lesson of the Winter Wolf**
+- **Lessons in the Blood**
+- **Light-Footed Mountain Goat Stance**
+- **Lightning Flash Might Methodology**
+- **Lightning Stroke Attack**
+- **Lightning-Calling Challenge**
+- **Limitless Argent Protectorate**
+- **Lion's Voice Command**
+- **Lodestone Reckoning Manner**
+- **Lost Mirror Flight**
+- **Luna's Blessed Hands**
+- **Luna's Fortitude**
+- **Lunar Blade Reconfiguration**
+- **Lunar Eclipse Technique**
+- **Maintaining the Pack**
+- **Mandate Of The Hungry Mouse**
+- **Many-Pockets Meditation**
+- **Mask of White Jade**
+- **Meerkat Alertness Practice**
+- **Mind-Blanking Fear Technique**
+- **Mirror Sight Dismay**
+- **Mirror-shattering Word**
+- **Mist-Walking Prana**
+- **Monkey Shaping Emulation**
+- **Moon And Earth Blessing**
+- **Moon Follows Sun Assurance**
+- **Moonlight Curtain Drawn**
+- **Moonlight Hunt**
+- **Moonsilver Stomach Conversion**
+- **Morning Blossoms Blooming**
+- **Mother Grizzly Attitude**
+- **Motive-Dissecting Eye**
+- **Mystic Butterfly Fraud**
+- **Nest Names the Wasp**
+- **New Friend Aroma**
+- **Observed Predator Instinct**
+- **Octopus And Spider Barrage**
+- **One of the Herd**
+- **Outland-Navigating Guile**
+- **Outworld-Forsaking Stance**
+- **Pack And Flock Guidance**
+- **Pack Instinct Affirmation**
+- **Perfect Fear Scent**
+- **Perfect Outsider Understanding**
+- **Perfect Symmetry**
+- **Perfection of the Mockingbird**
+- **Phantom Crossfire Feint**
+- **Predator and Prey Recognition**
+- **Predator Distraction Method**
+- **Predator Distraction Method**
+- **Predator's Insight**
+- **Ranging Wolf Marking**
+- **Rapid-Speech Technique**
+- **Rats in the Basement Style**
+- **Relentless Lunar Fury**
+- **Resisting the Lure of Madness**
+- **Riding The Secret Wind**
+- **Righteous Lion Defense**
+- **Ritual of Lunar Stability**
+- **River Reflects Desire**
+- **Running Through the Herd**
+- **Sacred Guardian Renewal**
+- **Sacred Guardian Renewal**
+- **Scathing Lunar Condemnation**
+- **Scent Of All Nations Attitude**
+- **School Becomes Shark Formation**
+- **School in the Reeds Technique**
+- **Scorpion and Toad Absolution**
+- **Scorpion and Toad Assumption**
+- **Scorpion and Toad Immunity**
+- **Scorpion and Toad Mastery**
+- **Secret Speech Method**
+- **Secure Cat Stepping**
+- **Secure Den Prana**
+- **Sense-Borrowing Method**
+- **Sensing The Deadly Flow**
+- **Serpent's Tooth Reply**
+- **Sharing the Gifts of Luna**
+- **Shifting Penumbra Stance**
+- **Silver And Gold Span The Heavens**
+- **Silver Blood Infusion**
+- **Silver Coin Bargain**
+- **Silver Lunar Resolution**
+- **Snake Body Technique**
+- **Snake-vine Integration**
+- **Soldier Bee Emulation Extraction**
+- **Speed and Extra Action Charms Unhesitant Scorpion Lash**
+- **Spirit-Maiming Essence Attack**
+- **Spreading The Wyld Roots**
+- **Stance-as-thought Stride**
+- **Star Falls Through**
+- **Still Pond Infliction**
+- **Stone Rhino's Skin**
+- **Subduing the Honored Foe**
+- **Subtle Chameleon Practice**
+- **Subtle Silver Command**
+- **Sunset Hibiscus**
+- **Tearing Claw Atemi**
+- **Terrible Steel-Rending Talons**
+- **Terrible Wolverine Onslaught**
+- **Terrifying Lust Infliction**
+- **Territory Charms Native Son's Grace**
+- **The Spider's Trap Door**
+- **Thieving Magpie Prana**
+- **Third-Veil Suggestion**
+- **Thousand Streams Defender**
+- **Thousandfold Wasp Dance**
+- **Throat-Baring Hold**
+- **Tiger and Seahorse Dynasty**
+- **Tiger and Sultan's Daughter**
+- **Time-Bending Chrysalis**
+- **Time-Sheltered Cove**
+- **Topiary Culture Meditation**
+- **Treasure as Trash Misdirection**
+- **True-to-the-Pack Dedication**
+- **Twin-Fang Technique**
+- **Unnoticed Confusion Attack**
+- **Unstoppable Beast-warrior Indoctrination**
+- **Unstoppable Juggernaut Incarnation**
+- **Unstoppable Lunar Wound**
+- **Vigilant Mastiff Technique**
+- **Walking On Moonlight**
+- **Wary Swallow Method**
+- **Wasp Of The Labyrinth Trick**
+- **Wasp-Binding Method**
+- **Watchful Spider Stance**
+- **Weapon-Shaping Method**
+- **Weapon-Trapping Body Dominion**
+- **Wind-Dancing Method**
+- **Wind-Wings Carry Technique**
+- **Withdrawal of Assumptions**
+- **Wolf Ear Advantage**
+- **Wolf Eye Advantage**
+- **Wolf Pack Training Technique**
+- **World-bending Guardian Attentiveness**
+- **Worlds-Within Cocoon Tactic**
+- **Worry The Bone**
+- **Wound-Mastering Body Evolution**
+- **Wyld Migration Formation**
+- **Wyld-Sensing Instincts**
+- **Yeddim's-Back Method**
+
+---
+
+## Martial Arts
+
+### Fully Functional (51)
+
+- **All-Consuming Rampage Release** — `WP recovery`
+- **Arc Blinding Assault** — `status effect`
+- **Avalanche Method** — `target AE`
+- **Bone-Shattering Blow** — `status effect`
+- **Breath-Seizing Technique** — `target AE`
+- **Cobra Form** — `status effect`
+- **Consuming Might Of The Fire Dragon** — `speed modifier`
+- **Crushing Pestle Atemi** — `status effect`
+- **Crouching Tiger Stance** — `incomingAttackDicePenalty` `counterattack` — `incomingAttackDicePenalty: 2` reduces attacker's pool by 2 via `aggregateIncomingAttackDicePenaltyFromCharms`; `Counterattack` keyword triggers Step 9 defender UI
+- **Death-Pattern Sensing Attitude** — `DV bonus`
+- **Fists Of Iron Technique** — `attack bonus`
+- **Five-Dragon Wrath** — `extra actions`
+- **Flexing The Emerald Claw** — `status effect`
+- **Flight Of Mercury** — `speed modifier`
+- **Floating Target Lock** — `target penalty`
+- **Foe-Blinding Jab** — `status effect`
+- **Gear Catches Gear Defense** — `DV bonus`
+- **Grievous Agony Attack** — `target AE`
+- **Hammer On Iron Technique** — `extra actions`
+- **Hungry Gear-Tooth Attack** — `status effect`
+- **Hypnotic Swaying Motion** — `status effect`
+- **Infernal Monster Expansions Hero-Sundering Hands** — `status effect`
+- **Iron Maiden's Embrace** — `status effect`
+- **Ivory Obstruction Kata** — `status effect`
+- **Joyful Cessation Of Restraint** — `extra actions`
+- **King Cobra Strikes** — `status effect`
+- **Marked By Eternity** — `mote recovery` `WP recovery`
+- **Metal Storm** — `extra actions`
+- **Mind-Over-Body Meditation** — `healing roll`
+- **Perfection Of Earth Body** — `wound reduction`
+- **Pounding Surf Style** — `WP recovery`
+- **Rabble-Terrorizing Puissance** — `WP recovery`
+- **Rabid Beast Attitude** — `wound reduction`
+- **Retribution Will Follow** — `wound reduction`
+- **Rolling With The Wind Method** — `status effect`
+- **Searing Fist Attack** — `target penalty` `target AE`
+- **Shadow Foot Trap** — `status effect`
+- **Smoldering Rage Beast** — `WP recovery`
+- **Solar Combination** — `extra actions` `target penalty`
+- **Soul Mastery** — `status effect`
+- **Soul-Consuming Transcendence** — `healing roll` `status effect`
+- **Storm-Calming Embrace** — `status effect`
+- **Swaying Grass Dance Form** — `DV bonus` `speed modifier`
+- **Teahouse-Shattering Symphony** — `extra actions`
+- **Thunderclap Rush Attack** — `status effect`
+- **Tornado Offense Technique** — `extra actions`
+- **Touch Of Finality** — `status effect`
+- **Unassailable Lightning Dance** — `DV bonus`
+- **Unmoving Mountain Stance** — `status effect`
+- **Unnatural Shambling Deftness** — `extra actions`
+- **Wind Dragon Speed** — `speed modifier`
+
+### Partial Functionality (23)
+
+- **Thousand Claw Infliction** — `rateBonus: { enabled: true, formula: "99" }` ✓ **Fixed** — effectively-infinite Rate wired via `form-charms.mjs` + `flurry-declaration-dialog.mjs`
+- **Armor-Penetrating Fang Strike** — `ignoresArmor` — `ignoresArmor: true` wired through `charm-combat-math.mjs:35` → `exalted-roll.mjs:1197` → `attack-math.mjs:122`; boolean bypasses all armor soak whereas charm only ignores up to (Strength) soak — over-generous but functional
+- **Black Dragon Coils** — `perfectDefenseType: "parry"` — perfect parry wired; other Sidereal MA mechanics remain narrative
+- **Boulder-of-Intentions Rush Attack** — `rawDamageBonus: { enabled: true, formula: "@martialarts + @ess" }` — (MA + Essence) raw damage wired; charge-movement and −1 penalty are narrative
+- **Crossed Wings Denial** — `perfectDefenseType: "parry"` — perfect parry wired; escalating mote cost and no-attack flaw are narrative
+- **Disarming Rebuke** — `attackSuccessBonus: 2` — +2 auto-successes on the counterattack wired; disarm type and reflexive throw are narrative
+- **Falling-Without-Fear Assault** — `rawDamageBonus: { enabled: true, formula: "@ess" }` — Essence raw damage wired; fall condition and minimum-damage boost are narrative
+- **Fivefold Shadow Hand Form** — `harmImmaterial: true` — dematerialized elemental interactions wired; Essence attack-dice bonus and Stealth bonus remain narrative
+- **Flying from Life** — `rawDamageBonus: { enabled: true, formula: "@ess" }` — Essence raw damage wired; Unblockable spear / Undodgeable bow condition is narrative
+- **Flying Mantis Kick** — `extraSuccessMultiplier: 2` — extra successes count double for damage wired; travel-distance is narrative
+- **Life-Severing Blow** — `rawDamageBonus` — adds (Essence) to raw damage pool (`rawDamageBonus: { enabled: true, formula: "@essence" }`); minimum damage / Overwhelming tag and Shaping-death effect are Narrative
+- **Lightning Runs More Slowly** — `rawDamageBonus: { enabled: true, formula: "3" }` — +3 raw damage wired; charge-attack condition is narrative
+- **Marukan Warriors' Hospitality** — `attackSuccessBonus: 1` — +1 auto-success on clinch attack wired; environmental penalty elimination is narrative
+- **Mother Disobeys Father** — `rangeMultiplier: 2` — range doubling wired; Ess4+ tripling is narrative
+- **Ox-Stunning Blow** — `target penalty` — penalty application partially wired; full knockback/stun mechanic not automated
+- **Ripple in the Silvered Glass** — `perfectDefenseType: "dodge"` — perfect dodge wired; attacker WP-contest is narrative
+- **Serpentine Evasion** — `dvBonus` — DV bonus wired but applicability condition or formula incorrect
+- **Shockwave Technique** — `moteRecovery` `statusApply` `dvBonus` `willpowerRecovery` — multiple mechanic fields present; at least one consumer misconfigured or references wrong trigger
+- **Throne Shadow Form** — `harmImmaterial: true` — dematerialized-target attacks wired; shadow-finger coordination remains narrative
+- **Thumbnail Spider March** — `harmImmaterial: true` — dematerialized-target attacks wired; spider-walk traversal remains narrative
+- **Tiger Form** — `rawDamageBonus: { enabled: true, formula: "@martialarts" }` — Martial Arts score added to raw damage wired; soak bonus and lethal-damage/prone-fighting effect are narrative
+- **Untouchable Purpose** — `perfectDefenseType: "parry"` — perfect parry wired; Flaw of Invulnerability (no movement) remains narrative
+- **Wisdom of the Celestial Crane** — `postSoakDamageBonus: { enabled: true, formula: "@ess" }` + `targetWillpowerDrain: { enabled: true, formula: "1" }` — Essence post-soak damage and WP drain on hit wired; Emotion Intimacy formation on Incapacitated/last WP is narrative
+
+### Narrative Only (668)
+
+- **(element) Adept Gesture**
+- **(element) Apprentice Gesture**
+- **(type) Exalt Ways (you Pan)**
+- **A Man Is Not a Man**
+- **Adamantine Fists of Battle**
+- **Air Dragon Form**
+- **Air Dragon's Sight**
+- **Alehouse Memory Stance**
+- **All-Consuming Rampage Release**
+- **All-encompassing Discussion**
+- **An End to Darkness**
+- **An Oath of Presence**
+- **Angry Maiden Mantle**
+- **Angry Predator Frenzy Style**
+- **Aria of Tranquility**
+- **Armageddon Nightmare Duel**
+- **Armageddon Nightmare Duel**
+- **Armor-Rending Claw Fist**
+- **Armor-Shattering Strike**
+- **Ascendant Battle Visage**
+- **Astrology Interruption Method (hua Ji)**
+- **Attractive Floor-greasing Posture**
+- **Avenging Wind Strike**
+- **Azure Abacus Meditation**
+- **Beak Spears Frog**
+- **Beauty Is in the Eye**
+- **Beholding the Composed Face**
+- **Bending the Mirror**
+- **Beyond-the-idol Perfection**
+- **Bird-of-paradise Whistles in the North**
+- **Birdsong Over Blades**
+- **Birth of the Perfect Ego Juggernaut**
+- **Biting Remark**
+- **Black Claw Form**
+- **Black Shards Fall Like Ice**
+- **Blade Of The Battle Maiden**
+- **Bleeding Crescent Strike**
+- **Blessing of Jeweled Vambraces and Mantle**
+- **Blessing of Righteous Solar Spark Meditation**
+- **Blinded by Laughter**
+- **Blood Heralds Death**
+- **Blood Heralds Death**
+- **Blood-Freezing Technique**
+- **Blood-Scenting Hunger**
+- **Bloodied King Rebuke**
+- **Blossom of Inevitable Demise Technique**
+- **Blow-concealing Gesture Technique**
+- **Body of War Meditation**
+- **Bonds of Unbreakable Ice Technique**
+- **Border of Kaleidoscopic Logic Form**
+- **Bottomless Depths Defense**
+- **Boulder-crushing Grasp**
+- **Bounding Beast Advance**
+- **Bounding Beast Advance**
+- **Brand of Obedience**
+- **Break The Storm**
+- **Breath and Essence Control**
+- **Breath Of The Fire Dragon**
+- **Breathing on the Black Mirror**
+- **Call-to-the-blade-of-righteousness Mantra**
+- **Cancel The Apocalypse**
+- **Cannibalistic Heritage Technique**
+- **Capability-enhancing Potion Meditation**
+- **Caress of 1,000 Hells**
+- **Cast Down Stars Condemnation**
+- **Cautious Comments**
+- **Ceaseless Arguments**
+- **Ceaseless Progressive Arguments**
+- **Celestial Godbody Understanding**
+- **Celestial Monkey Form**
+- **Celestial Tiger Hide**
+- **Central Pillar Attack Pattern Mastery**
+- **Chained Thunder Strike**
+- **Challenge's Answer**
+- **Charcoal March of Spiders Form**
+- **Charm Redirection Technique (an)**
+- **Charm-Smothering Technique**
+- **Chimerical Ascension**
+- **Citrine Poxes of Contagion Form**
+- **Clarity-of-mind Moment**
+- **Cleansing Flame Strike**
+- **Clear Eyes Defense**
+- **Close Your Eyes and Look**
+- **Cloud of Ebon Devils**
+- **Cloud Treading Method**
+- **Cobra-Eye Splendor**
+- **Coercion by Any Means**
+- **Command of Quiescence**
+- **Conclusion-Pursuing Approach**
+- **Conductive Principle Of Authority**
+- **Consuming Entropy Strike**
+- **Convulsive Displacement Infectious Atemi**
+- **Crack The Sky**
+- **Crackling Arc Of Retribution**
+- **Crane Form**
+- **Crashing Wave Style**
+- **Crashing Wave Throw**
+- **Crimson Leaping Cat Technique**
+- **Crimson Palm Counterstrike**
+- **Crimson Pentacle Blade Form**
+- **Crossing Plutonian Shores**
+- **Crosswind Offense**
+- **Crowned Sun Form**
+- **Crushing Claw Technique**
+- **Crushing Glacier Prana**
+- **Crystal Chameleon Form**
+- **Currents Sweep To Sea**
+- **Dance of the Howling Magma Sprites**
+- **Dance of the Hungry Spider**
+- **Dancing with Strife Technique**
+- **Dark Claws Seize Dark Hearts**
+- **Dark Messiah Form**
+- **Daunting The False Savior**
+- **Day and Night Kata**
+- **Dead Man's Stand**
+- **Deadliest of All Weapons**
+- **Deadly Starmetal Offensive (ji)**
+- **Death Between Heartbeats**
+- **Death From Nowhere Method**
+- **Death-Devouring Sadism**
+- **Death-Devouring Sadism**
+- **Death-Dreaming Flux**
+- **Death-Parrying Stroke**
+- **Demesne and Manse Form (chung Ting)**
+- **Demesne Emulation Practice (kao)**
+- **Demure Carp Feint**
+- **Den Mother Method**
+- **Disarming Strike Prana**
+- **Disjointed Essence Infectious Atemi**
+- **Dissolution of Value**
+- **Distracting Finger-gesture Attack**
+- **Doe Eyes Defense**
+- **Doldrums-induced Tempo**
+- **Dome-Shattering Smite**
+- **Dragon Coil Technique**
+- **Dragon-Spawned Demon-Monster**
+- **Draw Forth Every Shard**
+- **Draw Forth One Shard**
+- **Dread Scale Fascination**
+- **Dream Ravager Hand**
+- **Dreaming Pearl Courtesan Form**
+- **Dreamwalker Kata**
+- **Driving the Point Home**
+- **Drowning Embrace**
+- **Drowning-In-Blood Technique**
+- **Drunken Monk Finds His Sandal**
+- **Drunken Monk Loses His Sash**
+- **Dual Scarlet Blossom Technique**
+- **Dulcet Nightingale Form**
+- **Earth Dragon Form**
+- **Earthshaker Attack**
+- **Eastern Root Protocol**
+- **Ebon Shadow Form**
+- **Echoes of Infinity**
+- **Ecstatic Tenacity**
+- **Elemental Style Formulation**
+- **Elusive Flicker Evasion**
+- **Empowering Justice Redirection**
+- **Enemies Like Grass**
+- **Enthralling Blow Attack**
+- **Ephemeral Presence Technique**
+- **Essence Fangs And Scales Technique**
+- **Essence Venom Strike**
+- **Essence-disrupting Infectious Atemi**
+- **Essence-Dousing Wave Attack**
+- **Essence-Igniting Nerve Strike**
+- **Essence-shattering Typhoon**
+- **Eternal Infatuation Dance**
+- **Eternal Monstrous Hunt**
+- **Eternal Monstrous Hunt**
+- **Even Blade Form**
+- **Eyes Of The Wood Dragon**
+- **Fading Sun Form**
+- **Fallen Ivory Defense**
+- **Fallen Star Fury**
+- **Falling Blossom Form**
+- **Falling Rockslide Onslaught**
+- **Falling Scythe Flash**
+- **False Crane Posture**
+- **False-shell Emollient Attack**
+- **Fantasy**
+- **Fear of Foretold Fury**
+- **Fear Of Foretold Fury**
+- **Fearless Frenzy Attitude**
+- **Fearless Frenzy Attitude**
+- **Feather-Stirred Arrow Deflection**
+- **Fervent Night Phantasm**
+- **Feverish Essence Discharge Atemi**
+- **Fiery Garda Force Attack**
+- **Fiery Hand Attack**
+- **Finger-stealing Handshake**
+- **Fire Dragon Form**
+- **Fire Dragon Form**
+- **First Pulse Form**
+- **Fists Of The Old Ones**
+- **Five Directions Formation Protocol**
+- **Five Jade Fury (zhou)**
+- **Five Knife Fist**
+- **Five-Dragon Blocking Technique**
+- **Five-Dragon Claw**
+- **Five-Dragon Fist**
+- **Five-Dragon Form**
+- **Five-Dragon Fortitude**
+- **Five-Dragon Invulnerability**
+- **Five-Dragon-Force Blow**
+- **Flame-eater Stance**
+- **Flame-Flicker Stance**
+- **Flaming River Burns the Boat**
+- **Flare of Invulnerability Method**
+- **Flash-Fire Technique**
+- **Flashing Leaves Evasion**
+- **Flashing Passage**
+- **Flashing Zephyr Speed Stance**
+- **Flawed Dedication Consent**
+- **Fleeting Wings of Dust**
+- **Flesh-Rending Gear Technique**
+- **Flickering Corona Barrier**
+- **Flickering Moonsilver Approach (lu)**
+- **Floating Nymph Grace Evasion**
+- **Flow From The Rocks**
+- **Flow Reversal Strike**
+- **Flow-breaking Strike**
+- **Flowing Kata Form**
+- **Flowing Mirror of Opposition Technique**
+- **Flowing Water Defense**
+- **Flurry of August Leaves Concentration**
+- **Fluttering Cry of Warning**
+- **Foolish Inattentiveness (smoky Breeze Mountain Kata)**
+- **Foot-Trapping Counter**
+- **Force Of The Mountain**
+- **Forging the Armor of Integrity**
+- **Forging the Bond of Fellowship**
+- **Forging the Soul-born Sword**
+- **Forked Tongue Transition**
+- **Fortress of One**
+- **Four Halo Golden Monkey Palm**
+- **Four Halo Golden Monkey Realignment**
+- **Four Magical Materials Form (hou Tui)**
+- **Fragrant Petal Fascination Kata**
+- **Freeing the Father from the Child**
+- **Full-stroked Ramming Kick**
+- **Furious Battle Scythe**
+- **Fury Is Freedom**
+- **Fury Is Freedom**
+- **Games of Divinity Form (wu Ji)**
+- **Garda Takes Flight**
+- **Gentle Touch of the Wicked Hand**
+- **Ghost Scepter Prana**
+- **Ghost-Grounding Blow**
+- **Ghost-Restraining Whirlpool Stance**
+- **Glance and Stride**
+- **Glorious Sidereal Protection**
+- **Glorious Southern Harbinger of War and Fury**
+- **Glory To The Demon-Monster**
+- **God Ways (zuo Gu)**
+- **God-Smashing Blow**
+- **Golden Exhalation Form**
+- **Golden Janissary Form**
+- **Gossamer Understanding**
+- **Graceful Tortoise Technique**
+- **Grandmother Spider Mastery**
+- **Grasping Claw Method**
+- **Grasping Mantis Defense**
+- **Grass Reaping Posture**
+- **Grave Cut**
+- **Great Thinker's Defense Maneuver**
+- **Greatest Killer Attitude**
+- **Groveling Penitence Prana**
+- **Gruesome Wood King Revelry Technique**
+- **Harmony in Opposition Stance**
+- **Haunting Heart-rending Melody**
+- **Hearing the Unspoken Word**
+- **Heart-Ripping Claw**
+- **Heartsong Meditation**
+- **Heaven Thunder Hammer**
+- **Heaven-And-Earth Stairway**
+- **Held-without-hands Perfection**
+- **Hewer-Sharpened Fist**
+- **Hidden Defense**
+- **Honey-coated Admonitions**
+- **Horrific Wreath**
+- **Humbling Enlightenment Commentary**
+- **Hungry Earth Strike**
+- **Hungry Ghost Form**
+- **Hunter Bags the Deer**
+- **Huntsman's Mastery**
+- **Hurricane Combat Method**
+- **Hurried Proof**
+- **I Wasn't There Understanding**
+- **Ignoring Denials of Truth**
+- **Ill Lily Form**
+- **Illustrative Overkill Technique**
+- **Image of Death Technique**
+- **Impatient Slaughter Speed**
+- **Impatient Slaughter Speed**
+- **Impeccable Patterned Deployment**
+- **Impending Silence**
+- **Impenetrable White Shroud**
+- **Impersonal Personal Denature Sting**
+- **Impossible Unseen Strike**
+- **Incautious Point of Contention**
+- **Ineffable Correction**
+- **Inescapable Iron Grip**
+- **Inescapable Nightmare Pursuit**
+- **Inescapable Tumbleweed Prana**
+- **Inevitability Without Finesse**
+- **Inevitable Victory Meditation**
+- **Infernal Monster Form**
+- **Infinite Catalepsis Macramé (solar Circle Spell)**
+- **Inner Dragon Unbinding**
+- **Insatiable Slave Stamina**
+- **Inspiring Battle Hymn**
+- **Instruction in Devotion (or Relentless Persuasion Form)**
+- **Instruction in Good Will (or Victorious Concession Form)**
+- **Instruction in Self (or Meditative Discussion Form)**
+- **Instruction in Spirit (or Forceful Declaration Form)**
+- **Instructive Punishment Method**
+- **Into Infinite Depths**
+- **Introduction to the Stone Prince**
+- **Invoking the Chimera's Coils**
+- **Iris-bulb Discourse**
+- **Iron-arm Block**
+- **Irrepressible Bravery Tactic**
+- **Ivory and Lightning Strike**
+- **Ivory Grace Atemi**
+- **Ivory Pestle Form**
+- **Jade Mountain Form**
+- **Joint-disabling Attack**
+- **Joint-locking Technique**
+- **Joy In Adversity Stance**
+- **Joy in Ownership**
+- **Jubilant Battle Proposition**
+- **Jumping Spider Strike**
+- **Just Another Branch Deceit**
+- **Kaleidoscopic Disrecognition Atemi**
+- **Katabatic Leap Defense**
+- **Kindly Sifu's Quill**
+- **Kiss of the Sun Concentration**
+- **Kiss of the Whip**
+- **Knockout Blow**
+- **Labyrinth-Walking Prana**
+- **Lashing Tempest Palm**
+- **Last Heart Enclosure**
+- **Laugh at the Enemy's Aim (forgotten Misty Mountain Kata)**
+- **Laughing Wounds Form**
+- **Leaf on the Breeze Rhythm**
+- **Leap from Cloaking Shadows Attack**
+- **Leaping Mantis Technique**
+- **Leaping Smash Technique**
+- **Leaping Smash Technique**
+- **Lesson of the Rod**
+- **Lethal Paper Fan Attack**
+- **Light-on-dark Shield**
+- **Light-Treading Technique**
+- **Lightning Draw Stance**
+- **Lightning Hoof Form**
+- **Lightning Mental Armament**
+- **Lightning Strike Style**
+- **Lightning Supremacy Reversal**
+- **Limb-immobilizing Method**
+- **Linear Flight Principle**
+- **Lion Mouse Stratagem**
+- **Live Wire Form**
+- **Living Shield Technique**
+- **Lone Spark Lights the Conflagration**
+- **Loosening Tongues**
+- **Lotus Eye Tactics**
+- **Loving Oration**
+- **Loyal Dancing Lovers Technique**
+- **Lunging Phantom Method**
+- **Maiden and Gambler Stance**
+- **Mantis Form**
+- **Many Raptors Stance**
+- **Maw of Dripping Venom**
+- **Meditation on Judgment**
+- **Meditation on the Enemy**
+- **Meditation on the Heart**
+- **Meditation Upon the Horn**
+- **Meditation Upon the Laurel**
+- **Meditation Upon the Shield**
+- **Meditation Upon the Spear**
+- **Meditative Battlefield Escalation**
+- **Memories of Intimacy**
+- **Moment Of Daana'd**
+- **Monkey Tail Distraction Strike**
+- **Moon-Beast Monster**
+- **Muscle-without-bone Relaxation**
+- **Nest of Living Strands**
+- **Night Breeze Form**
+- **Northern Lotus Petal Discernment Meditation**
+- **Nothing but the Wind (forgotten Smoky Breeze Kata)**
+- **Nowhere to Hide**
+- **Nowhere To Hide**
+- **Nowhere to Run**
+- **Nowhere To Run**
+- **Oath-Shattering Strike**
+- **Obsidian Shards of Infinity Form**
+- **Oldest Secret Revealed**
+- **One Eye Follows the Bird**
+- **One Hand Fury**
+- **One With The Wave**
+- **Open Palm Caress**
+- **Opening the Door**
+- **Orgiastic Fugitive Form**
+- **Orichalcum Sheathing Stance (peng)**
+- **Outrage-Kindling Cry**
+- **Overwhelming Fire Majesty Stance**
+- **Owl Clutches at the Night**
+- **Owl Seizes Mouse**
+- **Panicked Soldier Stampede**
+- **Panicked Soldier Stampede**
+- **Paralyzing Combustion Imbuement**
+- **Paralyzing Touch Attack**
+- **Pasiap Still Stands**
+- **Pasiap's Humility**
+- **Patient Questions**
+- **Pattern Spider Touch**
+- **Peaceful Repose Touch**
+- **Pearlescent Filigree Defense**
+- **Perfect Blazing Blow**
+- **Perfect Reconstruction Method**
+- **Phantom Flamebolt Prana**
+- **Phoenix Flies on Golden Wings Attack**
+- **Pillar of Marble Stance**
+- **Pneuma-sealing Strike**
+- **Poisoned Rat Moves Without Pride**
+- **Post-Traumatic Brutality Roar**
+- **Post-Traumatic Brutality Roar**
+- **Pounding Hammer of Devastation**
+- **Pounding Hammer of Devastation Technique**
+- **Power-Reaping Prana**
+- **Prismatic Arrangement of Creation Form (tao)**
+- **Propitious Martial Arts Alignment**
+- **Purity of Purpose Attack**
+- **Quicksilver Hand of Dreams Form**
+- **Quiet Resolve**
+- **Rabble-Terrorizing Puissance**
+- **Raging Behemoth Charge**
+- **Raging Repartee**
+- **Raging Tiger Pounce**
+- **Rain of Unseen Threads**
+- **Raising The Cobra's Hood**
+- **Rank-Paralyzing Horror Infliction**
+- **Rank-Paralyzing Horror Infliction**
+- **Rapacious Lamprey Technique**
+- **Rapid Rebuttal of the Harsh Tongue**
+- **Rapture in Chains**
+- **Ravaging Blow**
+- **Ravishing the Unworthy Heart**
+- **Razor-Edged Prism Assault**
+- **Reaching Through the Mirror**
+- **Rearing Crane Release**
+- **Reliant Soul Infiltration**
+- **Remembering the Best Times**
+- **Resounding Songbird's Cry**
+- **Resplendent Sash Grapple Technique**
+- **Retribution of Honorable Guardianship Attitude**
+- **Revolving Crescent Defense**
+- **Righteous Devil Form**
+- **Rippling Water Strike**
+- **Riptide Method**
+- **Rising Sun Form**
+- **Rotten Leaf Arrested**
+- **Running Through the Herd**
+- **Sail-furling Invulnerability**
+- **Salamander Licks the Pot**
+- **Sanity-Devouring Night Terror**
+- **Sanity-Devouring Night Terror**
+- **Sapphire Binding Pattern**
+- **Sapphire Veil of Passion Form**
+- **Satisfaction in Emptiness**
+- **Satisfying Idle Fantasy**
+- **Saturnalia Memoriam Kick**
+- **Scarlet Patterned Battlefield Form**
+- **Screaming Meat Shield**
+- **Scuttling Apparition Defense**
+- **Sea Spider Plunge**
+- **Seafaring Hero Form**
+- **Second Impact Flourish**
+- **Secret Lesson Revelation**
+- **Secret of Bright-burning Passion**
+- **Secrets Of Future Strife**
+- **Sensuous Torment**
+- **Sequential Charm Disruption (cai)**
+- **Serenading The Reed**
+- **Seven Points of Weakness Strike**
+- **Seven Storms Escape Prana**
+- **Shadow Lost in the Court**
+- **Shadow Palm Invocation**
+- **Shadow-body Style**
+- **Shadow-stepping Motion**
+- **Shattered Crystal Rebuke**
+- **Shattering Fist Strike**
+- **Shattering the Balance**
+- **Shedding Infinite Radiance**
+- **Shepherd the Leaf**
+- **Shining Sun Form**
+- **Shock and Awe Slam**
+- **Shock And Awe Slam**
+- **Showering Foes with Friendship**
+- **Showing The Cobra's Fangs**
+- **Showing the Secret Hand**
+- **Shrouded Claw Attack**
+- **Shrouding The Body And Mind**
+- **Shrugging Water Dragon Escape**
+- **Sifu's Useful Fingers**
+- **Silken Rope Trick**
+- **Singular Escape Stratagem**
+- **Singular Plumage Riot**
+- **Sky Breaker Throw**
+- **Sledgehammer Fist Punch**
+- **Sleeping Sun Form**
+- **Sliding Glacier Grip**
+- **Slippery Escape Method**
+- **Smashing Tidal Wave Technique**
+- **Smoldering Rage Beast**
+- **Smoldering Wound Attack**
+- **Snake Form**
+- **Snow Follows Winter**
+- **Softening Cruel Tidings**
+- **Solar Hero Form**
+- **Someone Else's Consequence**
+- **Soothing Word of Wisdom**
+- **Soul Fire Shaper Form (qian Jing)**
+- **Soul-enlightening Beneficence**
+- **Soul-Marking Strike**
+- **Speardancer Concentration**
+- **Spell-shattering Palm (li)**
+- **Spine-shattering Bite**
+- **Spirit and Body Purification Touch**
+- **Spirit Over Clouds Approach**
+- **Spirit-Rending Technique**
+- **Spirit-Wracking Method**
+- **Spiritual Perfection**
+- **Spoken in Kindness**
+- **Sprinting Stag Defense**
+- **Stalking Cat Movement Meditation**
+- **Stance Breaker Instinct**
+- **Stand-without-strength Intensity**
+- **Statements of Bent Purpose**
+- **Stem, Branch and Log Approach**
+- **Stentorian Challenge**
+- **Stepping Beyond Light Prana**
+- **Stillness Of Stone**
+- **Stone Dragon's Skin**
+- **Strength of Faith Meditation**
+- **Striking Cobra Technique**
+- **Striking Fury Claws Attack**
+- **Striking Serpent Speed**
+- **Stubborn Jokun Defensive Posture**
+- **Stubborn Monkey Hesitation**
+- **Stuck Rudder Infliction**
+- **Study of Deepest Devotion**
+- **Stunning Deathblow Evasion**
+- **Sun-Suffusing Slag**
+- **Supremacy of War Method**
+- **Sweeping Meadow Awareness Practice**
+- **Swift Stream Prana**
+- **Table-Turning Reversal**
+- **Tangled Weaver's Trap**
+- **Teeth In The Grass Strike**
+- **Terrestrial Hero Form**
+- **Terrible Ascent-driven Beast Form**
+- **Terrible Sail-rending Assault**
+- **Terrifying Battle Shriek**
+- **The Cat Disguise (misty Forgotten Breeze Kata)**
+- **The Circle Screams**
+- **The Disappearing Assassin (forgotten Misty Breeze Kata)**
+- **The Dragon Dies in Bed**
+- **The Dragon Dies Screaming**
+- **The Dragon Succumbs**
+- **The Empress Lives for All**
+- **The Fatal Kiss (forgotten Mountain Mist Kata)**
+- **The Lotus Blossoms**
+- **The Mirror Does Not Lie**
+- **The Mysterious Death (smoky Mountain Breeze Kata)**
+- **The Nameless Assassin (smoky Mist Mountain Kata)**
+- **The Path of the Arbiter Form**
+- **The Quicksilver Staircase**
+- **The Unexpected Death (smoky Forgotten Breeze Kata)**
+- **The Variant Discovered by Resolute Brigada Clutching Eagle Talon**
+- **The Variant of Master Azure Crane Loving Heart Stance**
+- **The Variant of Master Lord Chaowin Registrophe, First of Heaven's Chosen Deep Cut**
+- **The Variant of Master Zu Rat Te Stumbling Inconvenience Attack**
+- **Theft-Of-Essence Method**
+- **Thousand Desire Ribbons**
+- **Thousand Wounds Disassembly**
+- **Thousand Wounds Gear Form**
+- **Thousand Wounds Persistence**
+- **Thousand-hailstone Morning**
+- **Thunderclap Kata**
+- **Tiger-and-bear Awareness**
+- **Tiger-and-bear Unity**
+- **Titan of the Streets**
+- **Titan-Straightening Method**
+- **To the Heart of the Matter**
+- **Torn Lotus Defense**
+- **Touch of Divinity**
+- **Trireme Strikes The Rocks**
+- **Tsunami Force Shout**
+- **Twin Salamander Fist**
+- **Two Cannot Fall**
+- **Two Score Mirror Glance**
+- **Two-fisted Merrymaker**
+- **Unassailable Rebuff Position**
+- **Unbreakable Fascination Kata**
+- **Uncoiling Serpent Prana**
+- **Undefended Assault Method**
+- **Understanding Ecstatic Ways**
+- **Understanding the Foundation**
+- **Unfolding Retribution Stance**
+- **Unhealthy Miasma Stance**
+- **Unnatural Many-step Stride**
+- **Unobstructed Blow**
+- **Untamed Apocalypse Shintai**
+- **Untamed Apocalypse Shintai**
+- **Unthinkable Shining Horror**
+- **Vanished Within the Glass**
+- **Veins of Wood**
+- **Verse of the Martyr**
+- **Victory of the Cheat**
+- **Vindictive Concubine's Pillow Book Understanding**
+- **Violently Advancing Theories**
+- **Violet Bier Of Sorrows Form**
+- **Vituperative Account**
+- **Voice of the Night Bird**
+- **Void Avatar Prana**
+- **Walker-among-irises Perception**
+- **Walking in the Footsteps of Ten Thousand Things**
+- **Walking-on-the-dragon Life Defense**
+- **Wall Climbing Technique**
+- **Water Dragon Form**
+- **Water Spider Bite**
+- **Wave-riding Navy-breaker**
+- **Weapon-Breaking Defense Technique**
+- **Weapon-tuning Resonance**
+- **Weeping Nightingale Form**
+- **Welcoming the Uninvited Guest**
+- **Well-schooled Pedant Defense**
+- **Well-timed Words**
+- **Western Shield Crush Counterattack**
+- **What Have You Learned Barrage**
+- **Where Is Doom Inquisition**
+- **Whirling Pestle Kata**
+- **Whirling Rhythm Revolution**
+- **Whistling Analog Signal**
+- **White Breath in the Cold (smoky Mountain Mist Kata)**
+- **White Reaper Form**
+- **White Veil Form**
+- **Wielding One's Tongue**
+- **Wind Needle Training**
+- **Wings of the Archon (solar Circle Spell)**
+- **Wings Spread to Sky**
+- **Withering Paw Strike**
+- **Without Assumption**
+- **Without Strategy Arrangement**
+- **Without Temptation**
+- **Wood Dragon Form**
+- **Wood Dragon Succor**
+- **Wood Dragon Vitality**
+- **Words Are Not Enough Infliction**
+- **World As Weapon Mastery**
+- **World-Breaker Grip**
+- **World-focus Attunement**
+- **World-Rupturing Blow**
+- **Wrathful Winds Maneuver**
+- **Writhing Blood Chain Technique**
+- **Yellow Dragon Flight**
+
+---
+
+## Sidereal
+
+### Fully Functional (41)
+
+- **Breaking The Wild Mortal** — `WP recovery`
+- **Celestial Circle Sorcery** — `initiation grant`
+- **Essence Thorn Practice** — `weapon attack`
+- **Fateful Archery Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Athletics Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Awareness Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Bureaucracy Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Craft Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Dodge Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Integrity Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Investigation Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Larceny Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Linguistics Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Lore Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Martial Arts Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Medicine Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Melee Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Occult Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Performance Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Presence Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Resistance Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Ride Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Sail Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Socialize Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Stealth Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Survival Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful Thrown Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Fateful War Excellency-- Essence Auspicious** — `Fateful Excellency`
+- **Harmony Of Blows** — `extra actions`
+- **Heartless Maiden Trance** — `wound reduction`
+- **Inexorable Advance** — `wound reduction`
+- **Life Gets Worse Approach** — `attack bonus`
+- **Opportune Shot** — `speed modifier`
+- **Optimistic Security Practice** — `soak bonus`
+- **Ox-Body Technique** — `health levels`
+- **Riding The Dragon** — `WP recovery` `linksNpcCompanion: true`
+- **Serenity In Blood** — `perfect defense`
+- **Someone Else's Destiny** — `capturesMalados: true` `transfersMalados: true`
+- **Terrestrial Circle Sorcery** — `initiation grant`
+- **Unswerving Juggernaut Principle** — `soak bonus`
+- **Willful Weapon Method** — `homingAttack: true`
+
+### Partial Functionality (16)
+
+- **Avoiding The Truth Technique** — `umiCost` — `umiCost: 3` shows 3wp resistance cost on charm activation chat card; +Essence successes on social attacks (Illusion type), scrutiny difficulty increase outside social combat, and errata mechanic distinctions from the Core version are narrative.
+- **Blinding The Boar** — `UMI cost` — `umiCost: 3` shows 3wp resistance cost per action on charm activation chat card; -3 external penalty on all actions targeting the Sidereal requires new schema field (no current "incoming attack penalty" field).
+- **Ceasing To Exist Approach** — `UMI cost` — `umiCost: 3` shows 3wp resistance cost on charm activation chat card; complete identity transformation, Background grants, and social network weaving are narrative.
+- **Defense Of Shining Joy** — `dvBonus formula` — `dvBonus.enabled: true`, `dodgeBonusFormula: "max(@performance - @dodge, 0)"` set; **formula IS evaluated** via `aggregateDVBonusFormulaFromCharms` in the DV getter — primary mechanic is Fully Functional. Dodge MDV increase and auto-success conversion remain narrative.
+- **End Debate** — `UMI cost` — `umiCost: 3` shows 3wp resistance cost on charm activation chat card; Charisma+Bureaucracy attack with Essence auto-successes versus Dodge MDV, errata removal of Essence-immunity restriction, and Strength-variant Icy Hand application are narrative.
+- **Five Seasons Response** — `counterattack` — `Counterattack` keyword and `steps: [9]` present; Step 9 defender UI fires `CounterattackDialog` → `rollAttack(isCounterattack: true)` against the original attacker — basic counterattack **now wired**; full attack reflection (using the exact incoming roll and Charms against the attacker) remains narrative.
+- **Harmonic Completion** — `dvBonus formula` — `dvBonus.enabled: true`, `dodgeBonusFormula: "@performance"` set; **formula IS evaluated** via `aggregateDVBonusFormulaFromCharms` in the DV getter — primary DV mechanic is Fully Functional. Dodge MDV increase and auto-success conversion remain narrative.
+- **Icy Hand** — `UMI cost` — `umiCost: 3` shows 3wp/day resistance cost on charm activation chat card; Charisma+Bureaucracy vs Dodge MDV roll and "perform duties honestly" Compulsion effect duration are narrative.
+- **Impeding The Flow** — `targetPenalty` — `targetPenalty.enabled: true, penalty: -3` imposes -3 on the attacker's roll; Parry DV penalty cancellation up to (Melee) points and the cumulative -1 external penalty on attacker-miss are narrative.
+- **Inevitable Pursuit** — `ability dice bonus` — `abilityDiceBonus` adds +5 dice to Awareness rolls (approximates the five-die equipment bonus to tracking rolls); fate-based trail reading with Essence-scaled time limits, night tracking, and tracking creatures outside fate by Tapestry disturbance are narrative.
+- **Orchestration Of Mirrored Fates** — `counterattack` — `Counterattack` keyword and `steps: [9]` present; Step 9 defender UI fires `CounterattackDialog` → `rollAttack(isCounterattack: true)` against the original attacker — basic counterattack **now wired**; "creatures outside fate" extension, Essence-scaling surcharge reductions, and attack reflection remain narrative.
+- **Perfection Of The Visionary Warrior** — `dvBonus` — `dvBonus.ignorePenaltyTypes: ["onslaught"]` cancels onslaught DV penalties; general DV penalty reduction by 1 and Essence 4+ attack stocking are narrative.
+- **Prior Warning** — `ability dice bonus` — `abilityDiceBonus` adds +1 die to Awareness rolls (approximates the +1 automatic success to the actual detection roll from errata); early-warning Awareness roll timing (Essence × 2 minutes before threat arrives) and difficulty formula using targets' [Intelligence + Larceny] ÷ 2 are narrative.
+- **Soft Presence Practice** — `ability dice bonus` — `abilityDiceBonus` adds +1 die to Stealth and Larceny rolls (book says +1 success — approximation); anima flare suppression for non-Obvious Stealth Charms and per-tick mote allowance require new schema field (anima infrastructure exists in actor.spendMotes).
+- **Thought-Swiping Distraction** — `umiCost` — `umiCost: 2` shows 2wp resistance cost on charm activation chat card; Essence-yard range requirement, (Larceny) recall/retention penalty, and surface thought impression are narrative.
+- **Underling Invisibility Practice** — `UMI cost` — `umiCost: 3` shows 3wp resistance cost on charm activation chat card; conditional invisibility vs. arrogance-superiority check and anima-flare lapse condition are narrative.
+
+### Narrative Only (166)
+
+- **(Virtue) Essence Replenishment**
+- **Abandoned Words Curse**
+- **Absence**
+- **Adopting The Untamed Face**
+- **An End to Darkness**
+- **Angry Maiden Mantle**
+- **Any Direction Arrow**
+- **Auspicious Blessings of the Stars**
+- **Auspicious Prospects For (Caste)**
+- **Auspicious Recruitment Drive**
+- **Avoidance Kata**
+- **Becoming The Wilderness**
+- **Bending the Mirror**
+- **Birthing the Maiden of Wisdom**
+- **Blue Vervain Binding**
+- **Brother and Sister Revelation**
+- **Burn Life**
+- **Cash And Murder Games**
+- **Coercion by Any Means**
+- **Conclusive Wisdom**
+- **Conning Chaos Technique**
+- **Creation-Preserving Will**
+- **Crossing Plutonian Shores**
+- **Dead Man's Stand**
+- **Death-Of-Self Meditation**
+- **Deferred Wounds**
+- **Demon-Blocking Battle Pattern**
+- **Destiny-Knitting Entanglement**
+- **Dream Confiscation Approach**
+- **Dreaming The Wild Lands**
+- **Duck Fate**
+- **Earth And Sky Bargain**
+- **Easily Accepted Proposition Stance**
+- **Efficient Secretary Technique**
+- **Elemental Vision**
+- **Embracing Life Method**
+- **Essence-Draining Battle Pattern**
+- **Every Direction Arrow**
+- **Excellent Implementation Of Objectives**
+- **Expected Pain**
+- **Fate Is All Things**
+- **Faultless Ceremony**
+- **Favorable Inflection Procedure**
+- **Five Ordeals Odyssey**
+- **Force Decision**
+- **Forward-Thinking Technique**
+- **Forgotten Earth**
+- **Fortuitous Fellowship**
+- **Gift Of A Broken Mask**
+- **Glory Path**
+- **Generalized Ammunition Technique**
+- **Godly Companion**
+- **Heart-Brightening Presentation Style**
+- **Heroic Exploit Propagation**
+- **Ice And Fire Binding**
+- **Implicit Construction Methodology**
+- **Impose Motivation**
+- **Incite Decorum**
+- **Inevitability Without Finesse**
+- **Invisible Motion**
+- **Invocation Of The Storm-Following Silence**
+- **Legitimate Ownership Benefit**
+- **Life Without Compunction**
+- **Lover's Oath**
+- **Loyalty-Sacrificing Sidestep**
+- **Maiden and Gambler Stance**
+- **Many Missiles Bow Technique**
+- **Mark Of Exaltation**
+- **Masque Of The Uncanny**
+- **Meditation On War**
+- **Mending Warped Designs**
+- **Methodology Of Secrets**
+- **Mirror-Shattering Method**
+- **Name-Pilfering Practice**
+- **Neighborhood Relocation Scheme**
+- **Oar-Cracking Exertion**
+- **Of Horrors Best Unknown**
+- **Of Secrets Yet Untold**
+- **Of The Shape Of The World**
+- **Of Things Desired And Feared**
+- **Of Truths Best Unspoken**
+- **Oldest Secret Revealed**
+- **One Direction Invocation**
+- **Ordained Bridle Of Mercury**
+- **Pain-Amplification Stratagem**
+- **Paralyzed Mandarin Infliction**
+- **Peaceable Conclusion**
+- **Perfection In Life**
+- **Predestined Delivery Shaping**
+- **Predestined Triumph Practice**
+- **Presence In Absence Technique**
+- **Preservation Of Resolve**
+- **Propitious Archery Alignment**
+- **Propitious Athletics Alignment**
+- **Propitious Awareness Alignment**
+- **Propitious Bureaucracy Alignment**
+- **Propitious Craft Alignment**
+- **Propitious Dodge Alignment**
+- **Propitious Integrity Alignment**
+- **Propitious Investigation Alignment**
+- **Propitious Larceny Alignment**
+- **Propitious Linguistics Alignment**
+- **Propitious Lore Alignment**
+- **Propitious Medicine Alignment**
+- **Propitious Melee Alignment**
+- **Propitious Occult Alignment**
+- **Propitious Performance Alignment**
+- **Propitious Presence Alignment**
+- **Propitious Resistance Alignment**
+- **Propitious Ride Alignment**
+- **Propitious Sail Alignment**
+- **Propitious Socialize Alignment**
+- **Propitious Stealth Alignment**
+- **Propitious Survival Alignment**
+- **Propitious Thrown Alignment**
+- **Propitious War Alignment**
+- **Red Haze**
+- **Remembering the Best Times**
+- **Research Assistant Invocation**
+- **Salt Into Ash Sleight**
+- **Satisfaction in Emptiness**
+- **Serendipitous Voyage**
+- **Shadow-Piercing Needle**
+- **Shield Of Destiny**
+- **Shun The Smiling Lady**
+- **Sidereal Shell Games**
+- **Singular Plumage Riot**
+- **Sky And Rain Mantra**
+- **Sky Spirit Demand**
+- **Smiling At The Damned**
+- **Smooth Transition**
+- **Song Of Spirit Persuasion**
+- **Spirit-Binding Battle Pattern**
+- **Spirit-Shape Companion**
+- **Stone Skipping Spirit**
+- **Storm's Eye Stance**
+- **Student and Sifu Unity**
+- **Subordinate Inspiration Technique**
+- **Supernal Awareness**
+- **Telltale Symphony**
+- **Terminal Sanction**
+- **Terminate Illness**
+- **The King Is Dead**
+- **Training Mandate Of Auspicious Battle**
+- **Training Mandate Of Celestial Empowerment**
+- **Training Mandate Of War-God Puissance**
+- **Transcendent Hatchet Of Fate**
+- **Trouble-Reduction Strategy**
+- **Tyrannous Majority Mirror**
+- **Understanding Ecstatic Ways**
+- **Unhearing Dedication**
+- **Unrelenting Torment Technique**
+- **Unwavering Well-Being Meditation**
+- **Unweaving Method**
+- **Walking Outside Fate**
+- **Walls Of Salt And Ash**
+- **Wanting And Fearing Prayer**
+- **Water And Fire Legion**
+- **Water And Fire Treaty**
+- **Well-Schooled Pedant Defense**
+- **Wilderness-Commanding Practice**
+- **Willing Assumption Of Chains**
+- **Wise Choice**
+- **Without Temptation**
+- **World-Shaping Artistic Vision**
+- **Yellow Path**
+- **You And Yours Stance**
+
+---
+
+## Solar
+
+### Fully Functional (150)
+
+- **Adamant Skin Technique** — `Perfect Defense`
+- **Arrow Pennant Aegis** — `DV bonus`
+- **Body-Mending Meditation** — `healing roll`
+- **Bright Days Painted Black** — `WP recovery`
+- **Bulwark Stance** — `DV bonus`
+- **Cascade Of Cutting Terror** — `success multiplier`
+- **Celestial Circle Sorcery** — `initiation grant`
+- **Chirality Prohibition Index** — `WP recovery`
+- **Corona Of Radiance** — `WP recovery`
+- **Dawn's Parable Defense** — `DV bonus`
+- **Devil-Tyrant Avatar Shintai** — `soak bonus`
+- **Dipping Swallow Defense** — `DV bonus`
+- **Essence Arrow Attack** — `attack bonus`
+- **Fervor-Driven Antagonism Technique** — `WP recovery`
+- **Final Sunset Stance** — `DV bonus`
+- **Fire And Stones Strike** — `attack bonus`
+- **First Archery Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Athletics Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Awareness Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Bureaucracy Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Craft Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Dodge Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Integrity Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Investigation Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Larceny Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Linguistics Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Lore Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Martial Arts Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Medicine Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Melee Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Occult Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Performance Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Presence Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Resistance Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Ride Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Sail Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Socialize Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Stealth Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Survival Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Thrown Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First War Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **Flawless Mirror Trance** — `DV bonus`
+- **Forceful Arrow** — `status effect`
+- **Ghost-Eating Technique** — `status effect`
+- **Hero Rides Away** — `WP recovery`
+- **Immanent Solar Glory** — `mote pool expansion`
+- **Immunity To Everything Technique** — `status effect`
+- **Infinite Archery Mastery** — `Infinite Mastery`
+- **Infinite Athletics Mastery** — `Infinite Mastery`
+- **Infinite Awareness Mastery** — `Infinite Mastery`
+- **Infinite Bureaucracy Mastery** — `Infinite Mastery`
+- **Infinite Craft Mastery** — `Infinite Mastery`
+- **Infinite Dodge Mastery** — `Infinite Mastery`
+- **Infinite Integrity Mastery** — `Infinite Mastery`
+- **Infinite Investigation Mastery** — `Infinite Mastery`
+- **Infinite Larceny Mastery** — `Infinite Mastery`
+- **Infinite Linguistics Mastery** — `Infinite Mastery`
+- **Infinite Lore Mastery** — `Infinite Mastery`
+- **Infinite Medicine Mastery** — `Infinite Mastery`
+- **Infinite Melee Mastery** — `Infinite Mastery`
+- **Infinite Occult Mastery** — `Infinite Mastery`
+- **Infinite Performance Mastery** — `Infinite Mastery`
+- **Infinite Presence Mastery** — `Infinite Mastery`
+- **Infinite Resistance Mastery** — `Infinite Mastery`
+- **Infinite Ride Mastery** — `Infinite Mastery`
+- **Infinite Sail Mastery** — `Infinite Mastery`
+- **Infinite Socialize Mastery** — `Infinite Mastery`
+- **Infinite Stealth Mastery** — `Infinite Mastery`
+- **Infinite Survival Mastery** — `Infinite Mastery`
+- **Infinite Thrown Mastery** — `Infinite Mastery`
+- **Infinite War Mastery** — `Infinite Mastery`
+- **Instant Murder Flash** — `extra actions`
+- **Invincible Essence Reinforcement** — `soak bonus`
+- **Iron Raptor Technique** — `meleeRangeExtension: true`
+- **Iron Whirlwind Attack** — `extra actions`
+- **Kneel Or Be Knelt** — `status effect`
+- **Lightning Strikes Twice** — `WP recovery`
+- **Mariner's Parable Defense** — `WP recovery`
+- **Mist On Water Attack** — `status effect`
+- **One Weapon, Two Blows** — `rate bonus`
+- **Ox-Body Technique** — `health levels`
+- **Peony Blossom Attack** — `extra actions`
+- **Perfect Blade Aegis** — `DV bonus`
+- **Phoenix Renewal Tactic** — `WP recovery`
+- **Pinned Moth Tactic** — `status effect`
+- **Scouring Banishment Technique** — `WP recovery`
+- **Seven Shadow Evasion** — `Perfect Defense`
+- **Second Archery Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Athletics Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Awareness Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Bureaucracy Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Craft Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Dodge Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Integrity Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Investigation Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Larceny Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Linguistics Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Lore Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Martial Arts Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Medicine Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Melee Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Occult Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Performance Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Presence Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Resistance Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Ride Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Sail Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Socialize Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Stealth Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Survival Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Thrown Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second War Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Shadow Over Water** — `DV bonus`
+- **Solar Circle Sorcery** — `initiation grant`
+- **Storm Burst Explosion** — `WP recovery`
+- **Storm-Slaying Attitude** — `WP recovery`
+- **Sunlight Bleeding Away** — `mote recovery`
+- **Terrestrial Circle Sorcery** — `initiation grant`
+- **There Is No Wind** — `attack bonus`
+- **Third Archery Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Athletics Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Awareness Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Bureaucracy Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Craft Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Dodge Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Integrity Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Investigation Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Larceny Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Linguistics Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Lore Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Martial Arts Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Medicine Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Melee Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Occult Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Performance Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Presence Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Resistance Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Ride Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Sail Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Socialize Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Stealth Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Survival Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Thrown Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third War Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Touch Of Blissful Release** — `wound reduction`
+- **Trance Of Unhesitating Speed** — `extra actions`
+- **Triple-Distance Attack Technique** — `rangeMultiplier: 3`
+- **Unreasoning Prejudice Infliction** — `WP recovery`
+- **Will-Bolstering Method** — `WP recovery`
+- **World-Scarring Solar Glory** — `raw damage bonus`
+
+### Partial Functionality (11)
+
+- **Blazing Solar Bolt** — `weapon attack` `dvHalving` — `dvHalving: true` **now wired**; weapon attack fields present; description inaccuracy and range value in JSON still need correction
+- **Durability of Oak Meditation** — `soakBonus: { bashingFormula: "@ess + @resistance", lethalFormula: "@ess + @resistance" }` ✓ **Fixed** — correct formula and `steps: [7]` set
+- **Enemy-Castigating Solar Judgment** — `supplementalKeywordInjection: ["Holy"]` ✓ + `halveMDV: true` ✓ **Fixed** — Holy keyword injection wires CoD aggravated-damage cascade; MDV halving wired in `resolveSocialAttack`; unnatural influence cost (1wp for CoD to resist) remains narrative
+- **Flow Like Blood** — `dvBonus.ignorePenaltyTypes` — `ignorePenaltyTypes: ["onslaught"]` wired; `"coordinatedAttack"` penalty type not yet defined as a system type
+- **Heavenly Guardian Defense** — `perfectDefenseType` — `perfectDefenseType: "parry"` ✓; activation cost wrong in JSON; weapon breakage against Unblockable/Undodgeable not wired
+- **Iron Kettle Body** — `soakBonus` — data cross-contaminated with Iron Skin Concentration; type, prereqs, and formula all need correction
+- **Iron Skin Concentration** — `soakBonus` — contains Iron Kettle Body's data instead of its own; needs complete rewrite
+- **Joint-Wounding Attack** — `statusApply` — `statusApply` present but applies wrong effect; charm imposes Crippling on target's attack limb, not a general status
+- **Spirit-Cutting Attack** — `harmImmaterial: true` ✓ wired (dematerialized gate bypass); `spiritAggravatedDamage: true` present but consumer not yet wired — aggravated damage vs. spirits remains narrative
+- **Spirit Weapons** — `bypassAmmoConsumption: true` — ammo bypass wired; spirit-weapon creation (cost 2m each) remains narrative
+- **Unbreakable Warrior's Mastery** — `statusApply` — inverted: applies Crippling to targets instead of negating incoming Crippling effects on the user
+
+### Narrative Only (538)
+
+- **A Hood on Death**
+- **Accuracy Without Distance**
+- **Acuity of the Far-flung Hand**
+- **Aegis of Altruistic Interposition**
+- **Ailment-Rectifying Method**
+- **All-Encompassing Sorcerer's Sight**
+- **Angle-Tracing Edge**
+- **Anointment Of Miraculous Health**
+- **Archery Essence Flow**
+- **Armored in Righteousness Stance**
+- **Armored Scout's Invigoration**
+- **Arrow Storm Technique**
+- **Asserting the Mandate**
+- **Athletics Essence Flow**
+- **Auspicious Merrymaking Technique**
+- **Authority-Radiating Stance**
+- **Awareness Essence Flow**
+- **Beautiful Essence-born Rune**
+- **Behemoth Fetch Exercise**
+- **Behemoth-slaying Attitude**
+- **Bestial Traits Technique**
+- **Bible Of Broken Truths**
+- **Black Heart's Venom**
+- **Black Mirror Revelation**
+- **Black Pariah's Curse**
+- **Blade Lair Discipline**
+- **Blind Impulse Strike**
+- **Blood Press Guillotine**
+- **Bloodied King Rebuke**
+- **Body-Purifying Admonitions**
+- **Boundless Arrow of the Unconquered Sun**
+- **Branding Judgment Attack**
+- **Break the Storm**
+- **Break Through the World**
+- **Break Through The World**
+- **Bureau-Rectifying Method**
+- **Bureaucracy Essence Flow**
+- **By Rage Recast**
+- **Call The Blade**
+- **Call The Blade**
+- **Call the Blade (Thrown)**
+- **Cancel the Apocalypse**
+- **Candle Left Burning**
+- **Cannibalistic Empowerment Understanding**
+- **Cast Down Stars Condemnation**
+- **Cast Out Beyond Regard**
+- **Catching the Sun's Glance**
+- **Certain Victory Formulation**
+- **Chained Thunder Strike**
+- **Chaos-Repelling Pattern**
+- **Chaos-Resistance Preparation**
+- **Charter-stripping Condemnation**
+- **City-Moving Secrets**
+- **Cobra and Mongoose Method**
+- **Commanding The Ideal Celestial Army**
+- **Consumer-Evaluating Glance**
+- **Contagion-Curing Touch**
+- **Corrosive Pattern Infliction**
+- **Cost-Compounding Offering**
+- **Courtier's Eye Technique**
+- **Cover Shrouding Movement**
+- **Crack-Mending Technique**
+- **Craft Essence Flow**
+- **Craftsman Needs No Tools**
+- **Crafty Observation Method**
+- **Crew-Inspiring Charisma**
+- **Cross-Fang Maelstrom**
+- **Dancing On The Graves Of Giants**
+- **Daunting the False Savior**
+- **Dawn King's Strife**
+- **Death Dealer's Chance**
+- **Death's Black Teeth**
+- **Deft Hands Deflection**
+- **Demon-Binding Redemption**
+- **Demon-Wracking Glory**)
+- **Design Beyond Limit**
+- **Destiny-Manifesting Method**
+- **Discerning Savant's Eye**
+- **Divine Transcendence of Archery**
+- **Divine Transcendence of Athletics**
+- **Divine Transcendence of Awareness**
+- **Divine Transcendence of Bureaucracy**
+- **Divine Transcendence of Craft**
+- **Divine Transcendence of Dodge**
+- **Divine Transcendence of Integrity**
+- **Divine Transcendence of Investigation**
+- **Divine Transcendence of Larceny**
+- **Divine Transcendence of Linguistics**
+- **Divine Transcendence of Lore**
+- **Divine Transcendence of Martial Arts**
+- **Divine Transcendence of Medicine**
+- **Divine Transcendence of Melee**
+- **Divine Transcendence of Occult**
+- **Divine Transcendence of Performance**
+- **Divine Transcendence of Presence**
+- **Divine Transcendence of Resistance**
+- **Divine Transcendence of Ride**
+- **Divine Transcendence of Sail**
+- **Divine Transcendence of Socialize**
+- **Divine Transcendence of Stealth**
+- **Divine Transcendence of Survival**
+- **Divine Transcendence of Thrown**
+- **Divine Transcendence of War**
+- **Divine Witness of Utter Safety**
+- **Dodge Essence Flow**
+- **Dome-Shattering Smite**
+- **Door-Evading Technique**
+- **Draft Horse Measure**
+- **Dragon-Riding Meditation**
+- **Dragon-Spawned Demon-Monster**
+- **Dragon's Lair Obtenebration**
+- **Draught Of Sweet Infinity**
+- **Durability-Enhancing Technique**
+- **Dust Devil Feint**
+- **Eagle-Wing Style**
+- **Easily Overlooked Presence Method**
+- **Eclipsing the Sun**
+- **Edge Of Morning Sunlight**
+- **Elegant Dance Of Bow And Blade**
+- **Element-Resisting Prana**
+- **Elusive Dream Defense**
+- **Ember Gift Revocation**
+- **Embracing Empty Passion**
+- **Enduring Mountain Method**
+- **Essence-Lending Method**
+- **Eternal Elemental Harmony**
+- **Eternal Empress of Love Attitude**
+- **Eternal Gilded Words**
+- **Ever-watchful Sentinel Dedication**
+- **Everything Gets Worse**
+- **Everywhere and Nowhere Stance**
+- **Evidence-Discerning Method**
+- **Excellent Emissary's Tongue**
+- **Eye Of The Unconquered Sun**
+- **Eye-Deceiving Camouflage**
+- **Face the Light**
+- **Fading Light Quickening**
+- **Fallen Star Fury**
+- **Falling Icicle Strike**
+- **Falling Sun Eyes**
+- **Feather-Foot Style**
+- **Fiery Solar Chakram**
+- **Final Ray of Light**
+- **Fine Print Bequest**
+- **Flag Of All Nations Method**
+- **Flashing Draw Mastery**
+- **Flashing Edge of Dawn**
+- **Flashing Sunspot Attack**
+- **Flashing Thunderbolt Steed**
+- **Flashing Vengeance Draw**
+- **Flawless Brush Discipline**
+- **Flawless Diagnosis Technique**
+- **Flawless Pickpocketing Technique**
+- **Flawlessly Impenetrable Disguise**
+- **Flicker-Fade Recursion**
+- **Flicker-Fade Recursion**
+- **Foe-Vaulting Method**
+- **Food-Gathering Exercise**
+- **Force-Draining Exigence**
+- **Foul Air Of Argument Technique**
+- **Friendship With Animals Approach**
+- **Frugal Merchant Method**
+- **Fury Inciting Presence**
+- **Gathering The Congregation**
+- **Gear-stripping Method**
+- **General Of The All-Seeing Sun**
+- **Glories That Never Were**
+- **Glorious Solar Plate**
+- **Glorious Solar Saber**
+- **Glorious Temple Body**
+- **Glory to the Most High**
+- **God-king Benevolence**
+- **God-King Mandate**
+- **Godspeed Steps**
+- **Golden Artillerist Method**
+- **Golden Courtier Misdirection**
+- **Golden Destruction Cut**
+- **Golden Savant's Largess**
+- **Golden Years Tarnished Black**
+- **Graceful Crane Stance**
+- **Grass-Cutting Strike**
+- **Guardian Sunfire Catechism**
+- **Guarding Star Tactics**
+- **Guiding Words of Solar Wisdom**
+- **Halo of Ministerial Dominion**
+- **Hardship-Surviving Mendicant Spirit**
+- **Harmonious Academic Methodology**
+- **Hastening Night's End**
+- **Hauberk-Lightening Gesture**
+- **Heart-Compelling Method**
+- **Heartfelt Honorific Opportunity**
+- **Heavenly Mandate Marking**
+- **Hellraiser's Instinct**
+- **Hellraiser's Instinct**
+- **Hero's Fatal Resolve**
+- **Hero's Fatal Resolve**
+- **Heroism-Encouraging Presence**
+- **Heroism-Encouraging Presence**
+- **Hewer-Sharpened Fist**
+- **Hill-Hurling Might**
+- **Holistic Miracle Understanding**
+- **Hooding the Solar Lantern**
+- **Hope-Slaying Resilience**
+- **Horizon-Hurling Tactic**
+- **Horizon-To-Horizon Performance Method**
+- **Horse Skids Trick**
+- **Hull-Preserving Technique**
+- **Hungry Darkness Prana**
+- **Hungry Tiger Technique**
+- **Hungry Wind Howling**
+- **Husband-Seducing Demon Dance**
+- **Hypnotic Tongue Technique**
+- **Ideal Battle Knowledge Prana**
+- **Immaculate Golden Bow**
+- **Immortal Blade Triumphant**
+- **Immortal Captain's Advantages**
+- **Immortal Rider's Advantages**
+- **Impatient Tempest Labor**
+- **In Doubt of Legions Spirit**
+- **Inauspicious Benediction Of Endeavor**
+- **Increasing Strength Exercise**
+- **Indolent Official Charm**
+- **Inescapable Eye of the Sun**
+- **Inexhaustible Bolts Of Solar Fire**
+- **Inexorable Swordsman Spirit**
+- **Infatuation-gathering Idol Methodology**
+- **Infinite Martial Arts Mastery**
+- **Inner Fire Unleashed**
+- **Insightful Buyer Technique**
+- **Instant Treatment Methodology**
+- **Integrity Essence Flow**
+- **Integrity-Protecting Prana**
+- **Investigation Essence Flow**
+- **Investigation-Deflecting Current**
+- **Investiture Of Unholy Will**
+- **Invincible Admiral Method**
+- **Invincible Fury Of The Dawn**
+- **Invincible Solar Vessel**
+- **Invisible Statue Spirit**
+- **Irresistible Questioning Technique**
+- **Judge's Ear Technique**
+- **Keen Hearing and Touch Technique**
+- **Keen Smell and Taste Technique**
+- **Keen Understanding of the Core Imperfection**
+- **Keeper Of The Old Laws**
+- **Killing Clause Largesse**
+- **King of Thieves Spirit**
+- **King Strides Unseen**
+- **King's Strife**
+- **Know The Soul's Price**
+- **Lambent Bolt of Annihilation**
+- **Larceny Essence Flow**
+- **Lawgiver's Parable Defense**
+- **Leaping Dodge Method**
+- **Lease The Flame**
+- **Legacy-detecting Glance**
+- **Legend Lives on**
+- **Legend-drawing Invocation**
+- **Legendary Scholar Curriculum**
+- **Legendary Warrior Curriculum**
+- **Letter-Within-A-Letter Technique**
+- **Life-sustaining Shelter Preparation**
+- **Light-Devouring Labyrinth**
+- **Lightning Speed**
+- **Lightning Strikes Twice**
+- **Lightspeed Body Dynamics**
+- **Linguistics Essence Flow**
+- **Lion's Roar Recovery**
+- **Listener-Swaying Argument**
+- **Lock-Opening Touch**
+- **Lore Essence Flow**
+- **Maelstrom of Celestial Dominance**
+- **Magic-Shattering Strike**
+- **Majestic Radiant Presence**
+- **Malicious Parody Imposter**
+- **Market Buster Strike**
+- **Martial Arts Essence Flow**
+- **Master Horseman's Techniques**
+- **Mastery of Small Manners**
+- **Mastery of Society Technique**
+- **Medicine Essence Flow**
+- **Melee Essence Flow**
+- **Memory Poison Mastery**
+- **Memory-Reweaving Discipline**
+- **Mental Invisibility Technique**
+- **Mind-blanking Rebuke**
+- **Minds Yield to Glory**
+- **Miracle Gift Mastery**
+- **Miracle Worker's Redemption**
+- **Mob-Dispersing Rebuke**
+- **Molten Sun-Blade**
+- **Monkey Leap Technique**
+- **Moon-Beast Monster**
+- **Mountain-Crossing Leap Technique**
+- **Night's Avenger Lunge**
+- **Object-Strengthening Touch**
+- **Observer-Deceiving Attack**
+- **Occult Essence Flow**
+- **Omnipotent Admiral Authority**
+- **Omniscient Ears Approach**
+- **One Man Cavalry**
+- **One with Strife Method**
+- **One With the Wave**
+- **Oracular Magistrate Understanding**
+- **Orbital Impact Storm**
+- **Order-Affirming Blow**
+- **Orichalcum Fists of Battle**
+- **Palaces Like Sandcastles**
+- **Panoptic Fusion Discipline**
+- **Peerless Paragon of (Craft)**
+- **Perfect Mirror**
+- **Perfect Poise Stance**
+- **Perfect Reckoning Technique**
+- **Perfected Battle Array**
+- **Performance Essence Flow**
+- **Phantom Arrow Technique**
+- **Phantom Steed**
+- **Phantom-Conjuring Performance**
+- **Poetic Expression Style**
+- **Power from Darkness**
+- **Power-Awarding Prana**
+- **Presence Essence Flow**
+- **Primordial Principle Emulation**
+- **Protection Of Celestial Bliss**
+- **Racing Hare Method**
+- **Racing the Sun**
+- **Rage-Stoked Inferno Soul**
+- **Rain Of Feathered Death**
+- **Ready In Eight Directions Stance**
+- **Red Dawn Ascending**
+- **Reed In The Wind**
+- **Refinement of Flowing Shadows**
+- **Reflex Sidestep Technique**
+- **Resistance Essence Flow**
+- **Respect Commanding Attitude**
+- **Returning Weapon Concentration**
+- **Reversal Of Fortune**
+- **Ride Essence Flow**
+- **Righteous Avenger's Aspect**
+- **Righteous Lion Defense**
+- **Rising Sun Renewal**
+- **Rising Sun Slash**
+- **Rising Sun Soul**
+- **Rose-Lipped Seduction Style**
+- **Rout-Stemming Gesture**
+- **Ruin-abasing Shrug**
+- **Sacrosanct Soul Retribution**
+- **Sagacious Reading Of Intent**
+- **Sail Essence Flow**
+- **Salty Dog Method**
+- **Science of Mutation**
+- **Screams As Prayers Reminder**
+- **Sea Ambush Technique**
+- **Searing After-image Passion**
+- **Second Chances Savored**
+- **Second Impact Flourish**
+- **Seizing Coil Atemi**
+- **Servant-Rewarding Benevolence**
+- **Servant-Uplifting Affirmation**
+- **Shade Walker Prana**
+- **Shadow Foot Trap**
+- **Sharp Light of Judgment Stance**
+- **Shattering Grasp**
+- **Shedding Infinite Radiance**
+- **Shining in Every Eye Attitude**
+- **Shining on Dark Realms**
+- **Shining Razor Wind**
+- **Shinmaic Calibration**
+- **Shinmaic Communion**
+- **Ship and Soul Union**
+- **Ship-Claiming Stance**
+- **Shipwreck-Surviving Stamina**
+- **Should the Sun Not Rise**
+- **Shrike Saving Discretion**
+- **Shroud of Night's Law**
+- **Single Spirit Method**
+- **Sky Breaker Throw**
+- **Soaring Crane Leap**
+- **Socialize Essence Flow**
+- **Solar Combination**
+- **Solar Flare Methodology**
+- **Solar Hero Supremacy**
+- **Sometimes Horses Fly Approach**
+- **Song Of The Depths**
+- **Sorcerer's Burning Chakra Charm**
+- **Soul Fire Resurgence**
+- **Soul-Spanning Bridge Relay**
+- **Soulsteel Reaper Spirit**
+- **Specks Before Infinity**
+- **Speed of Light Approach**
+- **Speed The Wheels**
+- **Spider-Foot Style**
+- **Spirit Strengthens The Skin**
+- **Spirit-Detecting Glance**
+- **Spirit-Maintaining Maneuver**
+- **Spirit-Repelling Diagram**
+- **Spirit-Tied Pet**
+- **Spite Honing Curses**
+- **Split the Chase**
+- **Split The Chase**
+- **Stance Breaker Instinct**
+- **Staring at the Sun**
+- **Steadfast Elemental Emperor Stance**
+- **Stealing From Plain Sight Spirit**
+- **Stealth Essence Flow**
+- **Steel Fang Rebuke**
+- **Stepping Between Heartbeats**
+- **Storm Burst Explosion**
+- **Storm-Gathering Practice**
+- **Storm-Weathering Essence Infusion**
+- **Strife-Drawing Tactic**
+- **Stubborn Boar Defense**
+- **Stunning Deathblow Evasion**
+- **Summoning The Loyal Bow**
+- **Summoning The Loyal Steel**
+- **Sun and Moon Method**
+- **Sun King Radiance**
+- **Sun-Suffusing Slag**
+- **Sun-Sword Concentration**
+- **Sun-towing Method**
+- **Supreme Martial Instinct**
+- **Supreme Perfection of Archery**
+- **Supreme Perfection of Athletics**
+- **Supreme Perfection of Awareness**
+- **Supreme Perfection of Bureaucracy**
+- **Supreme Perfection of Craft**
+- **Supreme Perfection of Dodge**
+- **Supreme Perfection of Integrity**
+- **Supreme Perfection of Investigation**
+- **Supreme Perfection of Larceny**
+- **Supreme Perfection of Linguistics**
+- **Supreme Perfection of Lore**
+- **Supreme Perfection of Martial Arts**
+- **Supreme Perfection of Medicine**
+- **Supreme Perfection of Melee**
+- **Supreme Perfection of Occult**
+- **Supreme Perfection of Performance**
+- **Supreme Perfection of Presence**
+- **Supreme Perfection of Resistance**
+- **Supreme Perfection of Ride**
+- **Supreme Perfection of Sail**
+- **Supreme Perfection of Socialize**
+- **Supreme Perfection of Stealth**
+- **Supreme Perfection of Survival**
+- **Supreme Perfection of Thrown**
+- **Supreme Perfection of War**
+- **Surging Essence Reactor**
+- **Surprise Anticipation Method**
+- **Survival Essence Flow**
+- **Swallowed In Eternity**
+- **Swallowing the Lotus Root**
+- **Swallowing the Sun**
+- **Swarm-Culling Instinct**
+- **Taboo Inflicting Diatribe**
+- **Teahouse-Shattering Symphony**
+- **Temptation-Resisting Stance**
+- **Terrestrial Edification Program**
+- **Terrible Sun King Condemnation**
+- **Terrifying Apparition Of Glory**
+- **The Art of Permanence**
+- **The King Still Stands**
+- **The Risen Hunger**
+- **The Tide Turns**
+- **The Time Is Now**
+- **Thousand Arms Prana**
+- **Thrown Essence Flow**
+- **Thrust Shot Evasion**
+- **Thunder-Hoof Method**
+- **Thunderbolt Attack Prana**
+- **Tiger Warrior Training Technique**
+- **Tireless Sentinel Technique**
+- **Titan-Straightening Method**
+- **Torrent of Inner Light**
+- **Traceless Passage**
+- **Trackless Region Navigation**
+- **Transcendent Hero's Meditation**
+- **Treasure as Trash Misdirection**
+- **Triumph Of The Will**
+- **Truth Shines Through**
+- **Twisted Words Technique**
+- **Twisted Yesterdays Curse**
+- **Unabating Fury Focus**
+- **Unblinking Sentinel Gaze**
+- **Unbound Freedom Infiltration**
+- **Unbreakable Fascination Method**
+- **Unbroken Chain Resolve**
+- **Unconquered Might**
+- **Underling Promoting Touch**
+- **Understanding of the Golden Tongue**
+- **Understanding The Court**
+- **Unerring Grief Discipline**
+- **Unhesitating Dedication**
+- **Unparalleled Acumen Meditation**
+- **Unshakeable Bloodhound Technique**
+- **Unsurpassed Hearing and Touch Discipline**
+- **Unsurpassed Sight Discipline**
+- **Unsurpassed Smell and Taste Discipline**
+- **Unthinkable Shining Horror**
+- **Vanishing From Mind's Eye Method**
+- **Vanishing March Maneuver**
+- **Venomous Whispers Technique**
+- **Vermillion Plague Conscription**
+- **Vile Anathema Shroud**
+- **Virtue-Discerning Sight**
+- **Virtue-Donating Grace**
+- **Visage Made Law**
+- **Voice-Drinking Kiss**
+- **Walking in Legend's Shadow**
+- **Want Becomes Need**
+- **War Essence Flow**
+- **Wayward Serf Remonstrations**
+- **Weak Minds Believe Anything**
+- **Web-cutting Eyes**
+- **Whale-Marking Attack**
+- **Whirling Brush Method**
+- **Whirlwind Armor-Donning Prana**
+- **Wholeness-Restoring Meditation**
+- **Wicked Dissolve Dust**
+- **Wicked Void Reversal**
+- **Wild Revelry Approach**
+- **Willpower-Enhancing Spirit**
+- **Wind Full of Knives**
+- **Wind Shearing Hearts**
+- **Wind-Daughter's Wrath**
+- **Wind-Racing Essence Infusion**
+- **Wise-Eyed Courtier Method**
+- **Wisp Light Summons**
+- **Wonder-Forging Genius**
+- **World-Rupturing Blow**
+- **Worshipful Lackey Acquisition**
+- **Worthy Mount Technique**
+- **Wound-Cleansing Meditation**
+- **Wound-Mending Care Technique**
+- **Wyld Cauldron Technology**
+- **Wyld-Sensing Instincts**
+- **Wyld-Shaping Technique**
+- **You Can Be More**
+- **Youth-Restoring Benison**
+- **Yozi-fighting Principle**
+
+---
+
+## Terrestrial
+
+### Fully Functional (99)
+
+- **(Element) Protection Form** — `soak bonus`
+- **Aura Of Invulnerability** — `soak bonus`
+- **Blinding Spark Distraction** — `status effect` `counterattackUnblockableVariant: true`
+- **Deadly Blades Of The Five Dragons** — `weapon attack`
+- **Defense-From-Anathema Method** — `DV bonus`
+- **Disease-Banishing Technique** — `status effect`
+- **Ebony Spur Technique** — `attack bonus`
+- **Elemental Bolt Attack** — `weapon attack`
+- **Elemental Defense Technique** — `soak bonus`
+- **Falling Star Maneuver** — `attack bonus`
+- **First Archery Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Athletics Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Awareness Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Bureaucracy Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Craft Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Dodge Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Integrity Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Investigation Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Larceny Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Linguistics Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Lore Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Martial Arts Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Medicine Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Melee Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Occult Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Performance Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Presence Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Resistance Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Ride Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Sail Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Socialize Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Stealth Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Survival Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First Thrown Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **First War Excellency-- Essence Overwhelming** — `Excellency (1st)`
+- **Glowing Coal Radiance** — `target penalty`
+- **Ox-Body Technique** — `health levels`
+- **Persistent Hornet Attack** — `extra actions`
+- **Portentous Comet Deflecting Mode** — `Perfect Defense`
+- **Second Archery Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Athletics Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Awareness Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Bureaucracy Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Craft Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Dodge Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Integrity Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Investigation Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Larceny Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Linguistics Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Lore Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Martial Arts Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Medicine Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Melee Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Occult Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Performance Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Presence Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Resistance Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Ride Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Sail Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Socialize Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Stealth Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Survival Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second Thrown Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Second War Excellency-- Essence Triumphant** — `Excellency (2nd)`
+- **Swallows Defend The Nest** — `extra actions`
+- **Terrestrial Circle Sorcery** — `initiation grant`
+- **Third Archery Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Athletics Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Awareness Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Bureaucracy Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Craft Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Dodge Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Integrity Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Investigation Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Larceny Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Linguistics Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Lore Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Martial Arts Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Medicine Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Melee Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Occult Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Performance Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Presence Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Resistance Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Ride Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Sail Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Socialize Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Stealth Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Survival Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third Thrown Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Third War Excellency-- Essence Resurgent** — `Excellency (3rd)`
+- **Three-String Sword Prana** — `weapon attack`
+- **Threshold Warding Stance** — `DV bonus`
+- **Tiger-And-Bear Unity** — `attack bonus`
+- **Unassailable Body Of (Element) Defense** — `Perfect Defense`
+- **Unbearable Taunt Technique** — `target penalty`
+- **Unfeeling Earth Meditation** — `wound reduction`
+- **Untiring Earth Meditation** — `wound reduction`
+
+### Partial Functionality (12)
+
+- **As in the Beginning** — `minBreeding: 5` + `hasMartyrOption: true` + `martyrEffect` — Breeding gate enforced; Martyr effect description surfaced; elemental mass-damage and resurrection are narrative
+- **Dredged Murmurs Hunch** — `minBreeding: 3` — Breeding gate enforced; Investigation+Breeding roll and oracle-clue scaling are narrative
+- **Earth Reclaims Her Bounty** — `minBreeding: 3` + `hasMartyrOption: true` + `martyrEffect` — Breeding gate enforced; Martyr effect description surfaced; Shaping kill/mote-drain and demesne creation are narrative
+- **Endless Coils of Enlightenment** — `minBreeding: 5` — Breeding gate enforced; mass Intimacy creation and shared Charm access on death are narrative
+- **Honored Ancestor Exhalation** — `minBreeding: 3` + `dynastyEffect` + `hasMartyrOption: true` + `martyrEffect` — Breeding gate enforced; Dynasty and Martyr effect descriptions surfaced; Virtue-channel substitution and Family Background legacy are narrative
+- **Humble Exemplar Attitude** — `hasMartyrOption: true` + `martyrEffect` — Martyr effect description surfaced; UMI-upgrade on motivation-support attacks and suicide trigger are narrative
+- **Implacable Progenitor Mien** — `minBreeding: 5` + `dynastyEffect` — Breeding gate enforced; Dynasty effect description surfaced; Magnitude-based MDV bonus is narrative
+- **Perfected Scales of the Dragon** — `minBreeding: 4` + `hasMartyrOption: true` + `martyrEffect` — Breeding gate enforced; Martyr effect description surfaced; broad physical immunity and Unfeeling Earth synergy are narrative
+- **Puissant Precursor's Monologue** — `dynastyEffect` + `hasMartyrOption: true` + `martyrEffect` — Dynasty and Martyr effect descriptions surfaced; `umiCost: 3` already enforced; Motivation-change mechanic is narrative
+- **Thicker Than Stone** — `minBreeding: 3` + `dynastyEffect` + `hasMartyrOption: true` + `martyrEffect` — Breeding gate enforced; Dynasty and Martyr effect descriptions surfaced; social-attack immunity and Limit Break trigger are narrative
+- **Transcendent Gaian Harmony** — `minBreeding: 5` — Breeding gate enforced; extra anima power granting is narrative
+- **Well-Tended Garden of the Soul** — `minBreeding: 3` + `hasMartyrOption: true` + `martyrEffect` — Breeding gate enforced; Martyr effect description surfaced; aging-roll bonus is narrative
+
+### Narrative Only (213)
+
+- **(Element) Shelter Creation Technique**
+- **All-Encompassing Earth Sense**
+- **Armor-Hardening Concentration**
+- **Auspicious First Meeting Attitude**
+- **Become The Hammer**
+- **Bellows-Pumping Stride**
+- **Benevolent Master's Blessing**
+- **Bestow The Saffron Mantle**
+- **Blade-Deflecting Palm**
+- **Blazing Courageous Swordsmen Inspiration**
+- **Blood Speaks to Blood**
+- **Bloodhound's Nose Technique**
+- **Blossom Hides Thorns**
+- **Brother-Against-Brother Insinuation**
+- **By the Grace of Gaia**
+- **Chaos-Warding Prana**
+- **Charge Of One Hundred Generals**
+- **Charm Of Greater Unmaking**
+- **Charm Of Lesser Unmaking**
+- **Cipher Missive**
+- **Clear Water Prana**
+- **Confluence Of Savant Thought**
+- **Craft Icon**
+- **Dance Of Flashing Swords**
+- **Dance Of The Jade Bridle**
+- **Dancing Ember Stride**
+- **Deck-Striding Technique**
+- **Disarming Strike Prana**
+- **Distracting Breeze Meditation**
+- **Distraction Of The Babbling Brook**
+- **Dragon Shroud Technique**
+- **Dragon Vortex Attack**
+- **Dragon-Claw Elemental Strike**
+- **Dragon-Graced Arrow**
+- **Dragon-Graced Weapon**
+- **Dragon-Seared Battlefield**
+- **Dragon's Blessing**
+- **Dragonfly Finds Mate**
+- **Dread Infection Strike**
+- **Drowning In Negotiation Style**
+- **Drowning in Understanding Kata**
+- **Ears Of The Snowy Owl**
+- **Effortlessly Rising Flame**
+- **Elemental Armor Technique**
+- **Elemental Burst Technique**
+- **Elemental Concentration Trance**
+- **Elemental Empowerment Meditation**
+- **Elemental Halo's Mercy**
+- **Elemental Succor Method**
+- **Enfolded In The Dragon's Wings**
+- **Entombed Mind Technique**
+- **Essence Disruption Attack**
+- **Essence Thorn Cannonade**
+- **Eternal Mind Meditation**
+- **Evasive Elemental Dispersion**
+- **Falsehood Unearthing Attitude**
+- **Feeling the Dragon's Bones**
+- **Feeling-The-Air Technique**
+- **Finding the Water's Depths**
+- **Fine Passage Negotiating Style**
+- **Five-Dragon Horseman Prana**
+- **Fivefold Resonance Sense**
+- **Flaw-Finding Examination**
+- **Flood Of Victory Prana**
+- **Flowing God-dragon Stance**
+- **Friend-To-All-Nations Attitude**
+- **Geese-Flying-South Administration**
+- **Ghost-Fire Blade**
+- **Granite Curtain Of Serenity**
+- **Great Heart Companion**
+- **Grievous Wound Alteration Energy**
+- **Harmonious Wind-Luring Song**
+- **Harvest Of The Hunter**
+- **Heaven-Graced Riding Technique**
+- **Hidden Maelstrom Cloak**
+- **Hidden Petal Aria Method**
+- **Hopping Firecracker Evasion**
+- **Hostile Environment Preparation Method**
+- **Hurricane Hand Gesture**
+- **Hurricane-Predicting Glance**
+- **Impervious Skin of Stone Meditation**
+- **Imposter's Voice Technique**
+- **Incense Smoke Ladder**
+- **Infection-Banishing Prana**
+- **Inviolate Dragon Spirit**
+- **Invisible Street Performer Technique**
+- **Invisibly Hidden Chakram Method**
+- **Iris-Bulb Discourse**
+- **Irresistible Penetrating Charge**
+- **Jade Crucible Method**
+- **Jade Defense**
+- **Language-Learning Ritual**
+- **Life-Swelling Sap Strike**
+- **Loyal Weapon**
+- **Madness-Analyzing Stare**
+- **Mantle of Elemental Fusion**
+- **Moment Of Daana'd**
+- **Most Beneficent Seed Of The Five Dragons**
+- **Moth To The Candle**
+- **Mountain Toppling Method**
+- **Naked Thief Style**
+- **Nature's Healing Bounty**
+- **New Voice Technique**
+- **Oath Of The Ten-Thousand Dragons**
+- **Observer Awareness Method**
+- **Ordained Talon of Draconic Fury**
+- **Pasiap's Humility**
+- **Passion Transmuting Nuance**
+- **Perfect Climbing Attitude**
+- **Perfect Gambling Prana**
+- **Phantom-Warrior Horde**
+- **Poisoned Tongue Technique**
+- **Protective Performance**
+- **Purity Crucible Strike**
+- **Purity Of Mind Method**
+- **Quarry Revelation Technique**
+- **Ramparts Of Obedient Earth**
+- **Ration-Enhancing Method**
+- **Ravenous Thorn Technique**
+- **Refining The Inner Blade**
+- **Revelation Of Associates Hunch**
+- **Ringing Anvil Onslaught**
+- **Safety Among Enemies**
+- **Scent-Of-Crime Method**
+- **Seeing The Maker's Hand**
+- **Seething Dragon Footprint**
+- **Sense-Destroying Method**
+- **Sense-Riding Technique**
+- **Seven Seas Wind-Luring Chanty**
+- **Seven-Year Swarm Volley**
+- **Shaping Hand Style**
+- **Smoldering Karma Strike**
+- **Smoothing-Over-The-Past Technique**
+- **Soul-Stirring Performance Method**
+- **Soundless Action Prana**
+- **Sparrow Dives At Hawk**
+- **Speech Without Words**
+- **Spirit-Chaining Strike**
+- **Spirit-Detecting Mirror Technique**
+- **Spirit-Grounding Shout**
+- **Spirit-Shredding Attack**
+- **Stone-Carving Fingers Form**
+- **Storm-Outrunning Technique**
+- **Strength of Stone Technique**
+- **Sturdy Bulkhead Concentration**
+- **Sweeten-The-Tap Method**
+- **Talented Improvisation**
+- **Tampering Detection Technique**
+- **Ten-Thousand Dragons Fight As One**
+- **Terrestrial Archery Reinforcement**
+- **Terrestrial Athletics Reinforcement**
+- **Terrestrial Awareness Reinforcement**
+- **Terrestrial Bureaucracy Reinforcement**
+- **Terrestrial Craft Reinforcement**
+- **Terrestrial Dodge Reinforcement**
+- **Terrestrial Integrity Reinforcement**
+- **Terrestrial Investigation Reinforcement**
+- **Terrestrial Larceny Reinforcement**
+- **Terrestrial Linguistics Reinforcement**
+- **Terrestrial Lore Reinforcement**
+- **Terrestrial Martial Arts Reinforcement**
+- **Terrestrial Medicine Reinforcement**
+- **Terrestrial Melee Reinforcement**
+- **Terrestrial Occult Reinforcement**
+- **Terrestrial Performance Reinforcement**
+- **Terrestrial Presence Reinforcement**
+- **Terrestrial Resistance Reinforcement**
+- **Terrestrial Ride Reinforcement**
+- **Terrestrial Sail Reinforcement**
+- **Terrestrial Socialize Reinforcement**
+- **Terrestrial Stealth Reinforcement**
+- **Terrestrial Survival Reinforcement**
+- **Terrestrial Thrown Reinforcement**
+- **Terrestrial War Reinforcement**
+- **Terrifying (Element) Dragon Roar**
+- **Testing The Waters**
+- **The Wind Turns**
+- **Thoughtful Gift Technique**
+- **Thousand Tongues Meditation**
+- **Thrashing Carp Serenade**
+- **Threshing Floor Technique**
+- **Tiger-And-Bear Awareness**
+- **Tireless Caravan Prana**
+- **Tireless Footfalls Cadence**
+- **Tireless String-Plucking Meditation**
+- **Trackless Passage Style**
+- **Trackless Walk Style**
+- **Trail-Concealing Measurement**
+- **Unbreathing Earth Meditation**
+- **Unchain the Dragon's Heart**
+- **Uneating Earth Meditation**
+- **Unflagging Vengeance Meditation**
+- **Unobstructed Hunter's Aim**
+- **Unsleeping Earth Meditation**
+- **Vengeful Gust Counterattack**
+- **Verdant Curtain Of Serenity**
+- **Vibrating Strings Defense**
+- **Virtuous Negation Defense**
+- **Voice Of Mastery**
+- **Voices On The Wind**
+- **Walker-Among-Irises Perception**
+- **Warlord's Convocation**
+- **Warm-Faced Seduction Style**
+- **Wary Yellow Dog Attitude**
+- **Waters Of Honesty Method**
+- **Waves Like Clouds Voyage**
+- **Whirlwind Shield Form**
+- **Wind-Carried Words Technique**
+- **Wind-Walking Technique**
+- **Window-In-The-Door Technique**
+- **With One Mind**
+- **Wound-Closing Touch**
+- **Zone Of Silence Stance**
