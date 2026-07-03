@@ -1,0 +1,2 @@
+This is the current status of Charm Functionality. The system doesn't comes with a packaged Compendium due to copyright laws, but you can use this document to understand how much functionality you can implement for each Charm. I've separated Charms by their splat (Solar, Lunar, Sidereal, etc...) first, then classified each Charm in a Fully Functional, Partially Functional and Narrative only classification.
+
