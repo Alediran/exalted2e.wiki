@@ -18,7 +18,7 @@ Each charm in the system falls into one of three categories.
 | Abyssal | 131 | 0 | 306 | 437 |
 | Alchemical | 74 | 0 | 116 | 190 |
 | Fair Folk | 2 | 3 | 242 | 247 |
-| Infernal | 42 | 3 | 240 | 285 |
+| Infernal | 42 | 0 | 240 | 282 |
 | Ink Monkeys | 20 | 0 | 207 | 227 |
 | Lunar | 63 | 0 | 278 | 341 |
 | Martial Arts | 54 | 2 | 669 | 725 |
@@ -1061,7 +1061,7 @@ Each charm in the system falls into one of three categories.
 - **Viridian Legend Exoskeleton** — `status effect`
 - **Who Strikes The Wind?** — `Perfect Defense`
 
-### Partial Functionality (3)
+### Partial Functionality (0)
 
 (none listed in source document)
 
