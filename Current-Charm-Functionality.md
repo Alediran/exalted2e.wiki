@@ -1,2 +1,516 @@
 This is the current status of Charm Functionality. The system doesn't comes with a packaged Compendium due to copyright laws, but you can use this document to understand how much functionality you can implement for each Charm. I've separated Charms by their splat (Solar, Lunar, Sidereal, etc...) first, then classified each Charm in a Fully Functional, Partially Functional and Narrative only classification.
 
+
+# Charm Functionality
+
+_Each charm in the system falls into one of three categories. **Fully Functional** means the charm's primary mechanic is covered by at least one enabled effect field, the Excellency system, the Perfect Defence system, a weapon-like attack, counter-magic, or Infinite Mastery — the system does something mechanical when you activate it. **Partial Functionality** means some wired mechanics exist but the core loop is incomplete; notes explain what works and what remains narrative. **Narrative Only** means no enabled mechanical fields are present; cost tracking via the activation ledger still works, but all effects require GM or player adjudication._
+
+## Summary
+
+| Splat | Fully | Partial | Narrative | Total |
+|---|---:|---:|---:|---:|
+| Abyssal | 131 | 0 | 306 | 437 |
+| Alchemical | 74 | 0 | 116 | 190 |
+| Fair Folk | 2 | 3 | 242 | 247 |
+| Infernal | 42 | 3 | 240 | 285 |
+| Ink Monkeys | 20 | 0 | 207 | 227 |
+| Lunar | 63 | 0 | 278 | 341 |
+| Martial Arts | 54 | 2 | 669 | 725 |
+| Sidereal | 100 | 0 | 201 | 301 |
+| Solar | 146 | 0 | 382 | 528 |
+| Terrestrial | 82 | 0 | 324 | 406 |
+
+---
+
+## Abyssal
+
+### Fully Functional (131)
+
+- **All Dreams Die** (simple / instant) — `WP recovery`
+- **Artful Maiming Onslaught** (supplemental / instant) — `status effect`
+- **Bone Graft Technique** (simple / instant) — `status effect`
+- **Breath-Draining Prana** (simple / instant) — `mote recovery`
+- **Cannibalistic Renewal Incitement** (simple / oneDay) — `healing roll`
+- **Celestial Circle Sorcery** (permanent / instant) — `initiation grant`
+- **Crypt Bolt Attack** (reflexive / oneScene) — `weapon attack`
+- **First Archery Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Athletics Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Awareness Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Bureaucracy Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Craft Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Dodge Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Integrity Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Investigation Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Larceny Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Linguistics Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Lore Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Martial Arts Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Medicine Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Melee Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Occult Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Performance Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Presence Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Resistance Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Ride Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Sail Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Socialize Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Stealth Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Survival Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First Thrown Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **First War Excellency-- Essence Overwhelming** (reflexive / instant) — `Excellency (1st)`
+- **Five Hearts Hatred** (simple / indefinite) — `WP recovery`
+- **Flickering Wisp Technique** (reflexive / instant) — `Perfect Defense`
+- **Heart-Rending Cruelty Technique** (simple / oneScene) — `WP recovery`
+- **Heart-Stopping Mien** (permanent / instant) — `target penalty`
+- **Heartless Fiend Insinuation** (supplemental / instant) — `status effect`
+- **Infinite Archery Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Athletics Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Awareness Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Bureaucracy Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Craft Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Dodge Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Integrity Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Investigation Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Larceny Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Linguistics Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Lore Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Medicine Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Melee Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Occult Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Performance Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Presence Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Resistance Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Ride Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Sail Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Socialize Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Stealth Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Survival Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite Thrown Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Infinite War Mastery** (simple / oneScene) — `Infinite Mastery`
+- **Irresistible Succubus Style** (simple / instant) — `WP recovery`
+- **Ivory Whirlwind Restoration** (simple / instant) — `status effect`
+- **Labyrinth Circle Necromancy** (permanent / instant) — `initiation grant`
+- **Ox-Body Technique** (permanent) — `health levels`
+- **Pestilence-Bearing Touch** (simple / instant) — `status effect`
+- **Plague Knows Its Master** (simple / oneScene) — `status effect`
+- **Plague-Eating Kiss** (simple / instant) — `status effect`
+- **Quiver Of Souls** (simple / oneScene) — `mote recovery`
+- **Restless As The Dead** (simple / indefinite) — `WP recovery`
+- **Sanity-Eroding Diatribe** (simple / instant) — `WP recovery`
+- **Second Archery Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Athletics Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Awareness Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Bureaucracy Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Craft Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Dodge Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Integrity Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Investigation Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Larceny Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Linguistics Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Lore Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Martial Arts Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Medicine Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Melee Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Occult Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Performance Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Presence Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Resistance Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Ride Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Sail Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Socialize Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Stealth Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Survival Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second Thrown Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Second War Excellency-- Essence Triumphant** (reflexive / instant) — `Excellency (2nd)`
+- **Shadowlands Circle Necromancy** (permanent / instant) — `initiation grant`
+- **Soul-Cleaving Wound** (reflexive / instant) — `status effect`
+- **Soul-Invading Glance** (simple / instant) — `WP recovery`
+- **Splinter Of The Void** (supplemental / instant) — `attack bonus`
+- **Teaching Incomprehensible Truths** (simple / formula) — `WP recovery`
+- **Terrestrial Circle Sorcery** (permanent / instant) — `initiation grant`
+- **Third Archery Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Athletics Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Awareness Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Bureaucracy Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Craft Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Dodge Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Integrity Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Investigation Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Larceny Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Linguistics Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Lore Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Martial Arts Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Medicine Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Melee Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Occult Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Performance Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Presence Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Resistance Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Ride Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Sail Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Socialize Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Stealth Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Survival Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third Thrown Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Third War Excellency-- Essence Resurgent** (reflexive / instant) — `Excellency (3rd)`
+- **Void Circle Necromancy** (permanent / instant) — `initiation grant`
+- **Wicked Darts Of Suffering** (supplemental / instant) — `status effect`
+- **Withering Feathered Maelstrom** (extraaction / instant) — `WP recovery`
+
+### Partial Functionality (0)
+
+(none)
+
+### Narrative Only (306)
+
+- **Accursed Overlord Authority** (permanent / permanent)
+- **Agony of the Black Messiah** (permanent / permanent)
+- **Aid Of Ill Wind** (supplemental / instant)
+- **All Blades Cry for Blood** (permanent / permanent)
+- **All-Consuming Encirclement** (supplemental / formula)
+- **All-Consuming Entropy Attack** (simple / instant)
+- **Allied In Hate Discernment** (reflexive / instant)
+- **Annihilating Gaze** (permanent / permanent)
+- **Apocalyptic Evolution of Archery** (permanent / permanent)
+- **Apocalyptic Evolution of Athletics** (permanent / permanent)
+- **Apocalyptic Evolution of Awareness** (permanent / permanent)
+- **Apocalyptic Evolution of Bureaucracy** (permanent / permanent)
+- **Apocalyptic Evolution of Craft** (permanent / permanent)
+- **Apocalyptic Evolution of Dodge** (permanent / permanent)
+- **Apocalyptic Evolution of Integrity** (permanent / permanent)
+- **Apocalyptic Evolution of Investigation** (permanent / permanent)
+- **Apocalyptic Evolution of Larceny** (permanent / permanent)
+- **Apocalyptic Evolution of Linguistics** (permanent / permanent)
+- **Apocalyptic Evolution of Lore** (permanent / permanent)
+- **Apocalyptic Evolution of Martial Arts** (permanent / permanent)
+- **Apocalyptic Evolution of Medicine** (permanent / permanent)
+- **Apocalyptic Evolution of Melee** (permanent / permanent)
+- **Apocalyptic Evolution of Occult** (permanent / permanent)
+- **Apocalyptic Evolution of Performance** (permanent / permanent)
+- **Apocalyptic Evolution of Presence** (permanent / permanent)
+- **Apocalyptic Evolution of Resistance** (permanent / permanent)
+- **Apocalyptic Evolution of Ride** (permanent / permanent)
+- **Apocalyptic Evolution of Sail** (permanent / permanent)
+- **Apocalyptic Evolution of Socialize** (permanent / permanent)
+- **Apocalyptic Evolution of Stealth** (permanent / permanent)
+- **Apocalyptic Evolution of Survival** (permanent / permanent)
+- **Apocalyptic Evolution of Thrown** (permanent / permanent)
+- **Apocalyptic Evolution of War** (permanent / permanent)
+- **Archery Essence Flow** (permanent / permanent)
+- **Arise And Slaughter** (simple / oneScene)
+- **Armor-Calling Kata** (simple / instant)
+- **Ash Child's Requiem** (permanent / permanent)
+- **Athletics Essence Flow** (permanent / permanent)
+- **Atrocity Without Witness** (simple / oneScene)
+- **Awareness Essence Flow** (permanent / permanent)
+- **Banished Bow Arsenal** (simple / indefinite)
+- **Barrow King's Authority** (permanent / permanent)
+- **Bitter Heart Unbleeding** (reflexive / instant)
+- **Bitter Sweetness Of Betrayal** (simple / oneWeek)
+- **Black Fleet Vanguard** (simple / indefinite)
+- **Blade-Summoning Gesture** (reflexive / permanent)
+- **Blades Well-Blooded** (permanent / permanent)
+- **Blood Before Surrender** (supplemental / instant)
+- **Blood Calligraphy Technique** (supplemental / instant)
+- **Blood-freezing Technique** (supplemental / instant)
+- **Blood-scenting Hunger** (supplemental / oneScene)
+- **Bone-Filled Maelstrom Gust** (simple / instant)
+- **Bone-shattering Blow** (supplemental / instant)
+- **Breathless Ghost Emulation** (simple / oneDay)
+- **Broken Heart Triumph** (supplemental / instant)
+- **Broken Toys Riposte** (reflexive / instant)
+- **Bureaucracy Essence Flow** (permanent / permanent)
+- **Burrowing Bone Maggot** (permanent / indefinite)
+- **Cadaverous Torpor Technique** (permanent / permanent)
+- **Calculated Avarice Understanding** (supplemental / instant)
+- **Cancerous Dissent Technique** (supplemental / instant)
+- **Caught in Oblivion's Eye** (supplemental / permanent)
+- **Caustic Hatred Diatribe** (supplemental / instant)
+- **Chaining The Weak** (simple / formula)
+- **Chains Cannot Hold** (supplemental / instant)
+- **Charm-smothering Technique** (supplemental / oneScene)
+- **Charnel Chirurgeon Deftness** (simple / instant)
+- **Charnel Emperor Stance** (simple / oneScene)
+- **Coiled Shadow Attitude** (reflexive / scene)
+- **Command The Dead** (simple / oneDay)
+- **Comprehension-Slaying Obscenity** (simple / instant)
+- **Consuming Entropy Strike** (supplemental / oneScene)
+- **Corpse Needs No Food** (simple / indefinite)
+- **Corpse Questioning Technique** (simple / oneScene)
+- **Corpse-Might Surge** (simple / oneScene)
+- **Corpus-Rending Blow** (supplemental / instant)
+- **Craft Essence Flow** (permanent / permanent)
+- **Creation-Slaying Holocaust Blade** (supplemental / instant)
+- **Crime-Unveiling Wickedness** (simple / instant)
+- **Crouching Gargoyle Stance** (reflexive / oneScene)
+- **Cunning Subversion Style** (simple / indefinite)
+- **Dark Paths Found** (reflexive / indefinite)
+- **Dark Visionary Defense** (reflexive / instant)
+- **Dark Water Odyssey** (supplemental / instant)
+- **Day Athletics Raiton's Nimble Perch** (reflexive / scene)
+- **Daybreak Craft Systematic Demolition Exercise** (simple / oneScene)
+- **Dead Man's Grasp** (supplemental / instant)
+- **Death Claims All** (reflexive / instant)
+- **Death Draws Near** (reflexive / instant)
+- **Death Well-Remembered** (permanent / permanent)
+- **Death-Deflecting Technique** (reflexive / instant)
+- **Death's Knight Stance** (permanent / permanent)
+- **Deception-Piercing Stare** (reflexive / oneScene)
+- **Deck-Striding Phantom** (reflexive / oneScene)
+- **Divinity-Banishing Contempt** (simple / instant)
+- **Dodge Essence Flow** (permanent / permanent)
+- **Doom Drawn And Imminent** (supplemental / instant)
+- **Dread Lord's Demeanor** (reflexive / scene)
+- **Dream-Slaying Defense** (simple / formula)
+- **Dusk Archery Pulse Of The Prey** (supplemental / instant)
+- **Earth-Forsaking Stance** (reflexive / untilNextAction)
+- **Ebon Lightning Prana** (simple / instant)
+- **Effortless Unnatural Grace** (permanent / instant)
+- **Elegant Bloodletting Art** (permanent / permanent)
+- **Elegant Executioner Stance** (simple / oneScene)
+- **Elegant Flowing Deflection** (reflexive / instant)
+- **Elegy For The Fallen** (supplemental / instant)
+- **Eloquent Example Inspiration** (simple / formula)
+- **Enduring Dead Dreams** (permanent / formula)
+- **Entropic Awakening of Hearing and Touch** (simple / one scene)
+- **Entropic Awakening of Sight** (simple / one scene)
+- **Entropic Awakening of Smell and Taste** (simple / one scene)
+- **Entropic Blade Nature** (permanent / permanent)
+- **Essence Engorgement Technique** (permanent / indefinite)
+- **Essence-Draining Touch** (simple / instant)
+- **Eternal Embalming Preparation** (simple / formula)
+- **Eternal Enmity Approach** (permanent / permanent)
+- **Eternal Overlord of Dread Attitude** (simple / indefinite)
+- **Ever-Ready Killer's Tools** (permanent / permanent)
+- **Exquisite Etiquette Style** (reflexive / untilNextAction)
+- **Exquisite Relic Bow** (simple / oneScene)
+- **Eye Of The Tempest** (simple / oneScene)
+- **Eyes Like Daggers Glance** (permanent / permanent)
+- **Face-Drinking Bite** (supplemental / indefinite)
+- **Faithful Killer's Reprieve** (permanent / instant)
+- **Falling Scythe Attack** (supplemental / instant)
+- **False Heart Mien** (permanent / formula)
+- **Fault-Finding Scrutiny** (supplemental / instant)
+- **Fell Captain's Advantages** (permanent / permanent)
+- **Fell Rider's Advantages** (permanent / permanent)
+- **Fetter The Deathless Beast** (simple / oneDay)
+- **Filling the Elephants' Graveyard** (reflexive / oneScene)
+- **Five Birds, One Stone** (extraaction / instant)
+- **Five Shadow Feint** (supplemental / instant)
+- **Flawless Archer Discipline** (supplemental / instant)
+- **Flesh as Marble Stance** (permanent / permanent)
+- **Flitting Shadow Form** (reflexive / instant)
+- **Fluttering Moth Defense** (permanent / instant)
+- **Foe-blinding Jab** (supplemental / instant)
+- **Foe-Shaming Defense** (reflexive / instant)
+- **Freedom In Slavery Understanding** (permanent / instant)
+- **Frenzied Forge Within** (supplemental / formula)
+- **Frozen Prayer Entombment** (simple / formula)
+- **Gasp Of Dead Gods** (simple / oneScene)
+- **Ghost Armor Prana** (simple / indefinite)
+- **Ghost Leaves No Trail** (supplemental / instant)
+- **Glorious Carnage Typhoon** (supplemental / instant)
+- **God-Slaying Torment** (reflexive / instant)
+- **Grievous Agony Attack** (supplemental / instant)
+- **Guiding Light Shines On** (reflexive / indefinite)
+- **Hardened Killer Training Style** (simple / oneWeek)
+- **Hate-Sowing Bitterness** (simple / oneScene)
+- **Haunting Apparition Trick** (permanent / formula)
+- **Headstones Flung Like Pebbles** (supplemental / instant)
+- **Heart Of Darkness** (reflexive / oneScene)
+- **Hive-Mind Horror Tactics** (simple / oneScene)
+- **Honey-Tongued Serpent Attack** (supplemental / instant)
+- **Howling Shadows of the Void** (supplemental / instant)
+- **Hull-Hardening Concentration** (reflexive / instant)
+- **Hundred Razor Circle** (simple / oneAction)
+- **Hungry Ghost Form** (supplemental / oneScene)
+- **Hungry Missile Technique** (reflexive / instant)
+- **Immortal Malevolence Enslavement** (permanent / instant)
+- **Imprecation Of Ill Manners** (reflexive / instant)
+- **Improvised Assassin's Trick** (reflexive / instant)
+- **Inauspicious Inner Aegis** (simple / oneScene)
+- **Inescapable Massacre Technique** (reflexive / oneScene)
+- **Infallible Barghest Mien** (supplemental / instant)
+- **Infinite Blasphemy Glossolalia** (simple / oneScene)
+- **Injury-Absorbing Discipline** (supplemental / formula)
+- **Insidious Forbidding Command** (supplemental / instant)
+- **Insidious Undertone Trick** (simple / oneScene)
+- **Integrity Essence Flow** (permanent / permanent)
+- **Investigation Essence Flow** (permanent / permanent)
+- **Iron Sleet Attack** (supplemental / instant)
+- **Iron Tyrant Reign** (permanent / permanent)
+- **Killing Words Technique** (permanent / instant)
+- **Labyrinth-walking Prana** (supplemental / oneScene)
+- **Language-Absorbing Method** (supplemental / indefinite)
+- **Larceny Essence Flow** (permanent / permanent)
+- **Last Ride Glory** (simple / formula)
+- **Leaping Horror Approach** (supplemental / instant)
+- **Lesser Horrors Scorned** (reflexive / formula)
+- **Lies That Tell Themselves** (simple / instant)
+- **Life-Mocking Assembly** (simple / instant)
+- **Life-Severing Blade** (supplemental / instant)
+- **Lightning Clutch Of The Raptor** (reflexive / instant)
+- **Linguistics Essence Flow** (permanent / permanent)
+- **Lore Essence Flow** (permanent / permanent)
+- **Lunging Phantom Method** (supplemental / instant)
+- **Lurking Malice Insinuation** (permanent / formula)
+- **Maelstrom-Weathering Indifference** (reflexive / indefinite)
+- **Magic-Devouring Strike** (supplemental / indefinite)
+- **Manifold Murder Arts** (permanent / permanent)
+- **Medicine Essence Flow** (permanent / permanent)
+- **Melee Essence Flow** (permanent / permanent)
+- **Merciless Dissecting Stare** (reflexive / instant)
+- **Midnight Integrity Undying Stagnation Defense** (reflexive / oneDay)
+- **Mist Over Ice** (reflexive / oneScene)
+- **Mist-Veiled Doldrums Technique** (simple / oneScene)
+- **Moonshadow Bureaucracy Calculated Avarice Understanding** (supplemental / instant)
+- **Morale-Shattering Method** (simple / instant)
+- **Morbid Fascination Style** (simple / oneScene)
+- **Mystique-Spoiling Guess** (reflexive / oneScene)
+- **Nightmare-Carving Murmur** (simple / instant)
+- **Nimble Ghost Grace** (simple / indefinite)
+- **Oblivion Triumphant** (permanent / formula)
+- **Oblivion-Consigned Essence** (simple / instant)
+- **Oblivion's Triumph** (supplemental / instant)
+- **Occult Essence Flow** (permanent / permanent)
+- **Ominous Portent Method** (permanent / instant)
+- **Omnipresent Overlord Technique** (simple / oneScene)
+- **On Wings Of Night** (reflexive / oneScene)
+- **Performance Essence Flow** (permanent / permanent)
+- **Piercing Gaze Of The Unmaker** (reflexive / oneScene)
+- **Piercing Ghost Barb** (simple / instant)
+- **Pitiless Triage Judgment** (reflexive / instant)
+- **Poisoning The Will** (simple / formula)
+- **Pomegranates Full And Fine** (simple / instant)
+- **Power-reaping Prana** (supplemental / instant)
+- **Presence Essence Flow** (permanent / permanent)
+- **Primal Terror Spurs** (permanent / permanent)
+- **Pulse of the Prey** (reflexive / instant)
+- **Radiant Holocaust Flare** (simple / oneAction)
+- **Raiton's Nimble Perch** (reflexive / instant)
+- **Ravening Mouth of Archery** (reflexive / oneScene)
+- **Ravening Mouth of Martial Arts** (reflexive / oneScene)
+- **Ravening Mouth of Melee** (reflexive / oneScene)
+- **Ravening Mouth of Thrown** (reflexive / oneScene)
+- **Reality-subverting Gesture** (supplemental / instant)
+- **Regime-Toppling Lord Of Misrule** (simple / instant)
+- **Relic Arrow Method** (permanent / permanent)
+- **Resilient Corpse Body** (supplemental / permanent)
+- **Resistance Essence Flow** (permanent / permanent)
+- **Resplendent Shadow Blade** (simple / oneScene)
+- **Ride Essence Flow** (permanent / permanent)
+- **Righteous Dead** (permanent / permanent)
+- **Ruthless Captain Efficiency** (permanent / permanent)
+- **Saddled In Epic Monstrosity** (permanent / permanent)
+- **Sail Essence Flow** (permanent / permanent)
+- **Savage Shade Style** (supplemental / instant)
+- **Scathing Cynic Attitude** (reflexive / instant)
+- **Screaming In Silence** (simple / oneScene)
+- **Scribing The Old Laws** (simple / instant)
+- **Scuttling Apparition Defense** (supplemental / instant)
+- **Sea-Scanning Glare** (reflexive / instant)
+- **Shadow Cloak Technique** (permanent / permanent)
+- **Shadow Fades at Dawn** (permanent / permanent)
+- **Shadow Races The Light** (reflexive / oneScene)
+- **Shadow-Driven Ghost Galleon** (simple / indefinite)
+- **Sheltering Interment Prana** (simple / indefinite)
+- **Shroud-Crossing Miasma** (simple / oneScene)
+- **Shrouded Claw Attack** (supplemental / instant)
+- **Socialize Essence Flow** (permanent / permanent)
+- **Solar Impersonation Style** (simple / oneDay)
+- **Soul Reins** (simple / oneDay)
+- **Soul-consuming Transcendence** (supplemental / instant)
+- **Soul-Desiccating Style** (supplemental / oneScene)
+- **Soul-Flaying Gaze** (supplemental / instant)
+- **Soul-Flaying Strike** (supplemental / instant)
+- **Soul-Forging Fury** (simple / formula)
+- **Soul-Numbing Prowess** (permanent / oneWeek)
+- **Soul-Snaring Tract** (supplemental / instant)
+- **Spectral Steed** (simple / oneDay)
+- **Spider In Society's Web** (simple / instant)
+- **Spider Pounce Technique** (reflexive / oneScene)
+- **Spirit-Chaining Doom** (permanent / instant)
+- **Spirit-Desolating Sphere** (simple / oneScene)
+- **Spirit-Hardened Frame** (reflexive / instant)
+- **Spirit-Sensing Meditation** (reflexive / oneScene)
+- **Splinter In The Mind's Eye** (simple / indefinite)
+- **Stalking the Shadowed Mind** (permanent / permanent)
+- **Stalking the Striker's Hand** (permanent / permanent)
+- **Stealth Essence Flow** (permanent / permanent)
+- **Stepping Outside Existence** (supplemental / instant)
+- **Stitched-Flesh Resilience** (reflexive / instant)
+- **Sun-Devouring Void Prophet** (permanent / formula)
+- **Superior Hearing and Touch Focus** (reflexive / oneScene)
+- **Superior Predator Style** (reflexive / indefinite)
+- **Superior Sight Focus** (reflexive / oneScene)
+- **Superior Smell and Taste Focus** (reflexive / oneScene)
+- **Superior Weapon Body** (permanent / permanent)
+- **Supreme Perfection of Archery** (permanent / permanent)
+- **Supreme Perfection of Athletics** (permanent / permanent)
+- **Supreme Perfection of Awareness** (permanent / permanent)
+- **Supreme Perfection of Bureaucracy** (permanent / permanent)
+- **Supreme Perfection of Craft** (permanent / permanent)
+- **Supreme Perfection of Dodge** (permanent / permanent)
+- **Supreme Perfection of Integrity** (permanent / permanent)
+- **Supreme Perfection of Investigation** (permanent / permanent)
+- **Supreme Perfection of Larceny** (permanent / permanent)
+- **Supreme Perfection of Linguistics** (permanent / permanent)
+- **Supreme Perfection of Lore** (permanent / permanent)
+- **Supreme Perfection of Martial Arts** (permanent / permanent)
+- **Supreme Perfection of Medicine** (permanent / permanent)
+- **Supreme Perfection of Melee** (permanent / permanent)
+- **Supreme Perfection of Occult** (permanent / permanent)
+- **Supreme Perfection of Performance** (permanent / permanent)
+- **Supreme Perfection of Presence** (permanent / permanent)
+- **Supreme Perfection of Resistance** (permanent / permanent)
+- **Supreme Perfection of Ride** (permanent / permanent)
+- **Supreme Perfection of Sail** (permanent / permanent)
+- **Supreme Perfection of Socialize** (permanent / permanent)
+- **Supreme Perfection of Stealth** (permanent / permanent)
+- **Supreme Perfection of Survival** (permanent / permanent)
+- **Supreme Perfection of Thrown** (permanent / permanent)
+- **Supreme Perfection of War** (permanent / permanent)
+- **Survival Essence Flow** (permanent / permanent)
+- **Surviving the Sunlit Lands** (permanent / permanent)
+- **Swifter Than a Scream** (simple / oneScene)
+- **Symphony of the Flayed Legion** (simple / oneAction)
+- **Systematic Demolition Exercise** (simple / oneScene)
+- **Thieving Raiton Claws** (simple / instant)
+- **Thousand Wounds Feinting** (permanent / formula)
+- **Thousandfold Shadow Dance** (permanent / permanent)
+- **Through Dead Eyes** (reflexive / oneScene)
+- **Thrown Essence Flow** (permanent / permanent)
+- **Time-Scything Technique** (extraaction / instant)
+- **Treacherous Flag Display** (simple / indefinite)
+- **Twisting Spiteful Shaft** (supplemental / instant)
+- **Uncanny Extermination Instinct** (permanent / permanent)
+- **Uncanny Impulse Evasion** (reflexive / instant)
+- **Unconquered Hero's Faith** (permanent / permanent)
+- **Underworld Executioner Stance** (permanent / permanent)
+- **Undying Stagnation Defense** (supplemental / oneDay)
+- **Unfurling Iron Lotus** (extraaction / instant)
+- **Unhallowed Ghost Ship** (simple / instant)
+- **Unholy Mount Warding** (permanent / instant)
+- **Unholy Unwitting Pact** (reflexive / instant)
+- **Unjust Appropriation Method** (supplemental / instant)
+- **Unnatural Shambling Deftness** (supplemental / instant)
+- **Unseen Wisp Method** (simple / formula)
+- **Unsinking Derelict Preservation** (reflexive / indefinite)
+- **Untouchable Phantom Mien** (simple / oneScene)
+- **Vengeful Riposte** (reflexive / instant)
+- **Venom-Bleeding Agony** (simple / instant)
+- **Virtue-Devouring Hunger** (permanent / formula)
+- **Voiceless Horror Mastery** (permanent / permanent)
+- **Void King Ascension** (permanent / permanent)
+- **Void Sheath Technique** (simple / indefinite)
+- **Void Stares Back** (simple / indefinite)
+- **Void-Banished Mail** (simple / indefinite)
+- **Walking Cadaver Grotesquerie** (supplemental / instant)
+- **War Essence Flow** (permanent / permanent)
+- **Will-Feasting Onslaught** (simple / instant)
+- **Withering Phantasmagoria** (simple / formula)
+- **World-Denying Invincibility** (permanent / permanent)
+- **World-Ending Void Apostle** (reflexive / oneScene)
+- **World-Slaying Arsenal Epiphany** (permanent / permanent)
+- **Wounds Mean Nothing** (reflexive / instant)
+- **Wretched Ridden Nightmare** (reflexive / oneDay)
