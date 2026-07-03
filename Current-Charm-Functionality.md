@@ -28,6 +28,7 @@ Each charm in the system falls into one of three categories.
 
 ---
 
+
 ## Abyssal
 
 ### Fully Functional (131)
@@ -2635,12 +2636,13 @@ Each charm in the system falls into one of three categories.
 
 ## Solar
 
-### Fully Functional (150)
+### Fully Functional (154)
 
 - **Adamant Skin Technique** — `Perfect Defense`
 - **Arrow Pennant Aegis** — `DV bonus`
 - **Body-Mending Meditation** — `healing roll`
 - **Bright Days Painted Black** — `WP recovery`
+- **Blazing Solar Bolt** — `dvHalving: true` + `attack.enabled: true`
 - **Bulwark Stance** — `DV bonus`
 - **Cascade Of Cutting Terror** — `success multiplier`
 - **Celestial Circle Sorcery** — `initiation grant`
@@ -2710,7 +2712,9 @@ Each charm in the system falls into one of three categories.
 - **Infinite War Mastery** — `Infinite Mastery`
 - **Instant Murder Flash** — `extra actions`
 - **Invincible Essence Reinforcement** — `soak bonus`
+- **Iron Kettle Body** — `soakBonus: { bashingFormula: "@ess + @sta + @resistance", lethalFormula: "@ess + @sta + @resistance" }`
 - **Iron Raptor Technique** — `meleeRangeExtension: true`
+- **Iron Skin Concentration** — `minimumDamageReduction: 1`
 - **Iron Whirlwind Attack** — `extra actions`
 - **Kneel Or Be Knelt** — `status effect`
 - **Lightning Strikes Twice** — `WP recovery`
@@ -2784,23 +2788,20 @@ Each charm in the system falls into one of three categories.
 - **Touch Of Blissful Release** — `wound reduction`
 - **Trance Of Unhesitating Speed** — `extra actions`
 - **Triple-Distance Attack Technique** — `rangeMultiplier: 3`
+- **Unbreakable Warrior's Mastery** — `negatesCripplingEffect: true`
 - **Unreasoning Prejudice Infliction** — `WP recovery`
 - **Will-Bolstering Method** — `WP recovery`
 - **World-Scarring Solar Glory** — `raw damage bonus`
 
-### Partial Functionality (11)
+### Partial Functionality (7)
 
-- **Blazing Solar Bolt** — `weapon attack` `dvHalving` — `dvHalving: true` **now wired**; weapon attack fields present; description inaccuracy and range value in JSON still need correction
 - **Durability of Oak Meditation** — `soakBonus: { bashingFormula: "@ess + @resistance", lethalFormula: "@ess + @resistance" }` ✓ **Fixed** — correct formula and `steps: [7]` set
 - **Enemy-Castigating Solar Judgment** — `supplementalKeywordInjection: ["Holy"]` ✓ + `halveMDV: true` ✓ **Fixed** — Holy keyword injection wires CoD aggravated-damage cascade; MDV halving wired in `resolveSocialAttack`; unnatural influence cost (1wp for CoD to resist) remains narrative
 - **Flow Like Blood** — `dvBonus.ignorePenaltyTypes` — `ignorePenaltyTypes: ["onslaught"]` wired; `"coordinatedAttack"` penalty type not yet defined as a system type
-- **Heavenly Guardian Defense** — `perfectDefenseType` — `perfectDefenseType: "parry"` ✓; activation cost wrong in JSON; weapon breakage against Unblockable/Undodgeable not wired
-- **Iron Kettle Body** — `soakBonus` — data cross-contaminated with Iron Skin Concentration; type, prereqs, and formula all need correction
-- **Iron Skin Concentration** — `soakBonus` — contains Iron Kettle Body's data instead of its own; needs complete rewrite
-- **Joint-Wounding Attack** — `statusApply` — `statusApply` present but applies wrong effect; charm imposes Crippling on target's attack limb, not a general status
+- **Heavenly Guardian Defense** — `perfectDefenseType: "parry"` ✓; weapon breakage against non-artifact weapons at ≥25L raw damage not wired (needs `mundaneWeaponBreakage` field)
+- **Joint-Wounding Attack** — `statusApply` present but applies wrong effect; charm imposes Crippling on target's attack limb, not a general status
 - **Spirit-Cutting Attack** — `harmImmaterial: true` ✓ wired (dematerialized gate bypass); `spiritAggravatedDamage: true` present but consumer not yet wired — aggravated damage vs. spirits remains narrative
 - **Spirit Weapons** — `bypassAmmoConsumption: true` — ammo bypass wired; spirit-weapon creation (cost 2m each) remains narrative
-- **Unbreakable Warrior's Mastery** — `statusApply` — inverted: applies Crippling to targets instead of negating incoming Crippling effects on the user
 
 ### Narrative Only (538)
 
